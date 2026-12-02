@@ -51,7 +51,7 @@ kwargs:
   oomp_run: false
   overwrite: true
   typ: fast
-  type: default_wire
+  type: C:\gh\oomlout_oobb_electronic_version_5_wire
   width: 3
   wire_style: ''
   wire_type: i2c

@@ -1,0 +1,33 @@
+bottom_solid: true
+depth: 18
+hardware_id: electronic_connector_dc_power_jack_2_1_mm_x_5_5_mm_panel_mount_solder_lug_switch_electronics_dc_022b
+height: 3
+mounting_style: nut_style
+oobb_details:
+  bottom_solid: true
+  depth: 18
+  height: 3
+  mounting_style: nut_style
+  oobb_name: wire_barrel_jack
+  width: 3
+  wire_style: panel_mount
+  wire_type: power
+part_category: wire
+part_style: panel_mount
+part_type: power
+taxonomy_1: oobb
+taxonomy_10: 18_depth
+taxonomy_11: panel_mount
+taxonomy_12: bottom_solid
+taxonomy_13: nut_style
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_2: part
+taxonomy_3: electronic
+taxonomy_4: wire
+taxonomy_5: power
+taxonomy_6: barrel_jack_2_1_mm
+taxonomy_7: plate
+taxonomy_8: 3_width
+taxonomy_9: 3_height
+width: 3

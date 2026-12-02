@@ -1,0 +1,56 @@
+project: Triple header · 10 rows
+source_paths_relative_to: repository root
+max_plates_per_file: 9
+total_plates: 1
+files:
+- file: working.3mf
+  sha256: dc1d4aaab31cf9964b616d397cb44ac6077b2ab0fa447b16e79f943b9deff881
+  plates:
+  - plate: 1
+    catalogue_plate: 1
+    part_id: oobb_part_electronic_wire_basic_plate_3_width_3_height_27_94_depth_triple_pin_header_10_multiple
+    name: Triple header · 10 rows
+    source_stls:
+    - parts/oobb_part_electronic_wire_basic_plate_3_width_3_height_27_94_depth_triple_pin_header_10_multiple/3dpr.stl
+    source_sha256:
+    - 0620914c87c2e4a0ed79ee79aaa61dc90640b2d5618942684145fcab616c0f28
+    objects:
+    - name: Base
+      filament: 1
+    - name: Top retainer
+      filament: 1
+    printed_pieces: 2
+    notes: Print the base and top retainer together. Fit the retainer over the three
+      vertical header strips.
+print_setup:
+  printer: Bambu Lab P1S
+  nozzle_diameter_mm: 0.4
+  filaments:
+  - slot: 1
+    material: PLA
+    preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
+    colour: '#00B1B7'
+  print_settings:
+    process: 0.20mm Standard @BBL X1C
+    build_plate: Textured PEI Plate
+    layer_height_mm: 0.2
+    wall_loops: 2
+    infill_density: 15%
+    infill_pattern: grid
+    supports_enabled: false
+format: oobb-print-projects-v1
+scope: part
+template: source_file/default.3mf
+template_sha256: 8358f0452f088f52808a3e2994219724ad5deb52de93321f40ffc3ba09ac6223
+slice_validation:
+- file: working.3mf
+  sha256: dc1d4aaab31cf9964b616d397cb44ac6077b2ab0fa447b16e79f943b9deff881
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3334809
+    warnings: ''

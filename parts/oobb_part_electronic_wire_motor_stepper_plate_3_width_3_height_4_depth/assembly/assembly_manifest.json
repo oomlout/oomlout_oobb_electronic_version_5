@@ -1,0 +1,255 @@
+{
+  "style": {
+    "page_mm": [
+      297,
+      210
+    ],
+    "columns": 2,
+    "rows": 2,
+    "margin_mm": 6,
+    "gutter_mm": 4,
+    "border_radius_mm": 3,
+    "border_width_pt": 3.0,
+    "component_border_width_pt": 1.1,
+    "thumbnail_height_mm": 8.5,
+    "quantity_shift_mm": 1.0,
+    "paper": "FFFFFF",
+    "ink": "000000",
+    "accent": "000000",
+    "border": "000000",
+    "image_size": [
+      1500,
+      1100
+    ],
+    "samples": 24,
+    "eye": [
+      1.2,
+      -1.6,
+      1.35
+    ],
+    "underside_eye": [
+      1.2,
+      -1.6,
+      -1.5
+    ],
+    "font_body_pt": 7,
+    "font_code_pt": 6.4,
+    "font_url_prefix_pt": 4.8,
+    "quantity_pt": 5.8,
+    "explosion_scale": 1.35,
+    "draw_arrows": false,
+    "revision": "4"
+  },
+  "parts": {
+    "base": {
+      "key": "base",
+      "id": "oobb_part_electronic_wire_motor_stepper_plate_3_width_3_height_4_depth",
+      "name": "Printed base",
+      "quantity": 1
+    },
+    "wire": {
+      "key": "wire",
+      "id": "oobb_part_electronic_wire_motor_stepper_plate_3_width_3_height_4_depth_wire",
+      "name": "Wire, length to suit",
+      "quantity": 4
+    },
+    "stock": {
+      "key": "stock",
+      "id": "electronic_connector_header_long_2_54_mm_pitch_through_hole_6_pin",
+      "name": "Long header section",
+      "quantity": 1,
+      "md5": "f8cfd9b7ad2dddfdd593abf4629c5726",
+      "md5_6_alpha": "9phw9",
+      "short_url": "https://oom.lt/a/9phw9",
+      "identity_source": "https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_header_long_2_54_mm_pitch_through_hole_6_pin"
+    },
+    "housing": {
+      "key": "housing",
+      "id": "electronic_connector_header_2_54_mm_pitch_housing_4_pin_black_harwin_m20_1060400",
+      "name": "Socket housing",
+      "quantity": 1,
+      "md5": "a01698d431af919e11f65978da5d8978",
+      "md5_6_alpha": "68vbs",
+      "short_url": "https://oom.lt/a/68vbs",
+      "identity_source": "https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_header_2_54_mm_pitch_housing_4_pin_black_harwin_m20_1060400"
+    },
+    "socket": {
+      "key": "socket",
+      "id": "electronic_connector_header_2_54_mm_pitch_crimp_1_pin_socket_22_to_30_awg_tin_harwin_m20_1180046",
+      "name": "Crimp socket",
+      "quantity": 4,
+      "md5": "18e2dac2d274407246b306be2099275f",
+      "md5_6_alpha": "yyfu",
+      "short_url": "https://oom.lt/a/yyfu",
+      "identity_source": "https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_header_2_54_mm_pitch_crimp_1_pin_socket_22_to_30_awg_tin_harwin_m20_1180046"
+    }
+  },
+  "printed_keys": [
+    "base"
+  ],
+  "configuration_title": "Stepper motor wire holder",
+  "steps": [
+    {
+      "key": "step_01",
+      "title": "Cut one 6-position header_long section, with equal 6.25 mm ends, and push out the two end pins (1, 6); keep the full plastic strip.",
+      "action": "Cut one 6-position header_long section, with equal 6.25 mm ends, and push out the two end pins (1, 6); keep the full plastic strip.",
+      "loose_parts": {
+        "stock": 1
+      }
+    },
+    {
+      "key": "step_02",
+      "title": "Pass 4 wires up through the rear opening before crimping. Crimp one socket per wire and insert the sockets into the backs of the housings until latched.",
+      "action": "Pass 4 wires up through the rear opening before crimping. Crimp one socket per wire and insert the sockets into the backs of the housings until latched.",
+      "loose_parts": {
+        "base": 1,
+        "housing": 1,
+        "socket": 4,
+        "wire": 4
+      }
+    },
+    {
+      "key": "step_03",
+      "title": "Mate the housing with the rear 6.25 mm pin ends, then lower the header and housing into their seats. The equal front ends face the front opening.",
+      "action": "Mate the housing with the rear 6.25 mm pin ends, then lower the header and housing into their seats. The equal front ends face the front opening.",
+      "loose_parts": {}
+    },
+    {
+      "key": "step_04",
+      "title": "Check that the wires move freely through the rear opening and the contacts remain recessed inside the front edge.",
+      "action": "Check that the wires move freely through the rear opening and the contacts remain recessed inside the front edge.",
+      "loose_parts": {}
+    }
+  ],
+  "physical_item_count": 11,
+  "source_sha256": "efbb4cc779d83c3c604497e614a9097866528fc50c301cdcc29d17c369aed67a",
+  "source_hashes": {
+    "parts/oobb_part_electronic_wire_motor_stepper_plate_3_width_3_height_4_depth/3dpr.stl": "efbb4cc779d83c3c604497e614a9097866528fc50c301cdcc29d17c369aed67a",
+    "parts/oobb_part_electronic_wire_motor_stepper_plate_3_width_3_height_4_depth/assembly.json": "b22f113a1cd435324f8d071f613f84690ea73895a656ae6b8f09535b0fc40dad",
+    "wire_booklet.py": "88e7f5a66cae69e2b38e787f0e6ae2649c4ef9e72845a55217d6836547373f5d",
+    "render_wire_catalogue.py": "e6cdd517ad0af4f349db5a486acec38f51b473993bd6cae68e562d8c817fa9f4",
+    "catalogue.py": "e547ea19e5928c397998bf573f7df94f3a0211c9c9d5a94f4d86f870f0337be0",
+    "presentation/scripts/render_basic_wire_scene.py": "9877f9f58c6b4a3f21c521ca39fe4883570204af22e1007c443ba9d0fb18c694",
+    "source_file/assembly/oomlout-logo.svg": "72918ba326599a1e6ae495ae4cabb51cc7a462035d35ee30de984229e30d9d67",
+    "source_file/oomlt_links_verified.json": "b22a50c61fe562da5c4459f38a0d1716e398bf7389c4a3e0ab28e615d265df14",
+    "components/electronic_book/style.json": "056dee42001ad11bb8fa96c0adec72d9a5b7f1d207ad524573d1b40717110605",
+    "components/electronic_book/assembly_booklet.py": "1bc47a9bd47e3aee68b4596dccfe7fd9c68595c23feceaadf8798e47e7bd7b01",
+    "components/electronic_book/assembly_book_sheets.py": "eefff1594e0edc2b7c56f1a0b2e445b11a595930677a6196ec365c5d145a7231",
+    "components/electronic_book/assembly_book_pages.py": "27b88518d3952c0c49505f22e83b645fd7ea8444160a0385e039877f92ab9369",
+    "components/electronic_book/assembly_viewer.py": "e999b0d392d4193eca6b8583f8c9d956454e2926eed5a5ba59c55a41c21b9a86",
+    "components/electronic_book/assembly_viewer.html": "8bcd2ef338b898f47c3c4debb86c5c4bf41bd9493f38cbfe0507db18ffeeab67",
+    "components/electronic_book/layout.py": "fba1f1904874007b2435447f7d434dc416585682cf74d45b771d0fb624ec6f09"
+  },
+  "hardware_source_sha256": {
+    "production_stl": "efbb4cc779d83c3c604497e614a9097866528fc50c301cdcc29d17c369aed67a",
+    "header_step": "420ffc39e6e98e3364879bb53cfe815a3d4b2755bc419adf95edc6027f6b9b85",
+    "housing": "789cb90af580808abfbeb0a0f3200a8b9f2e5261f61fc3c0c40b4ee5e1672d4d",
+    "contact": "903a5c07803441380de52f8451a08564700ac00fb25ed4cf385265efba3ce982"
+  },
+  "book": {
+    "cover_title": "Stepper motor wire holder",
+    "cover_subtitle": "4 contacts / 2.54 mm pitch / 4 mm base",
+    "logo_svg": "source_file/assembly/oomlout-logo.svg",
+    "logo_symbol_subpaths": 3,
+    "project_url": "https://github.com/oomlout/oomlout_oobb_electronic_version_5",
+    "project_name": "oobb_part_electronic_wire_motor_stepper_plate_3_width_3_height_4_depth",
+    "details_title": "Print and assembly",
+    "details": [
+      "A printed motor stepper wire holder converts a 6-position header_long with equal pin ends into a 4-contact connector. Empty plastic cells locate the header in the plate.",
+      "Cut one 6-position header_long section, with equal 6.25 mm ends, and push out the two end pins (1, 6); keep the full plastic strip.",
+      "Pass 4 wires up through the rear opening before crimping. Crimp one socket per wire and insert the sockets into the backs of the housings until latched.",
+      "Mate the housing with the rear 6.25 mm pin ends, then lower the header and housing into their seats. The equal front ends face the front opening.",
+      "Check that the wires move freely through the rear opening and the contacts remain recessed inside the front edge.",
+      "The stock and prepared header rows describe the same item before and after modification. Use 15 mm overall header_long stock (6.25 mm exposed on each side of a 2.5 mm insulator); LCSC C343639 is a 40-position strip cut to the required lengths. Wire colours identify conductors, not a pinout. Housing and uncrimped socket geometry use nominal Harwin M20 references; wire bends are illustrative.",
+      "Physical connector fit has not been tested. AI-generated CAD images and instructions. Errors possible."
+    ],
+    "summary_title": "Printed parts",
+    "hardware_title": "Connector and wire",
+    "summary_step": true,
+    "summary_view": "book_cover",
+    "signature_pages": 4,
+    "viewer_layout": "a4-landscape-four-step",
+    "viewer_start": "page-01"
+  },
+  "summary_inventory": {
+    "printed": [
+      {
+        "key": "base",
+        "id": "oobb_part_electronic_wire_motor_stepper_plate_3_width_3_height_4_depth",
+        "name": "Printed base",
+        "quantity": 1
+      }
+    ],
+    "hardware": [
+      {
+        "key": "wire",
+        "id": "oobb_part_electronic_wire_motor_stepper_plate_3_width_3_height_4_depth_wire",
+        "name": "Wire, length to suit",
+        "quantity": 4
+      },
+      {
+        "key": "stock",
+        "id": "electronic_connector_header_long_2_54_mm_pitch_through_hole_6_pin",
+        "name": "Long header section",
+        "quantity": 1,
+        "md5": "f8cfd9b7ad2dddfdd593abf4629c5726",
+        "md5_6_alpha": "9phw9",
+        "short_url": "https://oom.lt/a/9phw9",
+        "identity_source": "https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_header_long_2_54_mm_pitch_through_hole_6_pin"
+      },
+      {
+        "key": "housing",
+        "id": "electronic_connector_header_2_54_mm_pitch_housing_4_pin_black_harwin_m20_1060400",
+        "name": "Socket housing",
+        "quantity": 1,
+        "md5": "a01698d431af919e11f65978da5d8978",
+        "md5_6_alpha": "68vbs",
+        "short_url": "https://oom.lt/a/68vbs",
+        "identity_source": "https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_header_2_54_mm_pitch_housing_4_pin_black_harwin_m20_1060400"
+      },
+      {
+        "key": "socket",
+        "id": "electronic_connector_header_2_54_mm_pitch_crimp_1_pin_socket_22_to_30_awg_tin_harwin_m20_1180046",
+        "name": "Crimp socket",
+        "quantity": 4,
+        "md5": "18e2dac2d274407246b306be2099275f",
+        "md5_6_alpha": "yyfu",
+        "short_url": "https://oom.lt/a/yyfu",
+        "identity_source": "https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_header_2_54_mm_pitch_crimp_1_pin_socket_22_to_30_awg_tin_harwin_m20_1180046"
+      }
+    ]
+  },
+  "book_pages": [
+    {
+      "kind": "cover"
+    },
+    {
+      "kind": "details"
+    },
+    {
+      "kind": "parts"
+    },
+    {
+      "kind": "instructions",
+      "group": 0
+    },
+    {
+      "kind": "summary",
+      "number": 5
+    },
+    {
+      "kind": "spacer",
+      "title": "Build notes",
+      "ruling": "lines"
+    },
+    {
+      "kind": "spacer",
+      "title": "Sketches",
+      "ruling": "dots"
+    },
+    {
+      "kind": "back"
+    }
+  ],
+  "printed_piece_count": 1
+}

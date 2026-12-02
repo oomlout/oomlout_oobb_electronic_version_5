@@ -1,0 +1,17 @@
+category: null
+license: null
+design_type: Original
+design_credits: OOBB version 5 building system and OOMP electronic hardware models by oomlout.
+credit_urls:
+  - https://github.com/oomlout/oomlout_oobb_version_5
+  - https://github.com/oomlout/oomp_electronic_version_5
+assembly: >-
+  Choose one plate for the required connector, jack or spacer. For wired connectors,
+  feed the leads through the rear, crimp the socket contacts, load the housings and
+  seat them on the keyed header. Stacked connectors include their top retainer.
+assembly_url: https://github.com/oomlout/oomlout_oobb_electronic_version_5#assembly
+hardware: >-
+  Each connector guide lists its equal-ended long headers, socket contacts and housings.
+  The panel-mount plates use a Switch Electronics DC-022B socket and its supplied nut.
+hardware_urls:
+  - https://github.com/oomlout/oomp_electronic_version_5

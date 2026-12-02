@@ -60,7 +60,7 @@
     "seating": "basic_wire_seating.png"
   },
   "source_sha256": {
-    "production_stl": "861998fcd6ac62054c56a00bd9201a8f1678d01a82dc85c197350c70d4dbadaa",
+    "production_stl": "0da2c8440525a96702d66b819822c7d3f564ca34c749ec282e0fd862444464b3",
     "header_step": "841c7d69a118593a93ef430a726c8df192bc7d9099cce2377486000864721ba3",
     "housing": "a09803ee5921e4576802b136d75bb3f3a32c1cfd7ecd4026971fda1eebc3df5c",
     "contact": "903a5c07803441380de52f8451a08564700ac00fb25ed4cf385265efba3ce982"

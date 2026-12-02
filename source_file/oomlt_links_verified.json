@@ -1,0 +1,72 @@
+{
+  "4ccrt": {
+    "id": "electronic_connector_header_long_2_54_mm_pitch_through_hole_5_pin",
+    "status": 200,
+    "identity_present": true
+  },
+  "bg3k": {
+    "id": "electronic_connector_header_2_54_mm_pitch_housing_3_pin_black_harwin_m20_1060300",
+    "status": 200,
+    "identity_present": true
+  },
+  "yyfu": {
+    "id": "electronic_connector_header_2_54_mm_pitch_crimp_1_pin_socket_22_to_30_awg_tin_harwin_m20_1180046",
+    "status": 200,
+    "identity_present": true
+  },
+  "9phw9": {
+    "id": "electronic_connector_header_long_2_54_mm_pitch_through_hole_6_pin",
+    "status": 200,
+    "identity_present": true
+  },
+  "2pqr9": {
+    "id": "electronic_connector_header_long_2_54_mm_pitch_through_hole_7_pin",
+    "status": 200,
+    "identity_present": true
+  },
+  "7yfhm": {
+    "id": "electronic_connector_header_long_2_54_mm_pitch_through_hole_8_pin",
+    "status": 200,
+    "identity_present": true
+  },
+  "3u5um": {
+    "id": "electronic_connector_header_long_2_54_mm_pitch_through_hole_9_pin",
+    "status": 200,
+    "identity_present": true
+  },
+  "80a7r": {
+    "id": "electronic_connector_header_long_2_54_mm_pitch_through_hole_10_pin",
+    "status": 200,
+    "identity_present": true
+  },
+  "940ir": {
+    "id": "electronic_connector_header_long_2_54_mm_pitch_through_hole_11_pin",
+    "status": 200,
+    "identity_present": true
+  },
+  "7eyo5": {
+    "id": "electronic_connector_header_long_2_54_mm_pitch_through_hole_12_pin",
+    "status": 200,
+    "identity_present": true
+  },
+  "ca3z": {
+    "id": "electronic_connector_header_long_2_54_mm_pitch_through_hole_4_pin",
+    "status": 200,
+    "identity_present": true
+  },
+  "68vbs": {
+    "id": "electronic_connector_header_2_54_mm_pitch_housing_4_pin_black_harwin_m20_1060400",
+    "status": 200,
+    "identity_present": true
+  },
+  "4pyh4": {
+    "id": "electronic_connector_header_2_54_mm_pitch_housing_2_pin_black_harwin_m20_1060200",
+    "status": 200,
+    "identity_present": true
+  },
+  "nndt": {
+    "id": "electronic_connector_dc_power_jack_2_1_mm_x_5_5_mm_panel_mount_solder_lug_switch_electronics_dc_022b",
+    "status": 200,
+    "identity_present": true
+  }
+}

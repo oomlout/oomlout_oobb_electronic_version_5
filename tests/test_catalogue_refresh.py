@@ -53,6 +53,21 @@ class CatalogueTests(unittest.TestCase):
         nav=self.root/'navigation_oobb';nav.mkdir();asset=nav/'unique.stl';asset.write_bytes(b'keep')
         with self.assertRaises(ValueError):catalogue.navigation(self.root)
         self.assertEqual(asset.read_bytes(),b'keep')
+    def test_part_with_a_new_variant_moves_into_its_own_leaf(self):
+        parent = self.root/'parts/sample_2'
+        (parent/'3dpr.stl').write_bytes(b'plain plate')
+        catalogue.navigation(self.root)
+        variant = parent.with_name('sample_2_nut')
+        variant.mkdir()
+        data = yaml.safe_load((parent/'working.yaml').read_text())
+        data.update(id=variant.name, taxonomy_4='nut_style')
+        (variant/'working.yaml').write_text(yaml.safe_dump(data))
+        (variant/'3dpr.stl').write_bytes(b'nut plate')
+        catalogue.navigation(self.root)
+        category = self.root/'navigation_oobb/oobb/part/2_width'
+        self.assertFalse((category/'3dpr.stl').exists())
+        self.assertEqual((category/'_part/3dpr.stl').read_bytes(), b'plain plate')
+        self.assertEqual((category/'nut_style/3dpr.stl').read_bytes(), b'nut plate')
     def test_invalid_markers_do_not_overwrite_manual_content(self):
         path=self.root/'parts/sample_2/README.md';original=catalogue.START+'\nunfinished';path.write_text(original)
         with self.assertRaises(ValueError):catalogue.navigation(self.root)

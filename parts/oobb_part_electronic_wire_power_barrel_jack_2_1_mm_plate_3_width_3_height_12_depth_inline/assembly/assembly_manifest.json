@@ -1,0 +1,171 @@
+{
+  "style": {
+    "page_mm": [
+      297,
+      210
+    ],
+    "columns": 2,
+    "rows": 2,
+    "margin_mm": 6,
+    "gutter_mm": 4,
+    "border_radius_mm": 3,
+    "border_width_pt": 3.0,
+    "component_border_width_pt": 1.1,
+    "thumbnail_height_mm": 8.5,
+    "quantity_shift_mm": 1.0,
+    "paper": "FFFFFF",
+    "ink": "000000",
+    "accent": "000000",
+    "border": "000000",
+    "image_size": [
+      1500,
+      1100
+    ],
+    "samples": 24,
+    "eye": [
+      1.2,
+      -1.6,
+      1.35
+    ],
+    "underside_eye": [
+      1.2,
+      -1.6,
+      -1.5
+    ],
+    "font_body_pt": 7,
+    "font_code_pt": 6.4,
+    "font_url_prefix_pt": 4.8,
+    "quantity_pt": 5.8,
+    "explosion_scale": 1.35,
+    "draw_arrows": false,
+    "revision": "4"
+  },
+  "parts": {
+    "base": {
+      "key": "base",
+      "id": "oobb_part_electronic_wire_power_barrel_jack_2_1_mm_plate_3_width_3_height_12_depth_inline",
+      "name": "Lower half",
+      "quantity": 1
+    },
+    "top": {
+      "key": "top",
+      "id": "oobb_part_electronic_wire_power_barrel_jack_2_1_mm_plate_3_width_3_height_12_depth_inline",
+      "name": "Upper half",
+      "quantity": 1
+    }
+  },
+  "printed_keys": [
+    "base",
+    "top"
+  ],
+  "configuration_title": "Inline barrel-jack mount",
+  "steps": [
+    {
+      "key": "step_01",
+      "title": "Place the lower half with its channel accessible.",
+      "action": "Place the lower half with its channel accessible.",
+      "loose_parts": {
+        "base": 1
+      }
+    },
+    {
+      "key": "step_02",
+      "title": "Check the separately supplied jack against the 7 mm channel, then align the upper half and mounting holes.",
+      "action": "Check the separately supplied jack against the 7 mm channel, then align the upper half and mounting holes.",
+      "loose_parts": {
+        "top": 1
+      }
+    }
+  ],
+  "physical_item_count": 2,
+  "source_sha256": "f2bab60fda23f9d0ea02341ebb0720d07ff4051a751e520f1dc7b28475563de4",
+  "source_hashes": {
+    "parts/oobb_part_electronic_wire_power_barrel_jack_2_1_mm_plate_3_width_3_height_12_depth_inline/3dpr.stl": "f2bab60fda23f9d0ea02341ebb0720d07ff4051a751e520f1dc7b28475563de4",
+    "parts/oobb_part_electronic_wire_power_barrel_jack_2_1_mm_plate_3_width_3_height_12_depth_inline/working.yaml": "3df80172d959c9780e93235378d94cb3cadb3022586e45beb4bdd75564cf6224",
+    "barrel_booklet.py": "9768deed5e3fe8beebf1f360f22cd4b37bc8a79111d8ae5d7880d056efbeaf6c",
+    "catalogue.py": "e547ea19e5928c397998bf573f7df94f3a0211c9c9d5a94f4d86f870f0337be0",
+    "source_file/assembly/oomlout-logo.svg": "72918ba326599a1e6ae495ae4cabb51cc7a462035d35ee30de984229e30d9d67",
+    "components/electronic_book/render.py": "f5dea187a73b3d7b5ab3afd3c1eedfe40c7145ddf4c829b1dc314bed69c48523",
+    "components/electronic_book/style.json": "056dee42001ad11bb8fa96c0adec72d9a5b7f1d207ad524573d1b40717110605",
+    "components/electronic_book/assembly_booklet.py": "1bc47a9bd47e3aee68b4596dccfe7fd9c68595c23feceaadf8798e47e7bd7b01",
+    "components/electronic_book/assembly_book_sheets.py": "eefff1594e0edc2b7c56f1a0b2e445b11a595930677a6196ec365c5d145a7231",
+    "components/electronic_book/assembly_book_pages.py": "27b88518d3952c0c49505f22e83b645fd7ea8444160a0385e039877f92ab9369",
+    "components/electronic_book/assembly_viewer.py": "e999b0d392d4193eca6b8583f8c9d956454e2926eed5a5ba59c55a41c21b9a86",
+    "components/electronic_book/assembly_viewer.html": "8bcd2ef338b898f47c3c4debb86c5c4bf41bd9493f38cbfe0507db18ffeeab67",
+    "components/electronic_book/layout.py": "fba1f1904874007b2435447f7d434dc416585682cf74d45b771d0fb624ec6f09"
+  },
+  "hardware_source": {},
+  "book": {
+    "cover_title": "Inline barrel-jack mount",
+    "cover_subtitle": "Two printed halves / 12 mm assembled depth",
+    "logo_svg": "source_file/assembly/oomlout-logo.svg",
+    "logo_symbol_subpaths": 3,
+    "project_url": "https://github.com/oomlout/oomlout_oobb_electronic_version_5",
+    "project_name": "oobb_part_electronic_wire_power_barrel_jack_2_1_mm_plate_3_width_3_height_12_depth_inline",
+    "details_title": "Print and assembly",
+    "details": [
+      "Place the lower half with its channel accessible.",
+      "Check the separately supplied jack against the 7 mm channel, then align the upper half and mounting holes.",
+      "The jack is not illustrated because no specific model is selected. Supply the jack and mounting hardware separately.",
+      "Physical fit has not been tested.",
+      "AI-generated CAD images and instructions. Errors possible."
+    ],
+    "summary_title": "Printed pieces",
+    "hardware_title": "Jack and hardware",
+    "summary_step": true,
+    "summary_view": "book_cover",
+    "signature_pages": 4,
+    "viewer_layout": "a4-landscape-four-step",
+    "viewer_start": "page-01"
+  },
+  "summary_inventory": {
+    "printed": [
+      {
+        "key": "base",
+        "id": "oobb_part_electronic_wire_power_barrel_jack_2_1_mm_plate_3_width_3_height_12_depth_inline",
+        "name": "Lower half",
+        "quantity": 1
+      },
+      {
+        "key": "top",
+        "id": "oobb_part_electronic_wire_power_barrel_jack_2_1_mm_plate_3_width_3_height_12_depth_inline",
+        "name": "Upper half",
+        "quantity": 1
+      }
+    ],
+    "hardware": []
+  },
+  "book_pages": [
+    {
+      "kind": "cover"
+    },
+    {
+      "kind": "details"
+    },
+    {
+      "kind": "parts"
+    },
+    {
+      "kind": "instructions",
+      "group": 0
+    },
+    {
+      "kind": "summary",
+      "number": 3
+    },
+    {
+      "kind": "spacer",
+      "title": "Build notes",
+      "ruling": "lines"
+    },
+    {
+      "kind": "spacer",
+      "title": "Sketches",
+      "ruling": "dots"
+    },
+    {
+      "kind": "back"
+    }
+  ],
+  "printed_piece_count": 2
+}

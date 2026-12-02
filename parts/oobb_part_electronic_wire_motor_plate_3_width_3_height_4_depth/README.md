@@ -1,15 +1,19 @@
 <!-- oobb-presentation:start -->
 # Motor wire holder
 
+## Summary
+
 A printed motor wire holder converts a 4-position header_long with equal pin ends into a 2-contact connector. Empty plastic cells locate the header in the plate.
 
 AI-generated CAD images and instructions. Errors possible.
 
 This is an entirely AI-generated coding project. The source code is largely unreadable by humans, but usable generated files are included. It is published so others can use their own AI tools to understand, modify and regenerate the design.
 
-[![CAD preview](basic_wire_assembled.png)](README.md)
+[![CAD preview of Motor wire holder](basic_wire_assembled.png)](./)
 
 [Printable STL](3dpr.stl)
+
+[P1S print profile · plate 1](working.3mf)
 
 ## Details
 
@@ -84,7 +88,7 @@ kwargs:
   oomp_run: false
   overwrite: true
   typ: fast
-  type: default_wire
+  type: C:\gh\oomlout_oobb_electronic_version_5_wire
   width: 3
   wire_style: ''
   wire_type: motor
@@ -330,25 +334,40 @@ Hardware for one connector. Stock and prepared headers are the same items before
 
 Header stock: [HOAUC 1625-1140CNG0S150001 / LCSC C343639](https://www.lcsc.com/product-detail/C343639.html) — a 40-position strip to cut to length. [Manufacturer drawing](https://atta.szlcsc.com/upload/public/pdf/source/20260917/9F655738B2D4F4FC500A9931BECCBD77.pdf).
 
+
+### Print plates
+
+Bambu Lab P1S · 0.4 mm nozzle · PLA
+
+**[working.3mf](working.3mf)**
+
+| Plate | Design | Pieces | Print notes |
+| --- | --- | --- | --- |
+| 1 | Motor wire holder | 1 | Print one plate in the supplied orientation. |
+
+[Plate details (YAML)](plates.yaml)
+
 ## Assembly
 
-[Browser guide](https://oomlout.github.io/oomlout_oobb_electronic_version_5/parts/oobb_part_electronic_wire_motor_plate_3_width_3_height_4_depth/assembly/assembly_instructions.html) · [PDF](https://oomlout.github.io/oomlout_oobb_electronic_version_5/parts/oobb_part_electronic_wire_motor_plate_3_width_3_height_4_depth/assembly/assembly_instructions.pdf) · [Download offline HTML](https://github.com/oomlout/oomlout_oobb_electronic_version_5/raw/refs/heads/main/parts/oobb_part_electronic_wire_motor_plate_3_width_3_height_4_depth/assembly/assembly_instructions.html)
+[Browser guide](https://oomlout.github.io/oomlout_oobb_electronic_version_5/parts/oobb_part_electronic_wire_motor_plate_3_width_3_height_4_depth/assembly/assembly_instructions.html) · [PDF](https://oomlout.github.io/oomlout_oobb_electronic_version_5/parts/oobb_part_electronic_wire_motor_plate_3_width_3_height_4_depth/assembly/assembly_instructions.pdf) · [Download offline HTML](assembly/assembly_instructions.html)
+
+### Illustrated steps
 
 1. Cut one 4-position header_long section, with equal 6.25 mm ends, and push out the two end pins (1, 4); keep the full plastic strip.
 
-[![AI-generated assembly stage 1](basic_wire_keyed_thumb.png)](basic_wire_keyed.png)
+   [![Assembly step 1](assembly/thumbnails/step_01.png)](assembly/cards/step_01.png)
 
 2. Pass 2 wires up through the rear opening before crimping. Crimp one socket per wire and insert the sockets into the backs of the housings until latched.
 
-[![AI-generated assembly stage 2](basic_wire_exploded_thumb.png)](basic_wire_exploded.png)
+   [![Assembly step 2](assembly/thumbnails/step_02.png)](assembly/cards/step_02.png)
 
 3. Mate the housing with the rear 6.25 mm pin ends, then lower the header and housing into their seats. The equal front ends face the front opening.
 
-[![AI-generated assembly stage 3](basic_wire_seating_thumb.png)](basic_wire_seating.png)
+   [![Assembly step 3](assembly/thumbnails/step_03.png)](assembly/cards/step_03.png)
 
 4. Check that the wires move freely through the rear opening and the contacts remain recessed inside the front edge.
 
-[![AI-generated assembly stage 4](basic_wire_assembled_thumb.png)](basic_wire_assembled.png)
+   [![Assembly step 4](assembly/thumbnails/step_04.png)](assembly/cards/step_04.png)
 
 The stock and prepared header rows describe the same item before and after modification. Use 15 mm overall header_long stock (6.25 mm exposed on each side of a 2.5 mm insulator); LCSC C343639 is a 40-position strip cut to the required lengths. Wire colours identify conductors, not a pinout. Housing and uncrimped socket geometry use nominal Harwin M20 references; wire bends are illustrative.
 <!-- oobb-presentation:end -->

@@ -1,15 +1,19 @@
 <!-- oobb-presentation:start -->
 # Basic wire holder
 
+## Summary
+
 A printed basic wire holder converts a 6-position header_long with equal pin ends into a 3-contact connector. Empty plastic cells locate the header in the plate.
 
 AI-generated CAD images and instructions. Errors possible.
 
 This is an entirely AI-generated coding project. The source code is largely unreadable by humans, but usable generated files are included. It is published so others can use their own AI tools to understand, modify and regenerate the design.
 
-[![CAD preview](../../../../../../../../../../parts/oobb_part_electronic_wire_basic_plate_3_width_3_height_4_depth/basic_wire_assembled.png)](../../../../../../../../../../parts/oobb_part_electronic_wire_basic_plate_3_width_3_height_4_depth/README.md)
+[![CAD preview of Basic wire holder](../../../../../../../../../../parts/oobb_part_electronic_wire_basic_plate_3_width_3_height_4_depth/basic_wire_assembled.png)](../../../../../../../../../../parts/oobb_part_electronic_wire_basic_plate_3_width_3_height_4_depth/)
 
 [Printable STL](../../../../../../../../../../parts/oobb_part_electronic_wire_basic_plate_3_width_3_height_4_depth/3dpr.stl)
+
+[P1S print profile · plate 1](../../../../../../../../../../parts/oobb_part_electronic_wire_basic_plate_3_width_3_height_4_depth/working.3mf)
 
 ## Details
 
@@ -84,7 +88,7 @@ kwargs:
   oomp_run: false
   overwrite: true
   typ: fast
-  type: default_wire
+  type: C:\gh\oomlout_oobb_electronic_version_5_wire
   width: 3
   wire_style: ''
   wire_type: basic
@@ -330,25 +334,40 @@ Hardware for one connector. Stock and prepared headers are the same items before
 
 Header stock: [HOAUC 1625-1140CNG0S150001 / LCSC C343639](https://www.lcsc.com/product-detail/C343639.html) — a 40-position strip to cut to length. [Manufacturer drawing](https://atta.szlcsc.com/upload/public/pdf/source/20260917/9F655738B2D4F4FC500A9931BECCBD77.pdf).
 
+
+### Print plates
+
+Bambu Lab P1S · 0.4 mm nozzle · PLA
+
+**[working.3mf](../../../../../../../../../../parts/oobb_part_electronic_wire_basic_plate_3_width_3_height_4_depth/working.3mf)**
+
+| Plate | Design | Pieces | Print notes |
+| --- | --- | --- | --- |
+| 1 | Basic wire holder | 1 | Print one plate in the supplied orientation. |
+
+[Plate details (YAML)](../../../../../../../../../../parts/oobb_part_electronic_wire_basic_plate_3_width_3_height_4_depth/plates.yaml)
+
 ## Assembly
 
-[Browser guide](https://oomlout.github.io/oomlout_oobb_electronic_version_5/parts/oobb_part_electronic_wire_basic_plate_3_width_3_height_4_depth/assembly/assembly_instructions.html) · [PDF](https://oomlout.github.io/oomlout_oobb_electronic_version_5/parts/oobb_part_electronic_wire_basic_plate_3_width_3_height_4_depth/assembly/assembly_instructions.pdf) · [Download offline HTML](https://github.com/oomlout/oomlout_oobb_electronic_version_5/raw/refs/heads/main/parts/oobb_part_electronic_wire_basic_plate_3_width_3_height_4_depth/assembly/assembly_instructions.html)
+[Browser guide](https://oomlout.github.io/oomlout_oobb_electronic_version_5/parts/oobb_part_electronic_wire_basic_plate_3_width_3_height_4_depth/assembly/assembly_instructions.html) · [PDF](https://oomlout.github.io/oomlout_oobb_electronic_version_5/parts/oobb_part_electronic_wire_basic_plate_3_width_3_height_4_depth/assembly/assembly_instructions.pdf) · [Download offline HTML](../../../../../../../../../../parts/oobb_part_electronic_wire_basic_plate_3_width_3_height_4_depth/assembly/assembly_instructions.html)
+
+### Illustrated steps
 
 1. Cut one 6-position section of header_long (6.25 mm exposed at both ends). Count from the key side (negative X in the model) and push out pins 1, 2, 6; keep the full plastic strip.
 
-[![AI-generated assembly stage 1](../../../../../../../../../../parts/oobb_part_electronic_wire_basic_plate_3_width_3_height_4_depth/basic_wire_keyed_thumb.png)](../../../../../../../../../../parts/oobb_part_electronic_wire_basic_plate_3_width_3_height_4_depth/basic_wire_keyed.png)
+   [![Assembly step 1](../../../../../../../../../../parts/oobb_part_electronic_wire_basic_plate_3_width_3_height_4_depth/assembly/thumbnails/step_01.png)](../../../../../../../../../../parts/oobb_part_electronic_wire_basic_plate_3_width_3_height_4_depth/assembly/cards/step_01.png)
 
 2. Pass 3 wires up through the rear opening before crimping. Crimp one socket per wire and insert the sockets into the backs of the housings until latched.
 
-[![AI-generated assembly stage 2](../../../../../../../../../../parts/oobb_part_electronic_wire_basic_plate_3_width_3_height_4_depth/basic_wire_exploded_thumb.png)](../../../../../../../../../../parts/oobb_part_electronic_wire_basic_plate_3_width_3_height_4_depth/basic_wire_exploded.png)
+   [![Assembly step 2](../../../../../../../../../../parts/oobb_part_electronic_wire_basic_plate_3_width_3_height_4_depth/assembly/thumbnails/step_02.png)](../../../../../../../../../../parts/oobb_part_electronic_wire_basic_plate_3_width_3_height_4_depth/assembly/cards/step_02.png)
 
 3. Mate the housing with the rear 6.25 mm pin ends, then lower the header and housing into their seats. The equal front ends face the front opening.
 
-[![AI-generated assembly stage 3](../../../../../../../../../../parts/oobb_part_electronic_wire_basic_plate_3_width_3_height_4_depth/basic_wire_seating_thumb.png)](../../../../../../../../../../parts/oobb_part_electronic_wire_basic_plate_3_width_3_height_4_depth/basic_wire_seating.png)
+   [![Assembly step 3](../../../../../../../../../../parts/oobb_part_electronic_wire_basic_plate_3_width_3_height_4_depth/assembly/thumbnails/step_03.png)](../../../../../../../../../../parts/oobb_part_electronic_wire_basic_plate_3_width_3_height_4_depth/assembly/cards/step_03.png)
 
 4. Check that the wires move freely through the rear opening and the contacts remain recessed inside the front edge.
 
-[![AI-generated assembly stage 4](../../../../../../../../../../parts/oobb_part_electronic_wire_basic_plate_3_width_3_height_4_depth/basic_wire_assembled_thumb.png)](../../../../../../../../../../parts/oobb_part_electronic_wire_basic_plate_3_width_3_height_4_depth/basic_wire_assembled.png)
+   [![Assembly step 4](../../../../../../../../../../parts/oobb_part_electronic_wire_basic_plate_3_width_3_height_4_depth/assembly/thumbnails/step_04.png)](../../../../../../../../../../parts/oobb_part_electronic_wire_basic_plate_3_width_3_height_4_depth/assembly/cards/step_04.png)
 
 The stock and prepared header rows describe the same item before and after modification. Use 15 mm overall header_long stock (6.25 mm exposed on each side of a 2.5 mm insulator); LCSC C343639 is a 40-position strip cut to the required lengths. Wire colours identify conductors, not a pinout. Housing and uncrimped socket geometry use nominal Harwin M20 references; wire bends are illustrative.
 <!-- oobb-presentation:end -->

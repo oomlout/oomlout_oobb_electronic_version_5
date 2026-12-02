@@ -5,7 +5,7 @@ from pathlib import Path
 
 from PIL import Image, ImageDraw
 
-from render_parts import font
+from render_parts import font, publish_image
 
 ROOT = Path(__file__).resolve().parent
 PART_ID = "oobb_part_electronic_wire_basic_plate_3_width_3_height_4_depth"
@@ -53,7 +53,7 @@ def sheet(view, scratch, destination, specification=None):
                "keyed": "Black: insulator  /  Gold: contacts"}.get(view, "Teal: printed PLA  /  Black: connector")
     draw.text((1542, 1031), palette, anchor="ra", font=font(22), fill=muted)
     destination.parent.mkdir(parents=True, exist_ok=True)
-    canvas.save(destination, optimize=True)
+    publish_image(canvas, destination, optimize=True)
 
 
 def main(oomp_root, blender=None, reuse=False):

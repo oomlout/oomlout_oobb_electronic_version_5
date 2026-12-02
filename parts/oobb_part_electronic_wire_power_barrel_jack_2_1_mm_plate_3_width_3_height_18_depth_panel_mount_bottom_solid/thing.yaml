@@ -1,0 +1,1802 @@
+bip_39_2_word_array:
+- cupboard
+- table
+bip_39_2_word_no_space: cupboardtable
+bip_39_2_word_space: cupboard table
+bip_39_2_word_underscore: cupboard_table
+bip_39_3_word_array:
+- cupboard
+- table
+- hold
+bip_39_3_word_no_space: cupboardtablehold
+bip_39_3_word_space: cupboard table hold
+bip_39_3_word_underscore: cupboard_table_hold
+bip_39_full_array:
+- cupboard
+- table
+- hold
+- grant
+- net
+- field
+- settle
+- pool
+- girl
+- main
+- small
+- swallow
+bip_39_full_no_space: cupboardtableholdgrantnetfieldsettlepoolgirlmainsmallswallow
+bip_39_full_space: cupboard table hold grant net field settle pool girl main small
+  swallow
+bip_39_full_underscore: cupboard_table_hold_grant_net_field_settle_pool_girl_main_small_swallow
+bottom_solid: true
+depth: 18
+directory: parts/oobb_part_electronic_wire_power_barrel_jack_2_1_mm_plate_3_width_3_height_18_depth_panel_mount_bottom_solid
+filter: panel_mount_bottom_solid
+hardware_id: electronic_connector_dc_power_jack_2_1_mm_x_5_5_mm_panel_mount_solder_lug_switch_electronics_dc_022b
+height: 3
+id: oobb_part_electronic_wire_power_barrel_jack_2_1_mm_plate_3_width_3_height_18_depth_panel_mount_bottom_solid
+id_no_class: oobb_part_electronic_wire_power_barrel_jack_2_1_mm_plate_3_width_3_height_18_depth_panel_mount_bottom_solid
+id_no_size: oobb_part_electronic_wire_power_barrel_jack_2_1_mm_plate_3_width_3_height_18_depth_panel_mount_bottom_solid
+id_no_type: oobb_part_electronic_wire_power_barrel_jack_2_1_mm_plate_3_width_3_height_18_depth_panel_mount_bottom_solid
+id_oobb: oobb_part_electronic_wire_power_barrel_jack_2_1_mm_plate_3_width_3_height_18_depth_panel_mount_bottom_solid
+kwargs:
+  bottom_solid: true
+  depth: 18
+  filter: 18_depth_panel_mount
+  generate_stl: false
+  height: 3
+  modes:
+  - 3dpr
+  navigation: false
+  oobb_name: wire_barrel_jack
+  oomp_description_extra: 18_depth
+  oomp_description_main: wire_barrel_jack_3_width_3_height
+  oomp_mode: project
+  oomp_run: false
+  overwrite: true
+  typ: fast
+  type: C:\gh\oomlout_oobb_electronic_version_5_wire_barrel_jack
+  width: 3
+  wire_style: panel_mount
+  wire_type: power
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_electronic_wire_power_barrel_jack_2_1_mm_plate_3_width_3_height_18_depth_panel_mount_bottom_solid
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_electronic_wire_power_barrel_jack_2_1_mm_plate_3_width_3_height_18_depth_panel_mount_bottom_solid
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_electronic_wire_power_barrel_jack_2_1_mm_plate_3_width_3_height_18_depth_panel_mount_bottom_solid
+md5: 35db9db232d94aabf11d406250cb31ed
+md5_10: 35db9db232
+md5_10_upper: 35DB9DB232
+md5_5: 35db9
+md5_5_upper: 35DB9
+md5_6: 35db9d
+md5_6_alpha: 23nh9
+md5_6_alpha_upper: 23NH9
+md5_6_upper: 35DB9D
+name: Oobb Part Electronic Wire Power Barrel Jack 2 1 Mm Plate 3 Width 3 Height 18
+  Depth Panel Mount Bottom Solid
+name_no_class: Oobb Part Electronic Wire Power Barrel Jack 2 1 Mm Plate 3 Width 3
+  Height 18 Depth Panel Mount Bottom Solid
+name_no_size: Oobb Part Electronic Wire Power Barrel Jack 2 1 Mm Plate 3 Width 3 Height
+  18 Depth Panel Mount Bottom Solid
+name_no_type: Oobb Part Electronic Wire Power Barrel Jack 2 1 Mm Plate 3 Width 3 Height
+  18 Depth Panel Mount Bottom Solid
+name_proper: Oobb Part Electronic Wire Power Barrel Jack 2 1 Mm Plate 3 Width 3 Height
+  18 Depth Panel Mount Bottom Solid
+name_space: oobb part electronic wire power barrel jack 2 1 mm plate 3 width 3 height
+  18 depth panel mount bottom solid
+name_upper: OOBB PART ELECTRONIC WIRE POWER BARREL JACK 2 1 MM PLATE 3 WIDTH 3 HEIGHT
+  18 DEPTH PANEL MOUNT BOTTOM SOLID
+oobb_details:
+  bottom_solid: true
+  depth: 18
+  height: 3
+  oobb_name: wire_barrel_jack
+  width: 3
+  wire_style: panel_mount
+  wire_type: power
+oobb_name: wire_barrel_jack
+oomlout_ai_roboclick_1:
+  action_name: step_0_jinja_template_label_oomp.svg
+  actions:
+  - command: text_jinja_template
+    convert_to_pdf: false
+    convert_to_png: false
+    dict_data:
+      bottom_solid: true
+      depth: 18
+      directory: parts\oobb_part_electronic_wire_power_barrel_jack_2_1_mm_plate_3_width_3_height_18_depth_panel_mount_bottom_solid
+      hardware_id: electronic_connector_dc_power_jack_2_1_mm_x_5_5_mm_panel_mount_solder_lug_switch_electronics_dc_022b
+      height: 3
+      name: oobb_part_electronic_wire_power_barrel_jack_2_1_mm_plate_3_width_3_height_18_depth_panel_mount_bottom_solid
+      name_proper: Oobb Part Electronic Wire Power Barrel Jack 2 1 Mm Plate 3 Width
+        3 Height 18 Depth Panel Mount Bottom Solid
+      name_space: oobb part electronic wire power barrel jack 2 1 mm plate 3 width
+        3 height 18 depth panel mount bottom solid
+      name_upper: OOBB PART ELECTRONIC WIRE POWER BARREL JACK 2 1 MM PLATE 3 WIDTH
+        3 HEIGHT 18 DEPTH PANEL MOUNT BOTTOM SOLID
+      oobb_details:
+        bottom_solid: true
+        depth: 18
+        height: 3
+        oobb_name: wire_barrel_jack
+        width: 3
+        wire_style: panel_mount
+        wire_type: power
+      part_category: wire
+      part_style: panel_mount
+      part_type: power
+      taxonomy_1: oobb
+      taxonomy_10: 18_depth
+      taxonomy_11: panel_mount
+      taxonomy_12: bottom_solid
+      taxonomy_13: ''
+      taxonomy_14: ''
+      taxonomy_15: ''
+      taxonomy_2: part
+      taxonomy_3: electronic
+      taxonomy_4: wire
+      taxonomy_5: power
+      taxonomy_6: barrel_jack_2_1_mm
+      taxonomy_7: plate
+      taxonomy_8: 3_width
+      taxonomy_9: 3_height
+      url_chat: ''
+      width: 3
+    dict_data_files: {}
+    dict_data_files_exists: {}
+    file_output: label_oomp.svg
+    file_template: C:\gh\oomlout_oobb_electronic_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+    search_and_replace: []
+  file_test: label_oomp.pdf
+  retries_until_complete: 0
+oomp_key: oomp_oobb_part_electronic_wire_power_barrel_jack_2_1_mm_plate_3_width_3_height_18_depth_panel_mount_bottom_solid
+part_category: wire
+part_style: panel_mount
+part_type: power
+project_name: C:\gh\oomlout_oobb_electronic_version_5
+taxonomy_1: oobb
+taxonomy_10: 18_depth
+taxonomy_10_capital: 18 Depth
+taxonomy_10_first_letter: '1'
+taxonomy_10_first_letter_upper: '1'
+taxonomy_10_length_1: '1'
+taxonomy_10_length_2: '18'
+taxonomy_10_length_3: '18_'
+taxonomy_10_length_4: 18_d
+taxonomy_10_length_5: 18_de
+taxonomy_10_upper: 18_DEPTH
+taxonomy_10_upper_length_1: '1'
+taxonomy_10_upper_length_2: '18'
+taxonomy_10_upper_length_3: '18_'
+taxonomy_10_upper_length_4: 18_D
+taxonomy_10_upper_length_5: 18_DE
+taxonomy_11: panel_mount
+taxonomy_11_capital: Panel Mount
+taxonomy_11_first_letter: p
+taxonomy_11_first_letter_upper: P
+taxonomy_11_length_1: p
+taxonomy_11_length_2: pa
+taxonomy_11_length_3: pan
+taxonomy_11_length_4: pane
+taxonomy_11_length_5: panel
+taxonomy_11_upper: PANEL_MOUNT
+taxonomy_11_upper_length_1: P
+taxonomy_11_upper_length_2: PA
+taxonomy_11_upper_length_3: PAN
+taxonomy_11_upper_length_4: PANE
+taxonomy_11_upper_length_5: PANEL
+taxonomy_12: bottom_solid
+taxonomy_12_capital: Bottom Solid
+taxonomy_12_first_letter: b
+taxonomy_12_first_letter_upper: B
+taxonomy_12_length_1: b
+taxonomy_12_length_2: bo
+taxonomy_12_length_3: bot
+taxonomy_12_length_4: bott
+taxonomy_12_length_5: botto
+taxonomy_12_upper: BOTTOM_SOLID
+taxonomy_12_upper_length_1: B
+taxonomy_12_upper_length_2: BO
+taxonomy_12_upper_length_3: BOT
+taxonomy_12_upper_length_4: BOTT
+taxonomy_12_upper_length_5: BOTTO
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_1_capital: Oobb
+taxonomy_1_first_letter: o
+taxonomy_1_first_letter_upper: O
+taxonomy_1_length_1: o
+taxonomy_1_length_2: oo
+taxonomy_1_length_3: oob
+taxonomy_1_length_4: oobb
+taxonomy_1_length_5: oobb
+taxonomy_1_upper: OOBB
+taxonomy_1_upper_length_1: O
+taxonomy_1_upper_length_2: OO
+taxonomy_1_upper_length_3: OOB
+taxonomy_1_upper_length_4: OOBB
+taxonomy_1_upper_length_5: OOBB
+taxonomy_2: part
+taxonomy_2_capital: Part
+taxonomy_2_first_letter: p
+taxonomy_2_first_letter_upper: P
+taxonomy_2_length_1: p
+taxonomy_2_length_2: pa
+taxonomy_2_length_3: par
+taxonomy_2_length_4: part
+taxonomy_2_length_5: part
+taxonomy_2_upper: PART
+taxonomy_2_upper_length_1: P
+taxonomy_2_upper_length_2: PA
+taxonomy_2_upper_length_3: PAR
+taxonomy_2_upper_length_4: PART
+taxonomy_2_upper_length_5: PART
+taxonomy_3: electronic
+taxonomy_3_capital: Electronic
+taxonomy_3_first_letter: e
+taxonomy_3_first_letter_upper: E
+taxonomy_3_length_1: e
+taxonomy_3_length_2: el
+taxonomy_3_length_3: ele
+taxonomy_3_length_4: elec
+taxonomy_3_length_5: elect
+taxonomy_3_upper: ELECTRONIC
+taxonomy_3_upper_length_1: E
+taxonomy_3_upper_length_2: EL
+taxonomy_3_upper_length_3: ELE
+taxonomy_3_upper_length_4: ELEC
+taxonomy_3_upper_length_5: ELECT
+taxonomy_4: wire
+taxonomy_4_capital: Wire
+taxonomy_4_first_letter: w
+taxonomy_4_first_letter_upper: W
+taxonomy_4_length_1: w
+taxonomy_4_length_2: wi
+taxonomy_4_length_3: wir
+taxonomy_4_length_4: wire
+taxonomy_4_length_5: wire
+taxonomy_4_upper: WIRE
+taxonomy_4_upper_length_1: W
+taxonomy_4_upper_length_2: WI
+taxonomy_4_upper_length_3: WIR
+taxonomy_4_upper_length_4: WIRE
+taxonomy_4_upper_length_5: WIRE
+taxonomy_5: power
+taxonomy_5_capital: Power
+taxonomy_5_first_letter: p
+taxonomy_5_first_letter_upper: P
+taxonomy_5_length_1: p
+taxonomy_5_length_2: po
+taxonomy_5_length_3: pow
+taxonomy_5_length_4: powe
+taxonomy_5_length_5: power
+taxonomy_5_upper: POWER
+taxonomy_5_upper_length_1: P
+taxonomy_5_upper_length_2: PO
+taxonomy_5_upper_length_3: POW
+taxonomy_5_upper_length_4: POWE
+taxonomy_5_upper_length_5: POWER
+taxonomy_6: barrel_jack_2_1_mm
+taxonomy_6_capital: Barrel Jack 2.1 mm
+taxonomy_6_first_letter: b
+taxonomy_6_first_letter_upper: B
+taxonomy_6_length_1: b
+taxonomy_6_length_2: ba
+taxonomy_6_length_3: bar
+taxonomy_6_length_4: barr
+taxonomy_6_length_5: barre
+taxonomy_6_upper: BARREL_JACK_2_1_MM
+taxonomy_6_upper_length_1: B
+taxonomy_6_upper_length_2: BA
+taxonomy_6_upper_length_3: BAR
+taxonomy_6_upper_length_4: BARR
+taxonomy_6_upper_length_5: BARRE
+taxonomy_7: plate
+taxonomy_7_capital: Plate
+taxonomy_7_first_letter: p
+taxonomy_7_first_letter_upper: P
+taxonomy_7_length_1: p
+taxonomy_7_length_2: pl
+taxonomy_7_length_3: pla
+taxonomy_7_length_4: plat
+taxonomy_7_length_5: plate
+taxonomy_7_upper: PLATE
+taxonomy_7_upper_length_1: P
+taxonomy_7_upper_length_2: PL
+taxonomy_7_upper_length_3: PLA
+taxonomy_7_upper_length_4: PLAT
+taxonomy_7_upper_length_5: PLATE
+taxonomy_8: 3_width
+taxonomy_8_capital: 3 Width
+taxonomy_8_first_letter: '3'
+taxonomy_8_first_letter_upper: '3'
+taxonomy_8_length_1: '3'
+taxonomy_8_length_2: '3_'
+taxonomy_8_length_3: 3_w
+taxonomy_8_length_4: 3_wi
+taxonomy_8_length_5: 3_wid
+taxonomy_8_upper: 3_WIDTH
+taxonomy_8_upper_length_1: '3'
+taxonomy_8_upper_length_2: '3_'
+taxonomy_8_upper_length_3: 3_W
+taxonomy_8_upper_length_4: 3_WI
+taxonomy_8_upper_length_5: 3_WID
+taxonomy_9: 3_height
+taxonomy_9_capital: 3 Height
+taxonomy_9_first_letter: '3'
+taxonomy_9_first_letter_upper: '3'
+taxonomy_9_length_1: '3'
+taxonomy_9_length_2: '3_'
+taxonomy_9_length_3: 3_h
+taxonomy_9_length_4: 3_he
+taxonomy_9_length_5: 3_hei
+taxonomy_9_upper: 3_HEIGHT
+taxonomy_9_upper_length_1: '3'
+taxonomy_9_upper_length_2: '3_'
+taxonomy_9_upper_length_3: 3_H
+taxonomy_9_upper_length_4: 3_HE
+taxonomy_9_upper_length_5: 3_HEI
+thing:
+  bip_39_2_word_array:
+  - cupboard
+  - table
+  bip_39_2_word_no_space: cupboardtable
+  bip_39_2_word_space: cupboard table
+  bip_39_2_word_underscore: cupboard_table
+  bip_39_3_word_array:
+  - cupboard
+  - table
+  - hold
+  bip_39_3_word_no_space: cupboardtablehold
+  bip_39_3_word_space: cupboard table hold
+  bip_39_3_word_underscore: cupboard_table_hold
+  bip_39_full_array:
+  - cupboard
+  - table
+  - hold
+  - grant
+  - net
+  - field
+  - settle
+  - pool
+  - girl
+  - main
+  - small
+  - swallow
+  bip_39_full_no_space: cupboardtableholdgrantnetfieldsettlepoolgirlmainsmallswallow
+  bip_39_full_space: cupboard table hold grant net field settle pool girl main small
+    swallow
+  bip_39_full_underscore: cupboard_table_hold_grant_net_field_settle_pool_girl_main_small_swallow
+  bottom_solid: true
+  classification: oobb
+  color: ''
+  components:
+  - - objects:
+      - module: oobb_rounded_rectangle_edges
+        module_kwargs:
+          radius: 7
+          radius_bottom: 1.5
+          radius_top: 0
+          size:
+          - 44
+          - 44
+          - 18
+        pos:
+        - 0
+        - 0
+        - 0
+        shape: raw_scad
+        source: "module oobb_rounded_rectangle_edges(size, radius, radius_top, radius_bottom)\
+          \ {\n      rt=radius_top; rb=radius_bottom; depth=size[2]; n=16;\n     \
+          \ lower=rb==0 ? [[radius,0]] :\n        [for(i=[0:n]) let(a=-90+90*i/n)\
+          \ [radius-rb+rb*cos(a),rb+rb*sin(a)]];\n      upper=rt==0 ? [[radius,depth]]\
+          \ :\n        [for(i=[0:n]) let(a=90*i/n) [radius-rt+rt*cos(a),depth-rt+rt*sin(a)]];\n\
+          \      hull() for(x=[-size[0]/2+radius,size[0]/2-radius])\n        for(y=[-size[1]/2+radius,size[1]/2-radius])\n\
+          \          translate([x,y,0]) rotate_extrude()\n            polygon(concat([[0,0]],lower,upper,[[0,depth]]));\n\
+          \    }"
+        type: positive
+      pos:
+      - 0
+      - 9.0
+      - 22.0
+      rot:
+      - 0
+      - -90
+      - 90
+      type: rotation
+      typetype: positive
+  - - h: 4.4
+      points:
+      - &id001 !!python/tuple
+        - 3.6
+        - 2.163330765278394
+      - &id002 !!python/tuple
+        - 3.483900274204617
+        - 2.3457277931160294
+      - &id003 !!python/tuple
+        - 3.3585678528190446
+        - 2.5219084000039484
+      - &id004 !!python/tuple
+        - 3.2243348797059532
+        - 2.691405689135623
+      - &id005 !!python/tuple
+        - 3.08155708610946
+        - 2.853770475186919
+      - &id006 !!python/tuple
+        - 2.9306128479305835
+        - 3.008572474703609
+      - &id007 !!python/tuple
+        - 2.7719021829920267
+        - 3.1554014463969615
+      - &id008 !!python/tuple
+        - 2.605845690949625
+        - 3.2938682783255424
+      - &id009 !!python/tuple
+        - 2.4328834386598124
+        - 3.423606019082045
+      - &id010 !!python/tuple
+        - 2.253473793956998
+        - 3.544270850252426
+      - &id011 !!python/tuple
+        - 2.06809221093146
+        - 3.6555429975702145
+      - &id012 !!python/tuple
+        - 1.8772299699268895
+        - 3.757127578351352
+      - &id013 !!python/tuple
+        - 1.6813928755967382
+        - 3.8487553829637617
+      - &id014 !!python/tuple
+        - 1.4810999164696423
+        - 3.9301835882606833
+      - &id015 !!python/tuple
+        - 1.2768818895762075
+        - 4.001196401087092
+      - &id016 !!python/tuple
+        - 1.0692799937820552
+        - 4.061605630153849
+      - &id017 !!python/tuple
+        - 0.8588443955549228
+        - 4.111251184764062
+      - &id018 !!python/tuple
+        - 0.6461327709667014
+        - 4.150001499069957
+      - &id019 !!python/tuple
+        - 0.43170882779423286
+        - 4.177753880735978
+      - &id020 !!python/tuple
+        - 0.21614081163548213
+        - 4.194434783084075
+      - &id021 !!python/tuple
+        - 2.571758278209442e-16
+        - 4.2
+      - &id022 !!python/tuple
+        - -0.21614081163548163
+        - 4.194434783084076
+      - &id023 !!python/tuple
+        - -0.4317088277942323
+        - 4.177753880735978
+      - &id024 !!python/tuple
+        - -0.6461327709667009
+        - 4.150001499069957
+      - &id025 !!python/tuple
+        - -0.8588443955549223
+        - 4.111251184764062
+      - &id026 !!python/tuple
+        - -1.0692799937820545
+        - 4.061605630153849
+      - &id027 !!python/tuple
+        - -1.2768818895762069
+        - 4.001196401087092
+      - &id028 !!python/tuple
+        - -1.4810999164696417
+        - 3.9301835882606833
+      - &id029 !!python/tuple
+        - -1.6813928755967378
+        - 3.848755382963762
+      - &id030 !!python/tuple
+        - -1.877229969926888
+        - 3.7571275783513522
+      - &id031 !!python/tuple
+        - -2.0680922109314603
+        - 3.655542997570214
+      - &id032 !!python/tuple
+        - -2.253473793956997
+        - 3.5442708502524267
+      - &id033 !!python/tuple
+        - -2.432883438659812
+        - 3.423606019082045
+      - &id034 !!python/tuple
+        - -2.605845690949623
+        - 3.2938682783255437
+      - &id035 !!python/tuple
+        - -2.7719021829920263
+        - 3.155401446396962
+      - &id036 !!python/tuple
+        - -2.930612847930583
+        - 3.0085724747036093
+      - &id037 !!python/tuple
+        - -3.081557086109459
+        - 2.853770475186921
+      - &id038 !!python/tuple
+        - -3.2243348797059537
+        - 2.691405689135623
+      - &id039 !!python/tuple
+        - -3.3585678528190446
+        - 2.5219084000039484
+      - &id040 !!python/tuple
+        - -3.483900274204617
+        - 2.3457277931160294
+      - &id041 !!python/tuple
+        - -3.6
+        - 2.1633307652783946
+      - &id042 !!python/tuple
+        - -3.6
+        - -2.163330765278394
+      - &id043 !!python/tuple
+        - -3.483900274204617
+        - -2.3457277931160294
+      - &id044 !!python/tuple
+        - -3.3585678528190446
+        - -2.5219084000039484
+      - &id045 !!python/tuple
+        - -3.2243348797059532
+        - -2.691405689135623
+      - &id046 !!python/tuple
+        - -3.08155708610946
+        - -2.853770475186919
+      - &id047 !!python/tuple
+        - -2.9306128479305835
+        - -3.008572474703609
+      - &id048 !!python/tuple
+        - -2.7719021829920267
+        - -3.1554014463969615
+      - &id049 !!python/tuple
+        - -2.605845690949625
+        - -3.2938682783255424
+      - &id050 !!python/tuple
+        - -2.4328834386598124
+        - -3.423606019082045
+      - &id051 !!python/tuple
+        - -2.253473793956998
+        - -3.544270850252426
+      - &id052 !!python/tuple
+        - -2.06809221093146
+        - -3.6555429975702145
+      - &id053 !!python/tuple
+        - -1.8772299699268895
+        - -3.757127578351352
+      - &id054 !!python/tuple
+        - -1.6813928755967382
+        - -3.8487553829637617
+      - &id055 !!python/tuple
+        - -1.4810999164696423
+        - -3.9301835882606833
+      - &id056 !!python/tuple
+        - -1.2768818895762075
+        - -4.001196401087092
+      - &id057 !!python/tuple
+        - -1.0692799937820552
+        - -4.061605630153849
+      - &id058 !!python/tuple
+        - -0.8588443955549228
+        - -4.111251184764062
+      - &id059 !!python/tuple
+        - -0.6461327709667014
+        - -4.150001499069957
+      - &id060 !!python/tuple
+        - -0.43170882779423286
+        - -4.177753880735978
+      - &id061 !!python/tuple
+        - -0.21614081163548213
+        - -4.194434783084075
+      - &id062 !!python/tuple
+        - -2.571758278209442e-16
+        - -4.2
+      - &id063 !!python/tuple
+        - 0.21614081163548163
+        - -4.194434783084076
+      - &id064 !!python/tuple
+        - 0.4317088277942323
+        - -4.177753880735978
+      - &id065 !!python/tuple
+        - 0.6461327709667009
+        - -4.150001499069957
+      - &id066 !!python/tuple
+        - 0.8588443955549223
+        - -4.111251184764062
+      - &id067 !!python/tuple
+        - 1.0692799937820545
+        - -4.061605630153849
+      - &id068 !!python/tuple
+        - 1.2768818895762069
+        - -4.001196401087092
+      - &id069 !!python/tuple
+        - 1.4810999164696417
+        - -3.9301835882606833
+      - &id070 !!python/tuple
+        - 1.6813928755967378
+        - -3.848755382963762
+      - &id071 !!python/tuple
+        - 1.877229969926888
+        - -3.7571275783513522
+      - &id072 !!python/tuple
+        - 2.0680922109314603
+        - -3.655542997570214
+      - &id073 !!python/tuple
+        - 2.253473793956997
+        - -3.5442708502524267
+      - &id074 !!python/tuple
+        - 2.432883438659812
+        - -3.423606019082045
+      - &id075 !!python/tuple
+        - 2.605845690949623
+        - -3.2938682783255437
+      - &id076 !!python/tuple
+        - 2.7719021829920263
+        - -3.155401446396962
+      - &id077 !!python/tuple
+        - 2.930612847930583
+        - -3.0085724747036093
+      - &id078 !!python/tuple
+        - 3.081557086109459
+        - -2.853770475186921
+      - &id079 !!python/tuple
+        - 3.2243348797059537
+        - -2.691405689135623
+      - &id080 !!python/tuple
+        - 3.3585678528190446
+        - -2.5219084000039484
+      - &id081 !!python/tuple
+        - 3.483900274204617
+        - -2.3457277931160294
+      - &id082 !!python/tuple
+        - 3.6
+        - -2.1633307652783946
+      pos:
+      - 0
+      - 0
+      - -1
+      shape: polygon
+      type: negative
+  - - h: 17.5
+      points:
+      - &id083 !!python/tuple
+        - -10.0
+        - 2.4
+      - &id084 !!python/tuple
+        - 10.0
+        - 2.4
+      - &id085 !!python/tuple
+        - 10.0
+        - 31.0
+      - &id086 !!python/tuple
+        - 0
+        - 41.0
+      - &id087 !!python/tuple
+        - -10.0
+        - 31.0
+      pos:
+      - 0
+      - 7.5
+      - 0
+      rot:
+      - 90
+      - 0
+      - 0
+      shape: polygon
+      type: negative
+  - - depth: 20
+      h: 20
+      inclusion: laser
+      pos:
+      - -15
+      - 10.0
+      - 7.0
+      r: 3.0
+      rot:
+      - 90
+      - 0
+      - 0
+      shape: cylinder
+      type: negative
+    - depth: 20
+      h: 20
+      inclusion: 3dpr
+      pos:
+      - -15
+      - 10.0
+      - 7.0
+      r: 3.25
+      rot:
+      - 90
+      - 0
+      - 0
+      shape: cylinder
+      type: negative
+    - depth: 20
+      h: 20
+      inclusion: 'true'
+      pos:
+      - -15
+      - 10.0
+      - 7.0
+      r: 3.0
+      rot:
+      - 90
+      - 0
+      - 0
+      shape: cylinder
+      type: negative
+  - - depth: 20
+      h: 20
+      inclusion: laser
+      pos:
+      - -15
+      - 10.0
+      - 22.0
+      r: 3.0
+      rot:
+      - 90
+      - 0
+      - 0
+      shape: cylinder
+      type: negative
+    - depth: 20
+      h: 20
+      inclusion: 3dpr
+      pos:
+      - -15
+      - 10.0
+      - 22.0
+      r: 3.25
+      rot:
+      - 90
+      - 0
+      - 0
+      shape: cylinder
+      type: negative
+    - depth: 20
+      h: 20
+      inclusion: 'true'
+      pos:
+      - -15
+      - 10.0
+      - 22.0
+      r: 3.0
+      rot:
+      - 90
+      - 0
+      - 0
+      shape: cylinder
+      type: negative
+  - - depth: 20
+      h: 20
+      inclusion: laser
+      pos:
+      - -15
+      - 10.0
+      - 37.0
+      r: 3.0
+      rot:
+      - 90
+      - 0
+      - 0
+      shape: cylinder
+      type: negative
+    - depth: 20
+      h: 20
+      inclusion: 3dpr
+      pos:
+      - -15
+      - 10.0
+      - 37.0
+      r: 3.25
+      rot:
+      - 90
+      - 0
+      - 0
+      shape: cylinder
+      type: negative
+    - depth: 20
+      h: 20
+      inclusion: 'true'
+      pos:
+      - -15
+      - 10.0
+      - 37.0
+      r: 3.0
+      rot:
+      - 90
+      - 0
+      - 0
+      shape: cylinder
+      type: negative
+  - - depth: 20
+      h: 20
+      inclusion: laser
+      pos:
+      - -15
+      - 10.0
+      - 14.5
+      r: 1.5
+      rot:
+      - 90
+      - 0
+      - 0
+      shape: cylinder
+      type: negative
+    - depth: 20
+      h: 20
+      inclusion: 3dpr
+      pos:
+      - -15
+      - 10.0
+      - 14.5
+      r: 1.8
+      rot:
+      - 90
+      - 0
+      - 0
+      shape: cylinder
+      type: negative
+    - depth: 20
+      h: 20
+      inclusion: 'true'
+      pos:
+      - -15
+      - 10.0
+      - 14.5
+      r: 1.5
+      rot:
+      - 90
+      - 0
+      - 0
+      shape: cylinder
+      type: negative
+  - - depth: 20
+      h: 20
+      inclusion: laser
+      pos:
+      - -15
+      - 10.0
+      - 29.5
+      r: 1.5
+      rot:
+      - 90
+      - 0
+      - 0
+      shape: cylinder
+      type: negative
+    - depth: 20
+      h: 20
+      inclusion: 3dpr
+      pos:
+      - -15
+      - 10.0
+      - 29.5
+      r: 1.8
+      rot:
+      - 90
+      - 0
+      - 0
+      shape: cylinder
+      type: negative
+    - depth: 20
+      h: 20
+      inclusion: 'true'
+      pos:
+      - -15
+      - 10.0
+      - 29.5
+      r: 1.5
+      rot:
+      - 90
+      - 0
+      - 0
+      shape: cylinder
+      type: negative
+  - - depth: 20
+      h: 20
+      inclusion: laser
+      pos:
+      - 15
+      - 10.0
+      - 7.0
+      r: 3.0
+      rot:
+      - 90
+      - 0
+      - 0
+      shape: cylinder
+      type: negative
+    - depth: 20
+      h: 20
+      inclusion: 3dpr
+      pos:
+      - 15
+      - 10.0
+      - 7.0
+      r: 3.25
+      rot:
+      - 90
+      - 0
+      - 0
+      shape: cylinder
+      type: negative
+    - depth: 20
+      h: 20
+      inclusion: 'true'
+      pos:
+      - 15
+      - 10.0
+      - 7.0
+      r: 3.0
+      rot:
+      - 90
+      - 0
+      - 0
+      shape: cylinder
+      type: negative
+  - - depth: 20
+      h: 20
+      inclusion: laser
+      pos:
+      - 15
+      - 10.0
+      - 22.0
+      r: 3.0
+      rot:
+      - 90
+      - 0
+      - 0
+      shape: cylinder
+      type: negative
+    - depth: 20
+      h: 20
+      inclusion: 3dpr
+      pos:
+      - 15
+      - 10.0
+      - 22.0
+      r: 3.25
+      rot:
+      - 90
+      - 0
+      - 0
+      shape: cylinder
+      type: negative
+    - depth: 20
+      h: 20
+      inclusion: 'true'
+      pos:
+      - 15
+      - 10.0
+      - 22.0
+      r: 3.0
+      rot:
+      - 90
+      - 0
+      - 0
+      shape: cylinder
+      type: negative
+  - - depth: 20
+      h: 20
+      inclusion: laser
+      pos:
+      - 15
+      - 10.0
+      - 37.0
+      r: 3.0
+      rot:
+      - 90
+      - 0
+      - 0
+      shape: cylinder
+      type: negative
+    - depth: 20
+      h: 20
+      inclusion: 3dpr
+      pos:
+      - 15
+      - 10.0
+      - 37.0
+      r: 3.25
+      rot:
+      - 90
+      - 0
+      - 0
+      shape: cylinder
+      type: negative
+    - depth: 20
+      h: 20
+      inclusion: 'true'
+      pos:
+      - 15
+      - 10.0
+      - 37.0
+      r: 3.0
+      rot:
+      - 90
+      - 0
+      - 0
+      shape: cylinder
+      type: negative
+  - - depth: 20
+      h: 20
+      inclusion: laser
+      pos:
+      - 15
+      - 10.0
+      - 14.5
+      r: 1.5
+      rot:
+      - 90
+      - 0
+      - 0
+      shape: cylinder
+      type: negative
+    - depth: 20
+      h: 20
+      inclusion: 3dpr
+      pos:
+      - 15
+      - 10.0
+      - 14.5
+      r: 1.8
+      rot:
+      - 90
+      - 0
+      - 0
+      shape: cylinder
+      type: negative
+    - depth: 20
+      h: 20
+      inclusion: 'true'
+      pos:
+      - 15
+      - 10.0
+      - 14.5
+      r: 1.5
+      rot:
+      - 90
+      - 0
+      - 0
+      shape: cylinder
+      type: negative
+  - - depth: 20
+      h: 20
+      inclusion: laser
+      pos:
+      - 15
+      - 10.0
+      - 29.5
+      r: 1.5
+      rot:
+      - 90
+      - 0
+      - 0
+      shape: cylinder
+      type: negative
+    - depth: 20
+      h: 20
+      inclusion: 3dpr
+      pos:
+      - 15
+      - 10.0
+      - 29.5
+      r: 1.8
+      rot:
+      - 90
+      - 0
+      - 0
+      shape: cylinder
+      type: negative
+    - depth: 20
+      h: 20
+      inclusion: 'true'
+      pos:
+      - 15
+      - 10.0
+      - 29.5
+      r: 1.5
+      rot:
+      - 90
+      - 0
+      - 0
+      shape: cylinder
+      type: negative
+  - - depth: 20
+      h: 20
+      inclusion: laser
+      pos:
+      - -7.5
+      - 10.0
+      - 37.0
+      r: 1.5
+      rot:
+      - 90
+      - 0
+      - 0
+      shape: cylinder
+      type: negative
+    - depth: 20
+      h: 20
+      inclusion: 3dpr
+      pos:
+      - -7.5
+      - 10.0
+      - 37.0
+      r: 1.8
+      rot:
+      - 90
+      - 0
+      - 0
+      shape: cylinder
+      type: negative
+    - depth: 20
+      h: 20
+      inclusion: 'true'
+      pos:
+      - -7.5
+      - 10.0
+      - 37.0
+      r: 1.5
+      rot:
+      - 90
+      - 0
+      - 0
+      shape: cylinder
+      type: negative
+  - - depth: 20
+      h: 20
+      inclusion: laser
+      pos:
+      - 7.5
+      - 10.0
+      - 37.0
+      r: 1.5
+      rot:
+      - 90
+      - 0
+      - 0
+      shape: cylinder
+      type: negative
+    - depth: 20
+      h: 20
+      inclusion: 3dpr
+      pos:
+      - 7.5
+      - 10.0
+      - 37.0
+      r: 1.8
+      rot:
+      - 90
+      - 0
+      - 0
+      shape: cylinder
+      type: negative
+    - depth: 20
+      h: 20
+      inclusion: 'true'
+      pos:
+      - 7.5
+      - 10.0
+      - 37.0
+      r: 1.5
+      rot:
+      - 90
+      - 0
+      - 0
+      shape: cylinder
+      type: negative
+  components_objects:
+  - pos:
+    - 0
+    - 9.0
+    - 22.0
+    radius: 7
+    radius_bottom: 1.5
+    radius_top: 0
+    rot:
+    - 0
+    - -90
+    - 90
+    shape: oobb_rounded_rectangle_rounded
+    size:
+    - 44
+    - 44
+    - 18
+    type: positive
+  - h: 4.4
+    points:
+    - *id001
+    - *id002
+    - *id003
+    - *id004
+    - *id005
+    - *id006
+    - *id007
+    - *id008
+    - *id009
+    - *id010
+    - *id011
+    - *id012
+    - *id013
+    - *id014
+    - *id015
+    - *id016
+    - *id017
+    - *id018
+    - *id019
+    - *id020
+    - *id021
+    - *id022
+    - *id023
+    - *id024
+    - *id025
+    - *id026
+    - *id027
+    - *id028
+    - *id029
+    - *id030
+    - *id031
+    - *id032
+    - *id033
+    - *id034
+    - *id035
+    - *id036
+    - *id037
+    - *id038
+    - *id039
+    - *id040
+    - *id041
+    - *id042
+    - *id043
+    - *id044
+    - *id045
+    - *id046
+    - *id047
+    - *id048
+    - *id049
+    - *id050
+    - *id051
+    - *id052
+    - *id053
+    - *id054
+    - *id055
+    - *id056
+    - *id057
+    - *id058
+    - *id059
+    - *id060
+    - *id061
+    - *id062
+    - *id063
+    - *id064
+    - *id065
+    - *id066
+    - *id067
+    - *id068
+    - *id069
+    - *id070
+    - *id071
+    - *id072
+    - *id073
+    - *id074
+    - *id075
+    - *id076
+    - *id077
+    - *id078
+    - *id079
+    - *id080
+    - *id081
+    - *id082
+    pos:
+    - 0
+    - 0
+    - -1
+    shape: polygon
+    type: negative
+  - h: 17.5
+    points:
+    - *id083
+    - *id084
+    - *id085
+    - *id086
+    - *id087
+    pos:
+    - 0
+    - 7.5
+    - 0
+    rot:
+    - 90
+    - 0
+    - 0
+    shape: polygon
+    type: negative
+  - depth: 20
+    pos:
+    - -15
+    - 10.0
+    - 7.0
+    radius_name: m6
+    rot:
+    - 90
+    - 0
+    - 0
+    shape: oobb_hole
+    type: negative
+  - depth: 20
+    pos:
+    - -15
+    - 10.0
+    - 22.0
+    radius_name: m6
+    rot:
+    - 90
+    - 0
+    - 0
+    shape: oobb_hole
+    type: negative
+  - depth: 20
+    pos:
+    - -15
+    - 10.0
+    - 37.0
+    radius_name: m6
+    rot:
+    - 90
+    - 0
+    - 0
+    shape: oobb_hole
+    type: negative
+  - depth: 20
+    pos:
+    - -15
+    - 10.0
+    - 14.5
+    radius_name: m3
+    rot:
+    - 90
+    - 0
+    - 0
+    shape: oobb_hole
+    type: negative
+  - depth: 20
+    pos:
+    - -15
+    - 10.0
+    - 29.5
+    radius_name: m3
+    rot:
+    - 90
+    - 0
+    - 0
+    shape: oobb_hole
+    type: negative
+  - depth: 20
+    pos:
+    - 15
+    - 10.0
+    - 7.0
+    radius_name: m6
+    rot:
+    - 90
+    - 0
+    - 0
+    shape: oobb_hole
+    type: negative
+  - depth: 20
+    pos:
+    - 15
+    - 10.0
+    - 22.0
+    radius_name: m6
+    rot:
+    - 90
+    - 0
+    - 0
+    shape: oobb_hole
+    type: negative
+  - depth: 20
+    pos:
+    - 15
+    - 10.0
+    - 37.0
+    radius_name: m6
+    rot:
+    - 90
+    - 0
+    - 0
+    shape: oobb_hole
+    type: negative
+  - depth: 20
+    pos:
+    - 15
+    - 10.0
+    - 14.5
+    radius_name: m3
+    rot:
+    - 90
+    - 0
+    - 0
+    shape: oobb_hole
+    type: negative
+  - depth: 20
+    pos:
+    - 15
+    - 10.0
+    - 29.5
+    radius_name: m3
+    rot:
+    - 90
+    - 0
+    - 0
+    shape: oobb_hole
+    type: negative
+  - depth: 20
+    pos:
+    - -7.5
+    - 10.0
+    - 37.0
+    radius_name: m3
+    rot:
+    - 90
+    - 0
+    - 0
+    shape: oobb_hole
+    type: negative
+  - depth: 20
+    pos:
+    - 7.5
+    - 10.0
+    - 37.0
+    radius_name: m3
+    rot:
+    - 90
+    - 0
+    - 0
+    shape: oobb_hole
+    type: negative
+  components_string:
+  - oobb_rounded_rectangle_rounded_shape_positive_type_0_9.0_22.0_pos_44_44_18_size_7_radius_0_radius_top_1.5_radius_bottom_0_-90_90_rot
+  - polygon_shape_negative_type_0_0_-1_pos_(3.6_2.163330765278394)_(3.483900274204617_2.3457277931160294)_(3.3585678528190446_2.5219084000039484)_(3.2243348797059532_2.691405689135623)_(3.08155708610946_2.853770475186919)_(2.9306128479305835_3.008572474703609)_(2.7719021829920267_3.1554014463969615)_(2.605845690949625_3.2938682783255424)_(2.4328834386598124_3.423606019082045)_(2.253473793956998_3.544270850252426)_(2.06809221093146_3.6555429975702145)_(1.8772299699268895_3.757127578351352)_(1.6813928755967382_3.8487553829637617)_(1.4810999164696423_3.9301835882606833)_(1.2768818895762075_4.001196401087092)_(1.0692799937820552_4.061605630153849)_(0.8588443955549228_4.111251184764062)_(0.6461327709667014_4.150001499069957)_(0.43170882779423286_4.177753880735978)_(0.21614081163548213_4.194434783084075)_(2.571758278209442e-16_4.2)_(-0.21614081163548163_4.194434783084076)_(-0.4317088277942323_4.177753880735978)_(-0.6461327709667009_4.150001499069957)_(-0.8588443955549223_4.111251184764062)_(-1.0692799937820545_4.061605630153849)_(-1.2768818895762069_4.001196401087092)_(-1.4810999164696417_3.9301835882606833)_(-1.6813928755967378_3.848755382963762)_(-1.877229969926888_3.7571275783513522)_(-2.0680922109314603_3.655542997570214)_(-2.253473793956997_3.5442708502524267)_(-2.432883438659812_3.423606019082045)_(-2.605845690949623_3.2938682783255437)_(-2.7719021829920263_3.155401446396962)_(-2.930612847930583_3.0085724747036093)_(-3.081557086109459_2.853770475186921)_(-3.2243348797059537_2.691405689135623)_(-3.3585678528190446_2.5219084000039484)_(-3.483900274204617_2.3457277931160294)_(-3.6_2.1633307652783946)_(-3.6_-2.163330765278394)_(-3.483900274204617_-2.3457277931160294)_(-3.3585678528190446_-2.5219084000039484)_(-3.2243348797059532_-2.691405689135623)_(-3.08155708610946_-2.853770475186919)_(-2.9306128479305835_-3.008572474703609)_(-2.7719021829920267_-3.1554014463969615)_(-2.605845690949625_-3.2938682783255424)_(-2.4328834386598124_-3.423606019082045)_(-2.253473793956998_-3.544270850252426)_(-2.06809221093146_-3.6555429975702145)_(-1.8772299699268895_-3.757127578351352)_(-1.6813928755967382_-3.8487553829637617)_(-1.4810999164696423_-3.9301835882606833)_(-1.2768818895762075_-4.001196401087092)_(-1.0692799937820552_-4.061605630153849)_(-0.8588443955549228_-4.111251184764062)_(-0.6461327709667014_-4.150001499069957)_(-0.43170882779423286_-4.177753880735978)_(-0.21614081163548213_-4.194434783084075)_(-2.571758278209442e-16_-4.2)_(0.21614081163548163_-4.194434783084076)_(0.4317088277942323_-4.177753880735978)_(0.6461327709667009_-4.150001499069957)_(0.8588443955549223_-4.111251184764062)_(1.0692799937820545_-4.061605630153849)_(1.2768818895762069_-4.001196401087092)_(1.4810999164696417_-3.9301835882606833)_(1.6813928755967378_-3.848755382963762)_(1.877229969926888_-3.7571275783513522)_(2.0680922109314603_-3.655542997570214)_(2.253473793956997_-3.5442708502524267)_(2.432883438659812_-3.423606019082045)_(2.605845690949623_-3.2938682783255437)_(2.7719021829920263_-3.155401446396962)_(2.930612847930583_-3.0085724747036093)_(3.081557086109459_-2.853770475186921)_(3.2243348797059537_-2.691405689135623)_(3.3585678528190446_-2.5219084000039484)_(3.483900274204617_-2.3457277931160294)_(3.6_-2.1633307652783946)_points_4.4_h
+  - polygon_shape_negative_type_0_7.5_0_pos_(-10.0_2.4)_(10.0_2.4)_(10.0_31.0)_(0_41.0)_(-10.0_31.0)_points_17.5_h_90_0_0_rot
+  - oobb_hole_shape_negative_type_m6_radius_name_20_depth_-15_10.0_7.0_pos_90_0_0_rot
+  - oobb_hole_shape_negative_type_m6_radius_name_20_depth_-15_10.0_22.0_pos_90_0_0_rot
+  - oobb_hole_shape_negative_type_m6_radius_name_20_depth_-15_10.0_37.0_pos_90_0_0_rot
+  - oobb_hole_shape_negative_type_m3_radius_name_20_depth_-15_10.0_14.5_pos_90_0_0_rot
+  - oobb_hole_shape_negative_type_m3_radius_name_20_depth_-15_10.0_29.5_pos_90_0_0_rot
+  - oobb_hole_shape_negative_type_m6_radius_name_20_depth_15_10.0_7.0_pos_90_0_0_rot
+  - oobb_hole_shape_negative_type_m6_radius_name_20_depth_15_10.0_22.0_pos_90_0_0_rot
+  - oobb_hole_shape_negative_type_m6_radius_name_20_depth_15_10.0_37.0_pos_90_0_0_rot
+  - oobb_hole_shape_negative_type_m3_radius_name_20_depth_15_10.0_14.5_pos_90_0_0_rot
+  - oobb_hole_shape_negative_type_m3_radius_name_20_depth_15_10.0_29.5_pos_90_0_0_rot
+  - oobb_hole_shape_negative_type_m3_radius_name_20_depth_-7.5_10.0_37.0_pos_90_0_0_rot
+  - oobb_hole_shape_negative_type_m3_radius_name_20_depth_7.5_10.0_37.0_pos_90_0_0_rot
+  depth: 18
+  description: C:\gh\oomlout oobb electronic version 5 wire barrel jack 3x3x0
+  description_extra: 18_depth
+  description_main: 3_width_3_height
+  directory: parts/oobb_part_electronic_wire_power_barrel_jack_2_1_mm_plate_3_width_3_height_18_depth_panel_mount_bottom_solid
+  filter: panel_mount_bottom_solid
+  hardware_id: electronic_connector_dc_power_jack_2_1_mm_x_5_5_mm_panel_mount_solder_lug_switch_electronics_dc_022b
+  height: 3
+  height_mm: 44
+  id: oobb_part_electronic_wire_power_barrel_jack_2_1_mm_plate_3_width_3_height_18_depth_panel_mount_bottom_solid
+  id_no_class: oobb_part_electronic_wire_power_barrel_jack_2_1_mm_plate_3_width_3_height_18_depth_panel_mount_bottom_solid
+  id_no_size: oobb_part_electronic_wire_power_barrel_jack_2_1_mm_plate_3_width_3_height_18_depth_panel_mount_bottom_solid
+  id_no_type: oobb_part_electronic_wire_power_barrel_jack_2_1_mm_plate_3_width_3_height_18_depth_panel_mount_bottom_solid
+  id_oobb: oobb_part_electronic_wire_power_barrel_jack_2_1_mm_plate_3_width_3_height_18_depth_panel_mount_bottom_solid
+  kwargs:
+    bottom_solid: true
+    depth: 18
+    filter: 18_depth_panel_mount
+    generate_stl: false
+    height: 3
+    modes:
+    - 3dpr
+    navigation: false
+    oobb_name: wire_barrel_jack
+    oomp_description_extra: 18_depth
+    oomp_description_main: wire_barrel_jack_3_width_3_height
+    oomp_mode: project
+    oomp_run: false
+    overwrite: true
+    save_type: none
+    typ: fast
+    type: C:\gh\oomlout_oobb_electronic_version_5_wire_barrel_jack
+    width: 3
+    wire_style: panel_mount
+    wire_type: power
+  link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_electronic_wire_power_barrel_jack_2_1_mm_plate_3_width_3_height_18_depth_panel_mount_bottom_solid
+  link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_electronic_wire_power_barrel_jack_2_1_mm_plate_3_width_3_height_18_depth_panel_mount_bottom_solid
+  link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_electronic_wire_power_barrel_jack_2_1_mm_plate_3_width_3_height_18_depth_panel_mount_bottom_solid
+  manufacturer: ''
+  md5: 35db9db232d94aabf11d406250cb31ed
+  md5_10: 35db9db232
+  md5_10_upper: 35DB9DB232
+  md5_5: 35db9
+  md5_5_upper: 35DB9
+  md5_6: 35db9d
+  md5_6_alpha: 23nh9
+  md5_6_alpha_upper: 23NH9
+  md5_6_upper: 35DB9D
+  name: Oobb Part Electronic Wire Power Barrel Jack 2 1 Mm Plate 3 Width 3 Height
+    18 Depth Panel Mount Bottom Solid
+  name_no_class: Oobb Part Electronic Wire Power Barrel Jack 2 1 Mm Plate 3 Width
+    3 Height 18 Depth Panel Mount Bottom Solid
+  name_no_size: Oobb Part Electronic Wire Power Barrel Jack 2 1 Mm Plate 3 Width 3
+    Height 18 Depth Panel Mount Bottom Solid
+  name_no_type: Oobb Part Electronic Wire Power Barrel Jack 2 1 Mm Plate 3 Width 3
+    Height 18 Depth Panel Mount Bottom Solid
+  name_proper: Oobb Part Electronic Wire Power Barrel Jack 2 1 Mm Plate 3 Width 3
+    Height 18 Depth Panel Mount Bottom Solid
+  name_short: C:\Gh\Oomlout Oobb Electronic Version 5
+  name_space: oobb part electronic wire power barrel jack 2 1 mm plate 3 width 3 height
+    18 depth panel mount bottom solid
+  name_text: Oobb Part C:\Gh\Oomlout Oobb Electronic Version 5 Wire Barrel Jack 3
+    Width 3 Height 18 Depth
+  name_upper: OOBB PART ELECTRONIC WIRE POWER BARREL JACK 2 1 MM PLATE 3 WIDTH 3 HEIGHT
+    18 DEPTH PANEL MOUNT BOTTOM SOLID
+  oobb_details:
+    bottom_solid: true
+    depth: 18
+    height: 3
+    oobb_name: wire_barrel_jack
+    width: 3
+    wire_style: panel_mount
+    wire_type: power
+  oobb_name: wire_barrel_jack
+  oomlout_ai_roboclick_1:
+    action_name: step_0_jinja_template_label_oomp.svg
+    actions:
+    - command: text_jinja_template
+      convert_to_pdf: false
+      convert_to_png: false
+      dict_data:
+        bottom_solid: true
+        depth: 18
+        directory: parts\oobb_part_electronic_wire_power_barrel_jack_2_1_mm_plate_3_width_3_height_18_depth_panel_mount_bottom_solid
+        hardware_id: electronic_connector_dc_power_jack_2_1_mm_x_5_5_mm_panel_mount_solder_lug_switch_electronics_dc_022b
+        height: 3
+        name: oobb_part_electronic_wire_power_barrel_jack_2_1_mm_plate_3_width_3_height_18_depth_panel_mount_bottom_solid
+        name_proper: Oobb Part Electronic Wire Power Barrel Jack 2 1 Mm Plate 3 Width
+          3 Height 18 Depth Panel Mount Bottom Solid
+        name_space: oobb part electronic wire power barrel jack 2 1 mm plate 3 width
+          3 height 18 depth panel mount bottom solid
+        name_upper: OOBB PART ELECTRONIC WIRE POWER BARREL JACK 2 1 MM PLATE 3 WIDTH
+          3 HEIGHT 18 DEPTH PANEL MOUNT BOTTOM SOLID
+        oobb_details:
+          bottom_solid: true
+          depth: 18
+          height: 3
+          oobb_name: wire_barrel_jack
+          width: 3
+          wire_style: panel_mount
+          wire_type: power
+        part_category: wire
+        part_style: panel_mount
+        part_type: power
+        taxonomy_1: oobb
+        taxonomy_10: 18_depth
+        taxonomy_11: panel_mount
+        taxonomy_12: bottom_solid
+        taxonomy_13: ''
+        taxonomy_14: ''
+        taxonomy_15: ''
+        taxonomy_2: part
+        taxonomy_3: electronic
+        taxonomy_4: wire
+        taxonomy_5: power
+        taxonomy_6: barrel_jack_2_1_mm
+        taxonomy_7: plate
+        taxonomy_8: 3_width
+        taxonomy_9: 3_height
+        url_chat: ''
+        width: 3
+      dict_data_files: {}
+      dict_data_files_exists: {}
+      file_output: label_oomp.svg
+      file_template: C:\gh\oomlout_oobb_electronic_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+      search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+  oomp_key: oomp_oobb_part_electronic_wire_power_barrel_jack_2_1_mm_plate_3_width_3_height_18_depth_panel_mount_bottom_solid
+  part_category: wire
+  part_number: ''
+  part_style: panel_mount
+  part_type: power
+  project_name: C:\gh\oomlout_oobb_electronic_version_5
+  short_name: ''
+  size: C:\gh\oomlout_oobb_electronic_version_5_wire_barrel_jack
+  taxonomy_1: oobb
+  taxonomy_10: 18_depth
+  taxonomy_10_capital: 18 Depth
+  taxonomy_10_first_letter: '1'
+  taxonomy_10_first_letter_upper: '1'
+  taxonomy_10_length_1: '1'
+  taxonomy_10_length_2: '18'
+  taxonomy_10_length_3: '18_'
+  taxonomy_10_length_4: 18_d
+  taxonomy_10_length_5: 18_de
+  taxonomy_10_upper: 18_DEPTH
+  taxonomy_10_upper_length_1: '1'
+  taxonomy_10_upper_length_2: '18'
+  taxonomy_10_upper_length_3: '18_'
+  taxonomy_10_upper_length_4: 18_D
+  taxonomy_10_upper_length_5: 18_DE
+  taxonomy_11: panel_mount
+  taxonomy_11_capital: Panel Mount
+  taxonomy_11_first_letter: p
+  taxonomy_11_first_letter_upper: P
+  taxonomy_11_length_1: p
+  taxonomy_11_length_2: pa
+  taxonomy_11_length_3: pan
+  taxonomy_11_length_4: pane
+  taxonomy_11_length_5: panel
+  taxonomy_11_upper: PANEL_MOUNT
+  taxonomy_11_upper_length_1: P
+  taxonomy_11_upper_length_2: PA
+  taxonomy_11_upper_length_3: PAN
+  taxonomy_11_upper_length_4: PANE
+  taxonomy_11_upper_length_5: PANEL
+  taxonomy_12: bottom_solid
+  taxonomy_12_capital: Bottom Solid
+  taxonomy_12_first_letter: b
+  taxonomy_12_first_letter_upper: B
+  taxonomy_12_length_1: b
+  taxonomy_12_length_2: bo
+  taxonomy_12_length_3: bot
+  taxonomy_12_length_4: bott
+  taxonomy_12_length_5: botto
+  taxonomy_12_upper: BOTTOM_SOLID
+  taxonomy_12_upper_length_1: B
+  taxonomy_12_upper_length_2: BO
+  taxonomy_12_upper_length_3: BOT
+  taxonomy_12_upper_length_4: BOTT
+  taxonomy_12_upper_length_5: BOTTO
+  taxonomy_13: ''
+  taxonomy_14: ''
+  taxonomy_15: ''
+  taxonomy_1_capital: Oobb
+  taxonomy_1_first_letter: o
+  taxonomy_1_first_letter_upper: O
+  taxonomy_1_length_1: o
+  taxonomy_1_length_2: oo
+  taxonomy_1_length_3: oob
+  taxonomy_1_length_4: oobb
+  taxonomy_1_length_5: oobb
+  taxonomy_1_upper: OOBB
+  taxonomy_1_upper_length_1: O
+  taxonomy_1_upper_length_2: OO
+  taxonomy_1_upper_length_3: OOB
+  taxonomy_1_upper_length_4: OOBB
+  taxonomy_1_upper_length_5: OOBB
+  taxonomy_2: part
+  taxonomy_2_capital: Part
+  taxonomy_2_first_letter: p
+  taxonomy_2_first_letter_upper: P
+  taxonomy_2_length_1: p
+  taxonomy_2_length_2: pa
+  taxonomy_2_length_3: par
+  taxonomy_2_length_4: part
+  taxonomy_2_length_5: part
+  taxonomy_2_upper: PART
+  taxonomy_2_upper_length_1: P
+  taxonomy_2_upper_length_2: PA
+  taxonomy_2_upper_length_3: PAR
+  taxonomy_2_upper_length_4: PART
+  taxonomy_2_upper_length_5: PART
+  taxonomy_3: electronic
+  taxonomy_3_capital: Electronic
+  taxonomy_3_first_letter: e
+  taxonomy_3_first_letter_upper: E
+  taxonomy_3_length_1: e
+  taxonomy_3_length_2: el
+  taxonomy_3_length_3: ele
+  taxonomy_3_length_4: elec
+  taxonomy_3_length_5: elect
+  taxonomy_3_upper: ELECTRONIC
+  taxonomy_3_upper_length_1: E
+  taxonomy_3_upper_length_2: EL
+  taxonomy_3_upper_length_3: ELE
+  taxonomy_3_upper_length_4: ELEC
+  taxonomy_3_upper_length_5: ELECT
+  taxonomy_4: wire
+  taxonomy_4_capital: Wire
+  taxonomy_4_first_letter: w
+  taxonomy_4_first_letter_upper: W
+  taxonomy_4_length_1: w
+  taxonomy_4_length_2: wi
+  taxonomy_4_length_3: wir
+  taxonomy_4_length_4: wire
+  taxonomy_4_length_5: wire
+  taxonomy_4_upper: WIRE
+  taxonomy_4_upper_length_1: W
+  taxonomy_4_upper_length_2: WI
+  taxonomy_4_upper_length_3: WIR
+  taxonomy_4_upper_length_4: WIRE
+  taxonomy_4_upper_length_5: WIRE
+  taxonomy_5: power
+  taxonomy_5_capital: Power
+  taxonomy_5_first_letter: p
+  taxonomy_5_first_letter_upper: P
+  taxonomy_5_length_1: p
+  taxonomy_5_length_2: po
+  taxonomy_5_length_3: pow
+  taxonomy_5_length_4: powe
+  taxonomy_5_length_5: power
+  taxonomy_5_upper: POWER
+  taxonomy_5_upper_length_1: P
+  taxonomy_5_upper_length_2: PO
+  taxonomy_5_upper_length_3: POW
+  taxonomy_5_upper_length_4: POWE
+  taxonomy_5_upper_length_5: POWER
+  taxonomy_6: barrel_jack_2_1_mm
+  taxonomy_6_capital: Barrel Jack 2.1 mm
+  taxonomy_6_first_letter: b
+  taxonomy_6_first_letter_upper: B
+  taxonomy_6_length_1: b
+  taxonomy_6_length_2: ba
+  taxonomy_6_length_3: bar
+  taxonomy_6_length_4: barr
+  taxonomy_6_length_5: barre
+  taxonomy_6_upper: BARREL_JACK_2_1_MM
+  taxonomy_6_upper_length_1: B
+  taxonomy_6_upper_length_2: BA
+  taxonomy_6_upper_length_3: BAR
+  taxonomy_6_upper_length_4: BARR
+  taxonomy_6_upper_length_5: BARRE
+  taxonomy_7: plate
+  taxonomy_7_capital: Plate
+  taxonomy_7_first_letter: p
+  taxonomy_7_first_letter_upper: P
+  taxonomy_7_length_1: p
+  taxonomy_7_length_2: pl
+  taxonomy_7_length_3: pla
+  taxonomy_7_length_4: plat
+  taxonomy_7_length_5: plate
+  taxonomy_7_upper: PLATE
+  taxonomy_7_upper_length_1: P
+  taxonomy_7_upper_length_2: PL
+  taxonomy_7_upper_length_3: PLA
+  taxonomy_7_upper_length_4: PLAT
+  taxonomy_7_upper_length_5: PLATE
+  taxonomy_8: 3_width
+  taxonomy_8_capital: 3 Width
+  taxonomy_8_first_letter: '3'
+  taxonomy_8_first_letter_upper: '3'
+  taxonomy_8_length_1: '3'
+  taxonomy_8_length_2: '3_'
+  taxonomy_8_length_3: 3_w
+  taxonomy_8_length_4: 3_wi
+  taxonomy_8_length_5: 3_wid
+  taxonomy_8_upper: 3_WIDTH
+  taxonomy_8_upper_length_1: '3'
+  taxonomy_8_upper_length_2: '3_'
+  taxonomy_8_upper_length_3: 3_W
+  taxonomy_8_upper_length_4: 3_WI
+  taxonomy_8_upper_length_5: 3_WID
+  taxonomy_9: 3_height
+  taxonomy_9_capital: 3 Height
+  taxonomy_9_first_letter: '3'
+  taxonomy_9_first_letter_upper: '3'
+  taxonomy_9_length_1: '3'
+  taxonomy_9_length_2: '3_'
+  taxonomy_9_length_3: 3_h
+  taxonomy_9_length_4: 3_he
+  taxonomy_9_length_5: 3_hei
+  taxonomy_9_upper: 3_HEIGHT
+  taxonomy_9_upper_length_1: '3'
+  taxonomy_9_upper_length_2: '3_'
+  taxonomy_9_upper_length_3: 3_H
+  taxonomy_9_upper_length_4: 3_HE
+  taxonomy_9_upper_length_5: 3_HEI
+  type: part
+  url_chat: ''
+  width: 3
+  width_mm: 44
+url_chat: ''
+width: 3

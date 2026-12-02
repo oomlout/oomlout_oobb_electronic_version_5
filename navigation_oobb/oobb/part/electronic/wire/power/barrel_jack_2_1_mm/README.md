@@ -5,5 +5,5 @@
 
 [Parent category](../)
 
-- [plate](plate/3_width/3_height/12_depth/)
+- [plate](plate/3_width/3_height/)
 <!-- oobb-presentation:end -->

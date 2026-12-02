@@ -1,0 +1,419 @@
+project: OOBB electronic parts
+source_paths_relative_to: repository root
+max_plates_per_file: 9
+total_plates: 32
+files:
+- file: working.3mf
+  sha256: 62ef8a7f95185451b83c15694aeb69aee05f0492159eff349a52db367c33e4d9
+  plates:
+  - plate: 1
+    catalogue_plate: 1
+    part_id: oobb_part_electronic_wire_basic_plate_3_width_3_height_4_depth
+    name: Basic wire holder
+    source_stls:
+    - parts/oobb_part_electronic_wire_basic_plate_3_width_3_height_4_depth/3dpr.stl
+    source_sha256:
+    - 15291ef310db09ba7b78b369b239ee55232501cfc6ee99f9e1b6c42eb073e16d
+    printed_pieces: 1
+    notes: Print one plate in the supplied orientation.
+  - plate: 2
+    catalogue_plate: 2
+    part_id: oobb_part_electronic_wire_power_plate_3_width_3_height_4_depth
+    name: Power wire holder
+    source_stls:
+    - parts/oobb_part_electronic_wire_power_plate_3_width_3_height_4_depth/3dpr.stl
+    source_sha256:
+    - 6db9bf286b2154e0e05e01448a11f404bc67c086cb30ea121d88920be896376c
+    printed_pieces: 1
+    notes: Print one plate in the supplied orientation.
+  - plate: 3
+    catalogue_plate: 3
+    part_id: oobb_part_electronic_wire_motor_plate_3_width_3_height_4_depth
+    name: Motor wire holder
+    source_stls:
+    - parts/oobb_part_electronic_wire_motor_plate_3_width_3_height_4_depth/3dpr.stl
+    source_sha256:
+    - 0da2c8440525a96702d66b819822c7d3f564ca34c749ec282e0fd862444464b3
+    printed_pieces: 1
+    notes: Print one plate in the supplied orientation.
+  - plate: 4
+    catalogue_plate: 4
+    part_id: oobb_part_electronic_wire_motor_stepper_plate_3_width_3_height_4_depth
+    name: Stepper motor wire holder
+    source_stls:
+    - parts/oobb_part_electronic_wire_motor_stepper_plate_3_width_3_height_4_depth/3dpr.stl
+    source_sha256:
+    - efbb4cc779d83c3c604497e614a9097866528fc50c301cdcc29d17c369aed67a
+    printed_pieces: 1
+    notes: Print one plate in the supplied orientation.
+  - plate: 5
+    catalogue_plate: 5
+    part_id: oobb_part_electronic_wire_i2c_plate_3_width_3_height_4_depth
+    name: I²C wire holder
+    source_stls:
+    - parts/oobb_part_electronic_wire_i2c_plate_3_width_3_height_4_depth/3dpr.stl
+    source_sha256:
+    - 6131715b9511e9e314b17c49306c8928db54b794ff8aa025f8d8ba22f5350992
+    printed_pieces: 1
+    notes: Print one plate in the supplied orientation.
+  - plate: 6
+    catalogue_plate: 6
+    part_id: oobb_part_electronic_wire_basic_plate_3_width_3_height_10_16_depth_triple_pin_header_3_multiple
+    name: Triple header · 3 rows
+    source_stls:
+    - parts/oobb_part_electronic_wire_basic_plate_3_width_3_height_10_16_depth_triple_pin_header_3_multiple/3dpr.stl
+    source_sha256:
+    - 6ce5195b72f0abf1cf36e681d15227e9f1205cbf915f3bc919484594ee02b568
+    printed_pieces: 2
+    notes: Print the base and top retainer together. Fit the retainer over the three
+      vertical header strips.
+  - plate: 7
+    catalogue_plate: 7
+    part_id: oobb_part_electronic_wire_basic_plate_3_width_3_height_7_62_depth_triple_pin_header_2_multiple
+    name: Triple header · 2 rows
+    source_stls:
+    - parts/oobb_part_electronic_wire_basic_plate_3_width_3_height_7_62_depth_triple_pin_header_2_multiple/3dpr.stl
+    source_sha256:
+    - 8d7e82d206f16a3c5c7dcaeae719c020da83f355920f6754bfae46d050f2b489
+    printed_pieces: 2
+    notes: Print the base and top retainer together. Fit the retainer over the three
+      vertical header strips.
+  - plate: 8
+    catalogue_plate: 8
+    part_id: oobb_part_electronic_wire_basic_plate_3_width_3_height_12_7_depth_triple_pin_header_4_multiple
+    name: Triple header · 4 rows
+    source_stls:
+    - parts/oobb_part_electronic_wire_basic_plate_3_width_3_height_12_7_depth_triple_pin_header_4_multiple/3dpr.stl
+    source_sha256:
+    - c5c1ad38edffeda8fca6e4af23ea9a41234ba81898ecfb9cdc807aebb2bb4a55
+    printed_pieces: 2
+    notes: Print the base and top retainer together. Fit the retainer over the three
+      vertical header strips.
+  - plate: 9
+    catalogue_plate: 9
+    part_id: oobb_part_electronic_wire_basic_plate_3_width_3_height_15_24_depth_triple_pin_header_5_multiple
+    name: Triple header · 5 rows
+    source_stls:
+    - parts/oobb_part_electronic_wire_basic_plate_3_width_3_height_15_24_depth_triple_pin_header_5_multiple/3dpr.stl
+    source_sha256:
+    - c654caaede619f787c8ee30a74a8270e5763f1d1316abc557ae8bfe6bc310842
+    printed_pieces: 2
+    notes: Print the base and top retainer together. Fit the retainer over the three
+      vertical header strips.
+- file: working_2.3mf
+  sha256: ff200a03050aa025c8f00717705925f4c6d427d5e2dac7f4bb4af91778dedb5d
+  plates:
+  - plate: 1
+    catalogue_plate: 10
+    part_id: oobb_part_electronic_wire_basic_plate_3_width_3_height_17_78_depth_triple_pin_header_6_multiple
+    name: Triple header · 6 rows
+    source_stls:
+    - parts/oobb_part_electronic_wire_basic_plate_3_width_3_height_17_78_depth_triple_pin_header_6_multiple/3dpr.stl
+    source_sha256:
+    - 0d19c9de8bed91d4fd79cfb8ae09f1119d618811d0d94bce9c43901b19c5af5b
+    printed_pieces: 2
+    notes: Print the base and top retainer together. Fit the retainer over the three
+      vertical header strips.
+  - plate: 2
+    catalogue_plate: 11
+    part_id: oobb_part_electronic_wire_basic_plate_3_width_3_height_20_32_depth_triple_pin_header_7_multiple
+    name: Triple header · 7 rows
+    source_stls:
+    - parts/oobb_part_electronic_wire_basic_plate_3_width_3_height_20_32_depth_triple_pin_header_7_multiple/3dpr.stl
+    source_sha256:
+    - 2f1713e6eb2d414aee9dc932697be3220d5b6c315a2d2f380431b41948e71810
+    printed_pieces: 2
+    notes: Print the base and top retainer together. Fit the retainer over the three
+      vertical header strips.
+  - plate: 3
+    catalogue_plate: 12
+    part_id: oobb_part_electronic_wire_basic_plate_3_width_3_height_22_86_depth_triple_pin_header_8_multiple
+    name: Triple header · 8 rows
+    source_stls:
+    - parts/oobb_part_electronic_wire_basic_plate_3_width_3_height_22_86_depth_triple_pin_header_8_multiple/3dpr.stl
+    source_sha256:
+    - 1bf1116b5094864f4546a7ce5c7a3c6e8445805203295aee626e612ee02d6523
+    printed_pieces: 2
+    notes: Print the base and top retainer together. Fit the retainer over the three
+      vertical header strips.
+  - plate: 4
+    catalogue_plate: 13
+    part_id: oobb_part_electronic_wire_basic_plate_3_width_3_height_25_4_depth_triple_pin_header_9_multiple
+    name: Triple header · 9 rows
+    source_stls:
+    - parts/oobb_part_electronic_wire_basic_plate_3_width_3_height_25_4_depth_triple_pin_header_9_multiple/3dpr.stl
+    source_sha256:
+    - 4e80291be23de7e7fa7c85bc4e1c8e4ac309f038476ddc6d15d34547677a4f7c
+    printed_pieces: 2
+    notes: Print the base and top retainer together. Fit the retainer over the three
+      vertical header strips.
+  - plate: 5
+    catalogue_plate: 14
+    part_id: oobb_part_electronic_wire_basic_plate_3_width_3_height_27_94_depth_triple_pin_header_10_multiple
+    name: Triple header · 10 rows
+    source_stls:
+    - parts/oobb_part_electronic_wire_basic_plate_3_width_3_height_27_94_depth_triple_pin_header_10_multiple/3dpr.stl
+    source_sha256:
+    - 0620914c87c2e4a0ed79ee79aaa61dc90640b2d5618942684145fcab616c0f28
+    printed_pieces: 2
+    notes: Print the base and top retainer together. Fit the retainer over the three
+      vertical header strips.
+  - plate: 6
+    catalogue_plate: 15
+    part_id: oobb_part_electronic_wire_power_barrel_jack_2_1_mm_plate_3_width_3_height_12_depth_inline
+    name: 2.1 mm barrel-jack plate · 3 × 3 OOBB · 12 mm · inline
+    source_stls:
+    - parts/oobb_part_electronic_wire_power_barrel_jack_2_1_mm_plate_3_width_3_height_12_depth_inline/3dpr.stl
+    source_sha256:
+    - f2bab60fda23f9d0ea02341ebb0720d07ff4051a751e520f1dc7b28475563de4
+    printed_pieces: 2
+    notes: Print both channel halves and stack them around the inline jack.
+  - plate: 7
+    catalogue_plate: 16
+    part_id: oobb_part_electronic_wire_power_barrel_jack_2_1_mm_plate_3_width_3_height_12_depth_inline_bottom_solid
+    name: 2.1 mm barrel-jack plate · 3 × 3 OOBB · 12 mm · inline · solid bottom
+    source_stls:
+    - parts/oobb_part_electronic_wire_power_barrel_jack_2_1_mm_plate_3_width_3_height_12_depth_inline_bottom_solid/3dpr.stl
+    source_sha256:
+    - 8afdea7a6134f9dd1d2af34a3e977ef36e1329e6d85a02837ca548ba2b99a083
+    printed_pieces: 2
+    notes: Print both channel halves and stack them around the inline jack.
+  - plate: 8
+    catalogue_plate: 17
+    part_id: oobb_part_electronic_wire_power_barrel_jack_2_1_mm_plate_3_width_3_height_18_depth_panel_mount
+    name: 2.1 mm barrel-jack plate · 3 × 3 OOBB · 18 mm · panel mount
+    source_stls:
+    - parts/oobb_part_electronic_wire_power_barrel_jack_2_1_mm_plate_3_width_3_height_18_depth_panel_mount/3dpr.stl
+    source_sha256:
+    - ef59e50d1d1240889534c23bc27a0008f28fde906ef4fd86895a9a6c31dda6cc
+    printed_pieces: 1
+    notes: Print the carrier plug-face down. Install the socket and retaining nut
+      after printing.
+  - plate: 9
+    catalogue_plate: 18
+    part_id: oobb_part_electronic_wire_power_barrel_jack_2_1_mm_plate_3_width_3_height_18_depth_panel_mount_bottom_solid
+    name: 2.1 mm barrel-jack plate · 3 × 3 OOBB · 18 mm · panel mount · solid bottom
+    source_stls:
+    - parts/oobb_part_electronic_wire_power_barrel_jack_2_1_mm_plate_3_width_3_height_18_depth_panel_mount_bottom_solid/3dpr.stl
+    source_sha256:
+    - c7aa4e48a76737bf60d106be71e8037db0f1b01bb51c0a977c11584bbd13d220
+    printed_pieces: 1
+    notes: Print the carrier plug-face down. Install the socket and retaining nut
+      after printing.
+- file: working_3.3mf
+  sha256: 6775108f0dcb9e7ddce2ad6fa5605b4ccc150a75af4a06b534ad04ae9a60c0d7
+  plates:
+  - plate: 1
+    catalogue_plate: 19
+    part_id: oobb_part_electronic_wire_power_barrel_jack_2_1_mm_plate_3_width_3_height_18_depth_panel_mount_bottom_solid_countersunk_style
+    name: 2.1 mm barrel-jack plate · 3 × 3 OOBB · 18 mm · panel mount · solid bottom
+      · M3 countersunk
+    source_stls:
+    - parts/oobb_part_electronic_wire_power_barrel_jack_2_1_mm_plate_3_width_3_height_18_depth_panel_mount_bottom_solid_countersunk_style/3dpr.stl
+    source_sha256:
+    - 7f4404e72a8cef87aecf8f6ffda7fe6c3e8286ef32d095d5ad0ed2ec19b1491b
+    printed_pieces: 1
+    notes: Print the carrier plug-face down. Install the socket and retaining nut
+      after printing.
+  - plate: 2
+    catalogue_plate: 20
+    part_id: oobb_part_electronic_wire_power_barrel_jack_2_1_mm_plate_3_width_3_height_18_depth_panel_mount_bottom_solid_nut_style
+    name: 2.1 mm barrel-jack plate · 3 × 3 OOBB · 18 mm · panel mount · solid bottom
+      · M3 captive nut
+    source_stls:
+    - parts/oobb_part_electronic_wire_power_barrel_jack_2_1_mm_plate_3_width_3_height_18_depth_panel_mount_bottom_solid_nut_style/3dpr.stl
+    source_sha256:
+    - ecfd0e5801748cd5bffec124fbba87ebfc8ee828691ac8e32cf60d8e14f6ce50
+    printed_pieces: 1
+    notes: Print the carrier plug-face down. Install the socket and retaining nut
+      after printing.
+  - plate: 3
+    catalogue_plate: 21
+    part_id: oobb_part_electronic_spacer_big_plate_3_width_3_height_4_depth
+    name: Big spacer · 3 × 3 OOBB · 4 mm
+    source_stls:
+    - parts/oobb_part_electronic_spacer_big_plate_3_width_3_height_4_depth/3dpr.stl
+    source_sha256:
+    - bc92138b1763f06a18476d8164beed92af5cb7c211fb1fef9db313802c503c78
+    printed_pieces: 1
+    notes: Print one plate in the supplied orientation.
+  - plate: 4
+    catalogue_plate: 22
+    part_id: oobb_part_electronic_spacer_big_plate_3_width_3_height_4_depth_countersunk_style
+    name: Big spacer · 3 × 3 OOBB · 4 mm · countersunk style
+    source_stls:
+    - parts/oobb_part_electronic_spacer_big_plate_3_width_3_height_4_depth_countersunk_style/3dpr.stl
+    source_sha256:
+    - e985c7071da068155beda24c962a1ee39a6de5a8841e1d37198837c328553e4f
+    printed_pieces: 1
+    notes: Print one plate in the supplied orientation.
+  - plate: 5
+    catalogue_plate: 23
+    part_id: oobb_part_electronic_spacer_big_plate_3_width_3_height_4_depth_nut_style
+    name: Big spacer · 3 × 3 OOBB · 4 mm · nut style
+    source_stls:
+    - parts/oobb_part_electronic_spacer_big_plate_3_width_3_height_4_depth_nut_style/3dpr.stl
+    source_sha256:
+    - fce70f52de79b8cec767693ef7991fd6472518e11c699ed96b3060234e503a72
+    printed_pieces: 1
+    notes: Print one plate in the supplied orientation.
+  - plate: 6
+    catalogue_plate: 24
+    part_id: oobb_part_electronic_spacer_little_plate_3_width_3_height_4_depth
+    name: Little spacer · 3 × 3 OOBB · 4 mm
+    source_stls:
+    - parts/oobb_part_electronic_spacer_little_plate_3_width_3_height_4_depth/3dpr.stl
+    source_sha256:
+    - 138c494239a0e2dd9894113cba225bf9e12ac73abc394dda9d3a0d4d20cac855
+    printed_pieces: 1
+    notes: Print one plate in the supplied orientation.
+  - plate: 7
+    catalogue_plate: 25
+    part_id: oobb_part_electronic_spacer_little_plate_3_width_3_height_4_depth_countersunk_style
+    name: Little spacer · 3 × 3 OOBB · 4 mm · countersunk style
+    source_stls:
+    - parts/oobb_part_electronic_spacer_little_plate_3_width_3_height_4_depth_countersunk_style/3dpr.stl
+    source_sha256:
+    - b4d7f12acc85ad8013b9d779edf6eec7612d4a1d9b77c99bb8a15909cd65695f
+    printed_pieces: 1
+    notes: Print one plate in the supplied orientation.
+  - plate: 8
+    catalogue_plate: 26
+    part_id: oobb_part_electronic_spacer_little_plate_3_width_3_height_4_depth_nut_style
+    name: Little spacer · 3 × 3 OOBB · 4 mm · nut style
+    source_stls:
+    - parts/oobb_part_electronic_spacer_little_plate_3_width_3_height_4_depth_nut_style/3dpr.stl
+    source_sha256:
+    - 817162b1451992d997716644570fd1adbb72451833802a2294a9734b6d6912ab
+    printed_pieces: 1
+    notes: Print one plate in the supplied orientation.
+  - plate: 9
+    catalogue_plate: 27
+    part_id: oobb_part_electronic_spacer_hole_plate_3_width_3_height_4_depth
+    name: Hole spacer · 3 × 3 OOBB · 4 mm
+    source_stls:
+    - parts/oobb_part_electronic_spacer_hole_plate_3_width_3_height_4_depth/3dpr.stl
+    source_sha256:
+    - b435d240d8af121d3d35b2dd12c7f55e55899f370aed2d64d7e260f6916569c8
+    printed_pieces: 1
+    notes: Print one plate in the supplied orientation.
+- file: working_4.3mf
+  sha256: 719b60cf462f1c466b03199a547558e70308dccd336b82cb0acb8d8f929c7b3f
+  plates:
+  - plate: 1
+    catalogue_plate: 28
+    part_id: oobb_part_electronic_spacer_hole_plate_3_width_3_height_4_depth_countersunk_style
+    name: Hole spacer · 3 × 3 OOBB · 4 mm · countersunk style
+    source_stls:
+    - parts/oobb_part_electronic_spacer_hole_plate_3_width_3_height_4_depth_countersunk_style/3dpr.stl
+    source_sha256:
+    - 65c6b58eab796c931ca23b23d32119fbf8ee01a790b7754fde756c84240491b8
+    printed_pieces: 1
+    notes: Print one plate in the supplied orientation.
+  - plate: 2
+    catalogue_plate: 29
+    part_id: oobb_part_electronic_spacer_hole_plate_3_width_3_height_4_depth_nut_style
+    name: Hole spacer · 3 × 3 OOBB · 4 mm · nut style
+    source_stls:
+    - parts/oobb_part_electronic_spacer_hole_plate_3_width_3_height_4_depth_nut_style/3dpr.stl
+    source_sha256:
+    - 3f6253c6b0f6807b1e857913fa0831a3b43c23b936462e0e4b9c3ace4555c60b
+    printed_pieces: 1
+    notes: Print one plate in the supplied orientation.
+  - plate: 3
+    catalogue_plate: 30
+    part_id: oobb_part_electronic_spacer_solid_plate_3_width_3_height_4_depth
+    name: Solid spacer · 3 × 3 OOBB · 4 mm
+    source_stls:
+    - parts/oobb_part_electronic_spacer_solid_plate_3_width_3_height_4_depth/3dpr.stl
+    source_sha256:
+    - b3f99be8439d11d18ef0c1adc77b3d95fa22dc0c43ac69b12782402b0516c924
+    printed_pieces: 1
+    notes: Print one plate in the supplied orientation.
+  - plate: 4
+    catalogue_plate: 31
+    part_id: oobb_part_electronic_spacer_solid_plate_3_width_3_height_4_depth_countersunk_style
+    name: Solid spacer · 3 × 3 OOBB · 4 mm · countersunk style
+    source_stls:
+    - parts/oobb_part_electronic_spacer_solid_plate_3_width_3_height_4_depth_countersunk_style/3dpr.stl
+    source_sha256:
+    - 38fa4057fe0bb4aa8fd3e855f0d132aee3ebe7ffbdcad6ff5f96f784efe0f9a2
+    printed_pieces: 1
+    notes: Print one plate in the supplied orientation.
+  - plate: 5
+    catalogue_plate: 32
+    part_id: oobb_part_electronic_spacer_solid_plate_3_width_3_height_4_depth_nut_style
+    name: Solid spacer · 3 × 3 OOBB · 4 mm · nut style
+    source_stls:
+    - parts/oobb_part_electronic_spacer_solid_plate_3_width_3_height_4_depth_nut_style/3dpr.stl
+    source_sha256:
+    - dc105206d2513c616aecb949a87f27ba755a3d8e8e12741f57d04d8fbd546629
+    printed_pieces: 1
+    notes: Print one plate in the supplied orientation.
+makerworld:
+  category: null
+  license: null
+  design_type: Original
+  design_credits: OOBB version 5 building system and OOMP electronic hardware models
+    by oomlout.
+  original_model_url: null
+  assembly: Choose one plate for the required connector, jack or spacer. For wired
+    connectors, feed the leads through the rear, crimp the socket contacts, load the
+    housings and seat them on the keyed header. Stacked connectors include their top
+    retainer.
+  hardware: Each connector guide lists its equal-ended long headers, socket contacts
+    and housings. The panel-mount plates use a Switch Electronics DC-022B socket and
+    its supplied nut.
+  credit_urls:
+  - https://github.com/oomlout/oomlout_oobb_version_5
+  - https://github.com/oomlout/oomp_electronic_version_5
+  assembly_url: https://github.com/oomlout/oomlout_oobb_electronic_version_5#assembly
+  hardware_urls:
+  - https://github.com/oomlout/oomp_electronic_version_5
+  category_browser_url: https://makerworld.com/en/3d-models
+  category_list_url: https://github.com/iamdjem/modelprep/blob/main/deploy/src/data/makerworld-categories.json
+  field_inputs:
+    category: single_category_choice
+    license: license_permission_choices
+    design_type: upload_type_choice
+    design_credits: description_text
+    original_model_url: source_link_for_remix
+    printer: 3mf_profile
+    nozzle_diameter_mm: 3mf_profile
+    material: 3mf_profile
+    print_settings: 3mf_profile
+    profile_name: text
+    profile_description: text
+    assembly: description_text
+    hardware: description_text
+  model_name: OOBB electronic parts
+  printer: Bambu Lab P1S
+  nozzle_diameter_mm: 0.4
+  material: PLA
+  filament_preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
+  filament_colour: '#00B1B7'
+  print_settings:
+    process: 0.20mm Standard @BBL X1C
+    build_plate: Textured PEI Plate
+    layer_height_mm: 0.2
+    wall_loops: 2
+    infill_density: 15%
+    infill_pattern: grid
+    supports_enabled: false
+    support_type: tree(auto)
+  print_profiles:
+  - file: working.3mf
+    name: OOBB electronic parts · 1–9
+    description: Catalogue plates 1–9. PLA, 0.2 mm layers, 2 walls and 15% grid infill.
+  - file: working_2.3mf
+    name: OOBB electronic parts · 10–18
+    description: Catalogue plates 10–18. PLA, 0.2 mm layers, 2 walls and 15% grid
+      infill.
+  - file: working_3.3mf
+    name: OOBB electronic parts · 19–27
+    description: Catalogue plates 19–27. PLA, 0.2 mm layers, 2 walls and 15% grid
+      infill.
+  - file: working_4.3mf
+    name: OOBB electronic parts · 28–32
+    description: Catalogue plates 28–32. PLA, 0.2 mm layers, 2 walls and 15% grid
+      infill.

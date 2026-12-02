@@ -1,15 +1,19 @@
 <!-- oobb-presentation:start -->
 # Big spacer · 3 × 3 OOBB · 4 mm · countersunk style
 
+## Summary
+
 A 4 mm spacer for stacking OOBB electronic plates on a 3 × 3 footprint.
 
 AI-generated CAD images and instructions. Errors possible.
 
 This is an entirely AI-generated coding project. The source code is largely unreadable by humans, but usable generated files are included. It is published so others can use their own AI tools to understand, modify and regenerate the design.
 
-[![CAD preview](../../../../../../../../../../../parts/oobb_part_electronic_spacer_big_plate_3_width_3_height_4_depth_countersunk_style/3dpr_presentation.png)](../../../../../../../../../../../parts/oobb_part_electronic_spacer_big_plate_3_width_3_height_4_depth_countersunk_style/README.md)
+[![CAD preview of Big spacer · 3 × 3 OOBB · 4 mm · countersunk style](../../../../../../../../../../../parts/oobb_part_electronic_spacer_big_plate_3_width_3_height_4_depth_countersunk_style/3dpr_presentation.png)](../../../../../../../../../../../parts/oobb_part_electronic_spacer_big_plate_3_width_3_height_4_depth_countersunk_style/)
 
 [Printable STL](../../../../../../../../../../../parts/oobb_part_electronic_spacer_big_plate_3_width_3_height_4_depth_countersunk_style/3dpr.stl)
+
+[P1S print profile · plate 1](../../../../../../../../../../../parts/oobb_part_electronic_spacer_big_plate_3_width_3_height_4_depth_countersunk_style/working.3mf)
 
 ## Details
 
@@ -86,7 +90,7 @@ kwargs:
   spacer_style: countersunk_style
   spacer_type: big
   typ: fast
-  type: default_spacer
+  type: C:\gh\oomlout_oobb_electronic_version_5_spacer
   width: 3
 link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_electronic_spacer_big_plate_3_width_3_height_4_depth_countersunk_style
 link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_electronic_spacer_big_plate_3_width_3_height_4_depth_countersunk_style
@@ -340,6 +344,19 @@ width: 3
 ## Parts
 
 One printable spacer plate.
+
+
+### Print plates
+
+Bambu Lab P1S · 0.4 mm nozzle · PLA
+
+**[working.3mf](../../../../../../../../../../../parts/oobb_part_electronic_spacer_big_plate_3_width_3_height_4_depth_countersunk_style/working.3mf)**
+
+| Plate | Design | Pieces | Print notes |
+| --- | --- | --- | --- |
+| 1 | Big spacer · 3 × 3 OOBB · 4 mm · countersunk style | 1 | Print one plate in the supplied orientation. |
+
+[Plate details (YAML)](../../../../../../../../../../../parts/oobb_part_electronic_spacer_big_plate_3_width_3_height_4_depth_countersunk_style/plates.yaml)
 
 ## Assembly
 

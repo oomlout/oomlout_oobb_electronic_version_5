@@ -5,505 +5,577 @@
       "id": "oobb_part_electronic_spacer_big_plate_3_width_3_height_4_depth",
       "variant": "3dpr",
       "source": "parts/oobb_part_electronic_spacer_big_plate_3_width_3_height_4_depth/3dpr.stl",
-      "source_sha256": "dafc18aafb7e279c2cdb95c31ad61c1477cad984f47179410d715c2efc65b07e",
+      "source_sha256": "bc92138b1763f06a18476d8164beed92af5cb7c211fb1fef9db313802c503c78",
       "image": "parts/oobb_part_electronic_spacer_big_plate_3_width_3_height_4_depth/3dpr_presentation.png",
       "dimensions_mm": [
         44.0,
-        43.98,
+        43.972,
         4.0
       ],
-      "key": "3955371f2c6e6c816b722c18",
+      "key": "9c19a571c60ebaea31ff23af",
       "sheet_version": 1,
       "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
       "blender": "Blender 5.2.2 LTS",
       "label": "Big spacer \u00b7 3 \u00d7 3 OOBB \u00b7 4 mm \u2014 Print layout",
-      "image_sha256": "a5e9ec10ad0f76f36f0e474cdd6137922b800a2993686f247b712c53f58042ee"
+      "image_sha256": "e22dc33f03a2fd83989516273ff58993c9647dd4bbc32b33730eab3b5b16b37a"
     },
     {
       "id": "oobb_part_electronic_spacer_big_plate_3_width_3_height_4_depth_countersunk_style",
       "variant": "3dpr",
       "source": "parts/oobb_part_electronic_spacer_big_plate_3_width_3_height_4_depth_countersunk_style/3dpr.stl",
-      "source_sha256": "4dbc752348790ef5171b66d8ae5630c619385be51b8ca1cc50f81fd1d817811b",
+      "source_sha256": "e985c7071da068155beda24c962a1ee39a6de5a8841e1d37198837c328553e4f",
       "image": "parts/oobb_part_electronic_spacer_big_plate_3_width_3_height_4_depth_countersunk_style/3dpr_presentation.png",
       "dimensions_mm": [
         44.0,
-        43.98,
+        43.972,
         4.0
       ],
-      "key": "72f62abd16d0b0eb634f2931",
+      "key": "2f1970c1568ee1bca59b684e",
       "sheet_version": 1,
       "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
       "blender": "Blender 5.2.2 LTS",
       "label": "Big spacer \u00b7 3 \u00d7 3 OOBB \u00b7 4 mm \u00b7 countersunk style \u2014 Print layout",
-      "image_sha256": "1c8147455e8aecec14809bbe87e45fd8d9425d11c0b6422e9e44cbe41f032baa"
+      "image_sha256": "7da55a83381204c4e94322dcaa7c977845506ff306dc80e86bf5e52cd2080ec3"
     },
     {
       "id": "oobb_part_electronic_spacer_big_plate_3_width_3_height_4_depth_nut_style",
       "variant": "3dpr",
       "source": "parts/oobb_part_electronic_spacer_big_plate_3_width_3_height_4_depth_nut_style/3dpr.stl",
-      "source_sha256": "6005370ff95817b0bbb750e286188704c29e36e2a4fa0222b630b05015397e28",
+      "source_sha256": "fce70f52de79b8cec767693ef7991fd6472518e11c699ed96b3060234e503a72",
       "image": "parts/oobb_part_electronic_spacer_big_plate_3_width_3_height_4_depth_nut_style/3dpr_presentation.png",
       "dimensions_mm": [
         44.0,
-        43.98,
+        43.972,
         4.0
       ],
-      "key": "5b527b5ca339c1698b67900a",
+      "key": "59a58d8e987a7be8df661244",
       "sheet_version": 1,
       "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
       "blender": "Blender 5.2.2 LTS",
       "label": "Big spacer \u00b7 3 \u00d7 3 OOBB \u00b7 4 mm \u00b7 nut style \u2014 Print layout",
-      "image_sha256": "1a48812812f15cd86e8a2d253b8914571777c15982b4daf1d537aa5e1c8bcc76"
+      "image_sha256": "6863c1e87726ec025458b69fd3fd6d4cb31a2184976c314fee6349bfb0109aa9"
     },
     {
       "id": "oobb_part_electronic_spacer_hole_plate_3_width_3_height_4_depth",
       "variant": "3dpr",
       "source": "parts/oobb_part_electronic_spacer_hole_plate_3_width_3_height_4_depth/3dpr.stl",
-      "source_sha256": "6fd372a4c7af0d519163d33f2f7951ab6ace1225a4616a0d677b7d17d51965b0",
+      "source_sha256": "b435d240d8af121d3d35b2dd12c7f55e55899f370aed2d64d7e260f6916569c8",
       "image": "parts/oobb_part_electronic_spacer_hole_plate_3_width_3_height_4_depth/3dpr_presentation.png",
       "dimensions_mm": [
         44.0,
-        43.98,
+        43.972,
         4.0
       ],
-      "key": "eb845d1fce47c1f502aea64e",
+      "key": "0d3a9eaefaf4e30af1469d07",
       "sheet_version": 1,
       "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
       "blender": "Blender 5.2.2 LTS",
       "label": "Hole spacer \u00b7 3 \u00d7 3 OOBB \u00b7 4 mm \u2014 Print layout",
-      "image_sha256": "7acdf1298e18644396233b81fe8bfb763ccc2db1b984130b1058366f06b6db51"
+      "image_sha256": "804d81f757b03871d663eb3aa27039a71bf173e0e4f6b4074248c9857d518420"
     },
     {
       "id": "oobb_part_electronic_spacer_hole_plate_3_width_3_height_4_depth_countersunk_style",
       "variant": "3dpr",
       "source": "parts/oobb_part_electronic_spacer_hole_plate_3_width_3_height_4_depth_countersunk_style/3dpr.stl",
-      "source_sha256": "5db1a3a33d654ca910d17bc4b692fd192b7fadd50b03fdc30d14b12c747acf47",
+      "source_sha256": "65c6b58eab796c931ca23b23d32119fbf8ee01a790b7754fde756c84240491b8",
       "image": "parts/oobb_part_electronic_spacer_hole_plate_3_width_3_height_4_depth_countersunk_style/3dpr_presentation.png",
       "dimensions_mm": [
         44.0,
-        43.98,
+        43.972,
         4.0
       ],
-      "key": "803779d508a0581f6bfeb9a6",
+      "key": "849b41b00ddbe301dec9624d",
       "sheet_version": 1,
       "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
       "blender": "Blender 5.2.2 LTS",
       "label": "Hole spacer \u00b7 3 \u00d7 3 OOBB \u00b7 4 mm \u00b7 countersunk style \u2014 Print layout",
-      "image_sha256": "5fb0ef38443f3c89b0692181c6e939ed0649af3072f1e102ca2ce0e9e05fdb30"
+      "image_sha256": "bc1d62c221c6b084d3f421ba5ce3665078b0f8dd4f506b5ea4bd44739c245274"
     },
     {
       "id": "oobb_part_electronic_spacer_hole_plate_3_width_3_height_4_depth_nut_style",
       "variant": "3dpr",
       "source": "parts/oobb_part_electronic_spacer_hole_plate_3_width_3_height_4_depth_nut_style/3dpr.stl",
-      "source_sha256": "2e4c79b64f8b6615497b9d196adc4b07c27f4e1b3f8d0ab51c323735c1a492c0",
+      "source_sha256": "3f6253c6b0f6807b1e857913fa0831a3b43c23b936462e0e4b9c3ace4555c60b",
       "image": "parts/oobb_part_electronic_spacer_hole_plate_3_width_3_height_4_depth_nut_style/3dpr_presentation.png",
       "dimensions_mm": [
         44.0,
-        43.98,
+        43.972,
         4.0
       ],
-      "key": "9bfe48ad5bf7f464ff958724",
+      "key": "24826dac5614272ce055e779",
       "sheet_version": 1,
       "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
       "blender": "Blender 5.2.2 LTS",
       "label": "Hole spacer \u00b7 3 \u00d7 3 OOBB \u00b7 4 mm \u00b7 nut style \u2014 Print layout",
-      "image_sha256": "7d05af1cc5231fb1097f966cef87c6fa9c1b2d5222e36946e8b3af013c67cb2d"
+      "image_sha256": "630c127c2457bc3abdc5f8b19d851fb86857e7d0208acfd1d1ba1d0688f48718"
     },
     {
       "id": "oobb_part_electronic_spacer_little_plate_3_width_3_height_4_depth",
       "variant": "3dpr",
       "source": "parts/oobb_part_electronic_spacer_little_plate_3_width_3_height_4_depth/3dpr.stl",
-      "source_sha256": "7c877e45447be2e0940999f2a72cf9107e9c5520f7841949df6054a5b8ce870e",
+      "source_sha256": "138c494239a0e2dd9894113cba225bf9e12ac73abc394dda9d3a0d4d20cac855",
       "image": "parts/oobb_part_electronic_spacer_little_plate_3_width_3_height_4_depth/3dpr_presentation.png",
       "dimensions_mm": [
         44.0,
-        43.98,
+        43.972,
         4.0
       ],
-      "key": "2b9053b2fb674d04e2223c15",
+      "key": "d2709ff04a50cdbaa8888445",
       "sheet_version": 1,
       "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
       "blender": "Blender 5.2.2 LTS",
       "label": "Little spacer \u00b7 3 \u00d7 3 OOBB \u00b7 4 mm \u2014 Print layout",
-      "image_sha256": "28ae6eafbb8be347c0305207bbae7b0d3733832ef11f50b21b1db61715ffa909"
+      "image_sha256": "7080ed8908a28544a47bf844250e40433be8bd6e8fd991060344720c94554c4a"
     },
     {
       "id": "oobb_part_electronic_spacer_little_plate_3_width_3_height_4_depth_countersunk_style",
       "variant": "3dpr",
       "source": "parts/oobb_part_electronic_spacer_little_plate_3_width_3_height_4_depth_countersunk_style/3dpr.stl",
-      "source_sha256": "8d0dfbf06a5059ae61194f4b20739d49a2e779f09547a7b87b504fe79c3a31d7",
+      "source_sha256": "b4d7f12acc85ad8013b9d779edf6eec7612d4a1d9b77c99bb8a15909cd65695f",
       "image": "parts/oobb_part_electronic_spacer_little_plate_3_width_3_height_4_depth_countersunk_style/3dpr_presentation.png",
       "dimensions_mm": [
         44.0,
-        43.98,
+        43.972,
         4.0
       ],
-      "key": "f665da28a34222986e7d433a",
+      "key": "b630f731b1507a797151a693",
       "sheet_version": 1,
       "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
       "blender": "Blender 5.2.2 LTS",
       "label": "Little spacer \u00b7 3 \u00d7 3 OOBB \u00b7 4 mm \u00b7 countersunk style \u2014 Print layout",
-      "image_sha256": "631fcfcee3e8c28a5e5a4342032bc35a62630feda37f0a16aeab25298053b33b"
+      "image_sha256": "5bda104df2c275be9bd6eb6c3a8ef66c16798fda85638ee07a38475ebf7ec3df"
     },
     {
       "id": "oobb_part_electronic_spacer_little_plate_3_width_3_height_4_depth_nut_style",
       "variant": "3dpr",
       "source": "parts/oobb_part_electronic_spacer_little_plate_3_width_3_height_4_depth_nut_style/3dpr.stl",
-      "source_sha256": "b9f24b9a387e626d72a15322538b66456b3673d6b6c2bfeab30397e61d3a6283",
+      "source_sha256": "817162b1451992d997716644570fd1adbb72451833802a2294a9734b6d6912ab",
       "image": "parts/oobb_part_electronic_spacer_little_plate_3_width_3_height_4_depth_nut_style/3dpr_presentation.png",
       "dimensions_mm": [
         44.0,
-        43.98,
+        43.972,
         4.0
       ],
-      "key": "a3ad47c86b5c6971bbcb226c",
+      "key": "b4eaff1697cc571c8c87d1e3",
       "sheet_version": 1,
       "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
       "blender": "Blender 5.2.2 LTS",
       "label": "Little spacer \u00b7 3 \u00d7 3 OOBB \u00b7 4 mm \u00b7 nut style \u2014 Print layout",
-      "image_sha256": "91a6f485a44a166856af3c7bcbda67fa9ceb376db3c09017dcaba6f5c1fad9cf"
+      "image_sha256": "bbdaef145021bd278ddf07b56f6f4a59ec84b5a8b4acdaa4a113f8b9a01bb3d4"
     },
     {
       "id": "oobb_part_electronic_spacer_solid_plate_3_width_3_height_4_depth",
       "variant": "3dpr",
       "source": "parts/oobb_part_electronic_spacer_solid_plate_3_width_3_height_4_depth/3dpr.stl",
-      "source_sha256": "d25f1f21b9af6db6d1473ed8d781dd209bae5e412dfe40651a49e4f1705a6140",
+      "source_sha256": "b3f99be8439d11d18ef0c1adc77b3d95fa22dc0c43ac69b12782402b0516c924",
       "image": "parts/oobb_part_electronic_spacer_solid_plate_3_width_3_height_4_depth/3dpr_presentation.png",
       "dimensions_mm": [
         44.0,
-        43.98,
+        43.972,
         4.0
       ],
-      "key": "de25903ab4cfd405670b938b",
+      "key": "dc24dec729e4a99a05ec8bf8",
       "sheet_version": 1,
       "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
       "blender": "Blender 5.2.2 LTS",
       "label": "Solid spacer \u00b7 3 \u00d7 3 OOBB \u00b7 4 mm \u2014 Print layout",
-      "image_sha256": "be4d05b3d6765314906df794ea9554fac1edd19a5931506f9a7ce9528785c069"
+      "image_sha256": "5d3b43f8f3fcbc8230d77abedeaeebfba6fc1106823e07047984d9af873291a3"
     },
     {
       "id": "oobb_part_electronic_spacer_solid_plate_3_width_3_height_4_depth_countersunk_style",
       "variant": "3dpr",
       "source": "parts/oobb_part_electronic_spacer_solid_plate_3_width_3_height_4_depth_countersunk_style/3dpr.stl",
-      "source_sha256": "4d43a2f7a9fcff54ebe16a59b153729dfeb957d38275cc7c695c24a0aa31135d",
+      "source_sha256": "38fa4057fe0bb4aa8fd3e855f0d132aee3ebe7ffbdcad6ff5f96f784efe0f9a2",
       "image": "parts/oobb_part_electronic_spacer_solid_plate_3_width_3_height_4_depth_countersunk_style/3dpr_presentation.png",
       "dimensions_mm": [
         44.0,
-        43.98,
+        43.972,
         4.0
       ],
-      "key": "7826a1a6a8212dd3bce1b9ef",
+      "key": "05e6d3828c71e4ef3db1e7cf",
       "sheet_version": 1,
       "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
       "blender": "Blender 5.2.2 LTS",
       "label": "Solid spacer \u00b7 3 \u00d7 3 OOBB \u00b7 4 mm \u00b7 countersunk style \u2014 Print layout",
-      "image_sha256": "f6a7461339bd17d7ab10f08c13c104d752a77ff560e8cb429357c33f81c5e781"
+      "image_sha256": "4fb08657363379cbb01f6072638a3bd74e71991afe36b354a77154744a58333e"
     },
     {
       "id": "oobb_part_electronic_spacer_solid_plate_3_width_3_height_4_depth_nut_style",
       "variant": "3dpr",
       "source": "parts/oobb_part_electronic_spacer_solid_plate_3_width_3_height_4_depth_nut_style/3dpr.stl",
-      "source_sha256": "8cedf3be40e6fa735f1f161af34eb439c8f890e845696502d83cd5992444d44f",
+      "source_sha256": "dc105206d2513c616aecb949a87f27ba755a3d8e8e12741f57d04d8fbd546629",
       "image": "parts/oobb_part_electronic_spacer_solid_plate_3_width_3_height_4_depth_nut_style/3dpr_presentation.png",
       "dimensions_mm": [
         44.0,
-        43.98,
+        43.972,
         4.0
       ],
-      "key": "9586f0de4446b59aee21cbfa",
+      "key": "99c6c26dae254d1480852b60",
       "sheet_version": 1,
       "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
       "blender": "Blender 5.2.2 LTS",
       "label": "Solid spacer \u00b7 3 \u00d7 3 OOBB \u00b7 4 mm \u00b7 nut style \u2014 Print layout",
-      "image_sha256": "0276df8d0432569903c2ce9f44bd74ed869e21ff18a7e7e4c16680a54f837d89"
+      "image_sha256": "0654a23012f0f8f97548bbf9eeb675d476c988097fc833f5b4c60c11c98a068b"
     },
     {
       "id": "oobb_part_electronic_wire_basic_plate_3_width_3_height_10_16_depth_triple_pin_header_3_multiple",
       "variant": "3dpr",
       "source": "parts/oobb_part_electronic_wire_basic_plate_3_width_3_height_10_16_depth_triple_pin_header_3_multiple/3dpr.stl",
-      "source_sha256": "3d0b051f1c8f25859377645ab7d6bab375cb3e0c7f696a99b08265f0628096a0",
+      "source_sha256": "6ce5195b72f0abf1cf36e681d15227e9f1205cbf915f3bc919484594ee02b568",
       "image": "parts/oobb_part_electronic_wire_basic_plate_3_width_3_height_10_16_depth_triple_pin_header_3_multiple/3dpr_presentation.png",
       "dimensions_mm": [
         94.0,
-        43.98,
+        43.972,
         10.16
       ],
-      "key": "159642ac1d393810f6faf56b",
+      "key": "1c00245f512896f821d62a08",
       "sheet_version": 1,
       "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
       "blender": "Blender 5.2.2 LTS",
       "label": "Triple header \u00b7 3 rows \u2014 Print layout",
-      "image_sha256": "39d61b0de7b43e973942bb66b232ca48af7e486f7fe70eea23d924174a1e2fbe"
+      "image_sha256": "56181db7f7c0c49cac4acff2a97a997992e8624663bde07e4dd94b3ff085df0c"
     },
     {
       "id": "oobb_part_electronic_wire_basic_plate_3_width_3_height_12_7_depth_triple_pin_header_4_multiple",
       "variant": "3dpr",
       "source": "parts/oobb_part_electronic_wire_basic_plate_3_width_3_height_12_7_depth_triple_pin_header_4_multiple/3dpr.stl",
-      "source_sha256": "81e071843aa974aacce4280b7ffae6a94105b0c683f95d69906f4862da645c9e",
+      "source_sha256": "c5c1ad38edffeda8fca6e4af23ea9a41234ba81898ecfb9cdc807aebb2bb4a55",
       "image": "parts/oobb_part_electronic_wire_basic_plate_3_width_3_height_12_7_depth_triple_pin_header_4_multiple/3dpr_presentation.png",
       "dimensions_mm": [
         94.0,
-        43.98,
+        43.972,
         12.7
       ],
-      "key": "9306cd3b7e129c08e414b0da",
+      "key": "431ee8ef6ab6ffa7a329b441",
       "sheet_version": 1,
       "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
       "blender": "Blender 5.2.2 LTS",
       "label": "Triple header \u00b7 4 rows \u2014 Print layout",
-      "image_sha256": "a9be66b3382eebd8f678cdc37f1d20ae4483fb844b571a7124bd1a61fb4b71b6"
+      "image_sha256": "707a59248eadce785b2fd7eb9233619b61c300666dd463aae4dfaa844ed4bf2e"
     },
     {
       "id": "oobb_part_electronic_wire_basic_plate_3_width_3_height_15_24_depth_triple_pin_header_5_multiple",
       "variant": "3dpr",
       "source": "parts/oobb_part_electronic_wire_basic_plate_3_width_3_height_15_24_depth_triple_pin_header_5_multiple/3dpr.stl",
-      "source_sha256": "4f18c14b69487343c2ed69a7139529d6ac913cdc32f2bd0fcd1d9084577c1c53",
+      "source_sha256": "c654caaede619f787c8ee30a74a8270e5763f1d1316abc557ae8bfe6bc310842",
       "image": "parts/oobb_part_electronic_wire_basic_plate_3_width_3_height_15_24_depth_triple_pin_header_5_multiple/3dpr_presentation.png",
       "dimensions_mm": [
         94.0,
-        43.98,
+        43.972,
         15.24
       ],
-      "key": "3362d5f03a5df66950c2c0b0",
+      "key": "4a4cb3c867348f739d015120",
       "sheet_version": 1,
       "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
       "blender": "Blender 5.2.2 LTS",
       "label": "Triple header \u00b7 5 rows \u2014 Print layout",
-      "image_sha256": "8cf3402acf7ee145b7913d8c63d69c2b1c63ec2a98122122df3b9603b6b5d35b"
+      "image_sha256": "c3fc5972cd128acf499d4a08ad8d1d59640be7914b417eefbc30569910e2fd2c"
     },
     {
       "id": "oobb_part_electronic_wire_basic_plate_3_width_3_height_17_78_depth_triple_pin_header_6_multiple",
       "variant": "3dpr",
       "source": "parts/oobb_part_electronic_wire_basic_plate_3_width_3_height_17_78_depth_triple_pin_header_6_multiple/3dpr.stl",
-      "source_sha256": "905dee3ef796f5da4a47f09ab06eb50b93c677c5480455e43f3cddce5a3a13e4",
+      "source_sha256": "0d19c9de8bed91d4fd79cfb8ae09f1119d618811d0d94bce9c43901b19c5af5b",
       "image": "parts/oobb_part_electronic_wire_basic_plate_3_width_3_height_17_78_depth_triple_pin_header_6_multiple/3dpr_presentation.png",
       "dimensions_mm": [
         94.0,
-        43.98,
+        43.972,
         17.78
       ],
-      "key": "6d8585fef388986379a0be57",
+      "key": "96af07d860e2268d16ec5ef1",
       "sheet_version": 1,
       "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
       "blender": "Blender 5.2.2 LTS",
       "label": "Triple header \u00b7 6 rows \u2014 Print layout",
-      "image_sha256": "259a173e55d769d7f2b454ff303822046edd48573ff424fc19f6ed2d69e3191e"
+      "image_sha256": "3e4a71a67cb9faa2921b7e61d7f0ad5fcccbe62d778f73d426128e1d69e144e0"
     },
     {
       "id": "oobb_part_electronic_wire_basic_plate_3_width_3_height_20_32_depth_triple_pin_header_7_multiple",
       "variant": "3dpr",
       "source": "parts/oobb_part_electronic_wire_basic_plate_3_width_3_height_20_32_depth_triple_pin_header_7_multiple/3dpr.stl",
-      "source_sha256": "2907268b448312a76ff58691decf838ca1d4f36a1e0f6b3d7a203474bd621838",
+      "source_sha256": "2f1713e6eb2d414aee9dc932697be3220d5b6c315a2d2f380431b41948e71810",
       "image": "parts/oobb_part_electronic_wire_basic_plate_3_width_3_height_20_32_depth_triple_pin_header_7_multiple/3dpr_presentation.png",
       "dimensions_mm": [
         94.0,
-        43.98,
+        43.972,
         20.32
       ],
-      "key": "cc73c93ffd4839516bd03a80",
+      "key": "e807f8bc9851697a9f368dc4",
       "sheet_version": 1,
       "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
       "blender": "Blender 5.2.2 LTS",
       "label": "Triple header \u00b7 7 rows \u2014 Print layout",
-      "image_sha256": "99b005457413a5d029d1a21eb604b171cac9fc335b6563fc999c2cd64c74810d"
+      "image_sha256": "7b84e436da0b5ec6ccae15b3047f1ed4e842a7107f1218f1f4b2f4bf67960e2c"
     },
     {
       "id": "oobb_part_electronic_wire_basic_plate_3_width_3_height_22_86_depth_triple_pin_header_8_multiple",
       "variant": "3dpr",
       "source": "parts/oobb_part_electronic_wire_basic_plate_3_width_3_height_22_86_depth_triple_pin_header_8_multiple/3dpr.stl",
-      "source_sha256": "26967ed6c0335dc03a9d2312aa993da5546c90a7c1a21933bdbaaec76ca732f2",
+      "source_sha256": "1bf1116b5094864f4546a7ce5c7a3c6e8445805203295aee626e612ee02d6523",
       "image": "parts/oobb_part_electronic_wire_basic_plate_3_width_3_height_22_86_depth_triple_pin_header_8_multiple/3dpr_presentation.png",
       "dimensions_mm": [
         94.0,
-        43.98,
+        43.972,
         22.86
       ],
-      "key": "adede320ba3c590da874a81e",
+      "key": "563c05a7224014bdfce83f02",
       "sheet_version": 1,
       "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
       "blender": "Blender 5.2.2 LTS",
       "label": "Triple header \u00b7 8 rows \u2014 Print layout",
-      "image_sha256": "329851bd526140176905280f2fd55a00d4d254a87c4ab7f89e2ed2b91e1ff45c"
+      "image_sha256": "1647ca74d0260a77907357b90564e4003bae7526fc420b0d3b80f7787b0434d7"
     },
     {
       "id": "oobb_part_electronic_wire_basic_plate_3_width_3_height_25_4_depth_triple_pin_header_9_multiple",
       "variant": "3dpr",
       "source": "parts/oobb_part_electronic_wire_basic_plate_3_width_3_height_25_4_depth_triple_pin_header_9_multiple/3dpr.stl",
-      "source_sha256": "168be4af8736701af4865ea56f39f16e9d11bcda9d6a7e353d7c88ee23938ac3",
+      "source_sha256": "4e80291be23de7e7fa7c85bc4e1c8e4ac309f038476ddc6d15d34547677a4f7c",
       "image": "parts/oobb_part_electronic_wire_basic_plate_3_width_3_height_25_4_depth_triple_pin_header_9_multiple/3dpr_presentation.png",
       "dimensions_mm": [
         94.0,
-        43.98,
+        43.972,
         25.4
       ],
-      "key": "9b1d31d45dfe61c97e8c5585",
+      "key": "32014105fc33f3c45cae634e",
       "sheet_version": 1,
       "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
       "blender": "Blender 5.2.2 LTS",
       "label": "Triple header \u00b7 9 rows \u2014 Print layout",
-      "image_sha256": "d2febdc67b913b0663ed795226d152bd034df4c0472a1c6274d3d4eb97c8445b"
+      "image_sha256": "57eb0bd5ba2666ea4e769fb50c4386300a1f58ab89fbd7efdc55d40782cc035b"
     },
     {
       "id": "oobb_part_electronic_wire_basic_plate_3_width_3_height_27_94_depth_triple_pin_header_10_multiple",
       "variant": "3dpr",
       "source": "parts/oobb_part_electronic_wire_basic_plate_3_width_3_height_27_94_depth_triple_pin_header_10_multiple/3dpr.stl",
-      "source_sha256": "0fedc303ea719cd8d43aa9bc96ca33fc26d6b82baad013360bd90a46e0072461",
+      "source_sha256": "0620914c87c2e4a0ed79ee79aaa61dc90640b2d5618942684145fcab616c0f28",
       "image": "parts/oobb_part_electronic_wire_basic_plate_3_width_3_height_27_94_depth_triple_pin_header_10_multiple/3dpr_presentation.png",
       "dimensions_mm": [
         94.0,
-        43.98,
+        43.972,
         27.94
       ],
-      "key": "4a3c31d49eb1f71f52f91297",
+      "key": "a53b39196453f7af6af9474d",
       "sheet_version": 1,
       "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
       "blender": "Blender 5.2.2 LTS",
       "label": "Triple header \u00b7 10 rows \u2014 Print layout",
-      "image_sha256": "8513f046249ca7e1cb4dd8e49a2a7e49ef2ae535bfe9e30ce9015bcbed7125c5"
+      "image_sha256": "bd3039ba76a4ec48651c30f9573c30c34cbfd8ce272d168eaf3e082caff236ac"
     },
     {
       "id": "oobb_part_electronic_wire_basic_plate_3_width_3_height_4_depth",
       "variant": "3dpr",
       "source": "parts/oobb_part_electronic_wire_basic_plate_3_width_3_height_4_depth/3dpr.stl",
-      "source_sha256": "68ae38ac84646ffe6d4d947c13264ff436125b533af9a3fb6ef7cf3886954382",
+      "source_sha256": "15291ef310db09ba7b78b369b239ee55232501cfc6ee99f9e1b6c42eb073e16d",
       "image": "parts/oobb_part_electronic_wire_basic_plate_3_width_3_height_4_depth/3dpr_presentation.png",
       "dimensions_mm": [
         44.0,
-        43.98,
+        43.972,
         4.0
       ],
-      "key": "960a78f210eef05bceb72dcb",
+      "key": "85aa82012be8a78179ff1948",
       "sheet_version": 1,
       "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
       "blender": "Blender 5.2.2 LTS",
       "label": "Basic wire holder \u2014 Print layout",
-      "image_sha256": "d2587c440dd6f11107e2260a2a58f46b8d77fb4a2a731184ee61a0c24b13af6b"
+      "image_sha256": "6d0b53472e44638caa6189ec8203f0283cda7aa5234024ea3e099602b43b4c25"
     },
     {
       "id": "oobb_part_electronic_wire_basic_plate_3_width_3_height_7_62_depth_triple_pin_header_2_multiple",
       "variant": "3dpr",
       "source": "parts/oobb_part_electronic_wire_basic_plate_3_width_3_height_7_62_depth_triple_pin_header_2_multiple/3dpr.stl",
-      "source_sha256": "06c04f770d1d346e4dba27a65813bb9e493cea7df16108b94eb4596634875bf2",
+      "source_sha256": "8d7e82d206f16a3c5c7dcaeae719c020da83f355920f6754bfae46d050f2b489",
       "image": "parts/oobb_part_electronic_wire_basic_plate_3_width_3_height_7_62_depth_triple_pin_header_2_multiple/3dpr_presentation.png",
       "dimensions_mm": [
         94.0,
-        43.98,
+        43.972,
         7.62
       ],
-      "key": "9d7d8c69c07221273f24f150",
+      "key": "26d86f534264fbffebdce60e",
       "sheet_version": 1,
       "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
       "blender": "Blender 5.2.2 LTS",
       "label": "Triple header \u00b7 2 rows \u2014 Print layout",
-      "image_sha256": "9a7b415f29ff9d99b51a00def2eb5154bb83b2f61a90885008caeabe59637842"
+      "image_sha256": "c27be5b03fb69145353e9c1f80f385de1495ba32f9a6871680d8943079214bd0"
     },
     {
       "id": "oobb_part_electronic_wire_i2c_plate_3_width_3_height_4_depth",
       "variant": "3dpr",
       "source": "parts/oobb_part_electronic_wire_i2c_plate_3_width_3_height_4_depth/3dpr.stl",
-      "source_sha256": "3ce1b48b2287d291a979038c3e7341b9b8cd1f0510f1ea31a6f0b12915f4a913",
+      "source_sha256": "6131715b9511e9e314b17c49306c8928db54b794ff8aa025f8d8ba22f5350992",
       "image": "parts/oobb_part_electronic_wire_i2c_plate_3_width_3_height_4_depth/3dpr_presentation.png",
       "dimensions_mm": [
         44.0,
-        43.98,
+        43.972,
         4.0
       ],
-      "key": "d0d322afc227a4eec054d5fe",
+      "key": "a4010abdd07c03031c765401",
       "sheet_version": 1,
       "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
       "blender": "Blender 5.2.2 LTS",
       "label": "I\u00b2C wire holder \u2014 Print layout",
-      "image_sha256": "7fd5af5272ac808e0caf8ce0be1083339d32d72657c49cb34f3c1bd6604be1c8"
+      "image_sha256": "091ac6e0f4570a4b54f061b9f1e76b7481ec21f0b53e4303c8a2e7d4e79826b7"
     },
     {
       "id": "oobb_part_electronic_wire_motor_plate_3_width_3_height_4_depth",
       "variant": "3dpr",
       "source": "parts/oobb_part_electronic_wire_motor_plate_3_width_3_height_4_depth/3dpr.stl",
-      "source_sha256": "861998fcd6ac62054c56a00bd9201a8f1678d01a82dc85c197350c70d4dbadaa",
+      "source_sha256": "0da2c8440525a96702d66b819822c7d3f564ca34c749ec282e0fd862444464b3",
       "image": "parts/oobb_part_electronic_wire_motor_plate_3_width_3_height_4_depth/3dpr_presentation.png",
       "dimensions_mm": [
         44.0,
-        43.98,
+        43.972,
         4.0
       ],
-      "key": "36383e9f29cd50f6b1f238fe",
+      "key": "3d018747e55e310e5d1ae705",
       "sheet_version": 1,
       "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
       "blender": "Blender 5.2.2 LTS",
       "label": "Motor wire holder \u2014 Print layout",
-      "image_sha256": "a02cdd90b2502f3f377abd91043732b8b16e87feaafa2e9f6f9d2162fedba4be"
+      "image_sha256": "894a9978357c05d2eb00dc310096ae38b58e4a6fbfa3ccf3dd589d4269ab77fb"
     },
     {
       "id": "oobb_part_electronic_wire_motor_stepper_plate_3_width_3_height_4_depth",
       "variant": "3dpr",
       "source": "parts/oobb_part_electronic_wire_motor_stepper_plate_3_width_3_height_4_depth/3dpr.stl",
-      "source_sha256": "4231c525495b666452b02058d2ed3b9e2af12ea4bfe3c8cd76cc4a57af6a642e",
+      "source_sha256": "efbb4cc779d83c3c604497e614a9097866528fc50c301cdcc29d17c369aed67a",
       "image": "parts/oobb_part_electronic_wire_motor_stepper_plate_3_width_3_height_4_depth/3dpr_presentation.png",
       "dimensions_mm": [
         44.0,
-        43.98,
+        43.972,
         4.0
       ],
-      "key": "6dfbb60e90bce7ac8f11363e",
+      "key": "20899181e2241e376fdc371b",
       "sheet_version": 1,
       "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
       "blender": "Blender 5.2.2 LTS",
       "label": "Stepper motor wire holder \u2014 Print layout",
-      "image_sha256": "98624ec89c325eeb1112255360f5f35ff9e884fb65a72ca02908994e869d4b8d"
+      "image_sha256": "51079ccea3488462c2e9fc5cb025f69604e640069fbda4d54aeac1f1daf53d2b"
     },
     {
-      "id": "oobb_part_electronic_wire_power_barrel_jack_2_1_mm_plate_3_width_3_height_12_depth",
+      "id": "oobb_part_electronic_wire_power_barrel_jack_2_1_mm_plate_3_width_3_height_12_depth_inline",
       "variant": "3dpr",
-      "source": "parts/oobb_part_electronic_wire_power_barrel_jack_2_1_mm_plate_3_width_3_height_12_depth/3dpr.stl",
-      "source_sha256": "db8dbf243b0427a8d72079a300218859f7a1613d77bbb9b388e7a37e60ce4e44",
-      "image": "parts/oobb_part_electronic_wire_power_barrel_jack_2_1_mm_plate_3_width_3_height_12_depth/3dpr_presentation.png",
+      "source": "parts/oobb_part_electronic_wire_power_barrel_jack_2_1_mm_plate_3_width_3_height_12_depth_inline/3dpr.stl",
+      "source_sha256": "f2bab60fda23f9d0ea02341ebb0720d07ff4051a751e520f1dc7b28475563de4",
+      "image": "parts/oobb_part_electronic_wire_power_barrel_jack_2_1_mm_plate_3_width_3_height_12_depth_inline/3dpr_presentation.png",
       "dimensions_mm": [
         94.0,
-        43.98,
+        43.972,
         6.0
       ],
-      "key": "8f3374f583cdccc14ea1f3bf",
+      "key": "6929cd4709d89605ccc7f47f",
       "sheet_version": 1,
       "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
       "blender": "Blender 5.2.2 LTS",
-      "label": "2.1 mm barrel-jack plate \u00b7 3 \u00d7 3 OOBB \u00b7 12 mm \u2014 Print layout",
-      "image_sha256": "00977957da501272321668b39e8693451c6c8e88ae05dfcaadbfba8271ff6b5e"
+      "label": "2.1 mm barrel-jack plate \u00b7 3 \u00d7 3 OOBB \u00b7 12 mm \u00b7 inline \u2014 Print layout",
+      "image_sha256": "8f17c0d90f6161b8f7d1fcdcf4dbf747404eb33ff04b637b5ae3866fecf97860"
     },
     {
-      "id": "oobb_part_electronic_wire_power_barrel_jack_2_1_mm_plate_3_width_3_height_12_depth_bottom_solid",
+      "id": "oobb_part_electronic_wire_power_barrel_jack_2_1_mm_plate_3_width_3_height_12_depth_inline_bottom_solid",
       "variant": "3dpr",
-      "source": "parts/oobb_part_electronic_wire_power_barrel_jack_2_1_mm_plate_3_width_3_height_12_depth_bottom_solid/3dpr.stl",
-      "source_sha256": "df7a195bdc5752e26c3d284ae97391d3dbf62e250855b03bdc8e29b85be0997c",
-      "image": "parts/oobb_part_electronic_wire_power_barrel_jack_2_1_mm_plate_3_width_3_height_12_depth_bottom_solid/3dpr_presentation.png",
+      "source": "parts/oobb_part_electronic_wire_power_barrel_jack_2_1_mm_plate_3_width_3_height_12_depth_inline_bottom_solid/3dpr.stl",
+      "source_sha256": "8afdea7a6134f9dd1d2af34a3e977ef36e1329e6d85a02837ca548ba2b99a083",
+      "image": "parts/oobb_part_electronic_wire_power_barrel_jack_2_1_mm_plate_3_width_3_height_12_depth_inline_bottom_solid/3dpr_presentation.png",
       "dimensions_mm": [
         94.0,
-        43.98,
+        43.972,
         6.0
       ],
-      "key": "f09807798f9f317dfc9bbf16",
+      "key": "b5c74e6fd686f7579c61708e",
       "sheet_version": 1,
       "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
       "blender": "Blender 5.2.2 LTS",
-      "label": "2.1 mm barrel-jack plate \u00b7 3 \u00d7 3 OOBB \u00b7 12 mm \u00b7 bottom solid \u2014 Print layout",
-      "image_sha256": "384d45061b27b5741fa4241c56e8a9c7c347492b69c79898e4690f471e8c5e8e"
+      "label": "2.1 mm barrel-jack plate \u00b7 3 \u00d7 3 OOBB \u00b7 12 mm \u00b7 inline \u00b7 solid bottom \u2014 Print layout",
+      "image_sha256": "af579b53c2df9e647dc1c529f9be6ddb3cfefcd891d1ff452b3cff2bc3632802"
+    },
+    {
+      "id": "oobb_part_electronic_wire_power_barrel_jack_2_1_mm_plate_3_width_3_height_18_depth_panel_mount",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_electronic_wire_power_barrel_jack_2_1_mm_plate_3_width_3_height_18_depth_panel_mount/3dpr.stl",
+      "source_sha256": "ef59e50d1d1240889534c23bc27a0008f28fde906ef4fd86895a9a6c31dda6cc",
+      "image": "parts/oobb_part_electronic_wire_power_barrel_jack_2_1_mm_plate_3_width_3_height_18_depth_panel_mount/3dpr_presentation.png",
+      "dimensions_mm": [
+        43.972,
+        18.0,
+        44.0
+      ],
+      "key": "b99e4121fce0053aedcc8964",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "2.1 mm barrel-jack plate \u00b7 3 \u00d7 3 OOBB \u00b7 18 mm \u00b7 panel mount \u2014 Print layout",
+      "image_sha256": "7de20b50265d7c099d17004dd47c60398738efdef91267bafee10f4989ba4182"
+    },
+    {
+      "id": "oobb_part_electronic_wire_power_barrel_jack_2_1_mm_plate_3_width_3_height_18_depth_panel_mount_bottom_solid",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_electronic_wire_power_barrel_jack_2_1_mm_plate_3_width_3_height_18_depth_panel_mount_bottom_solid/3dpr.stl",
+      "source_sha256": "c7aa4e48a76737bf60d106be71e8037db0f1b01bb51c0a977c11584bbd13d220",
+      "image": "parts/oobb_part_electronic_wire_power_barrel_jack_2_1_mm_plate_3_width_3_height_18_depth_panel_mount_bottom_solid/3dpr_presentation.png",
+      "dimensions_mm": [
+        43.972,
+        18.0,
+        44.0
+      ],
+      "key": "68cd5337065dacc0b7f7c2b0",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "2.1 mm barrel-jack plate \u00b7 3 \u00d7 3 OOBB \u00b7 18 mm \u00b7 panel mount \u00b7 solid bottom \u2014 Print layout",
+      "image_sha256": "d98c8237ebd6a0db690f8d60d64badabb167666fa4dc8502d8dfc81ac1e8f71b"
+    },
+    {
+      "id": "oobb_part_electronic_wire_power_barrel_jack_2_1_mm_plate_3_width_3_height_18_depth_panel_mount_bottom_solid_countersunk_style",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_electronic_wire_power_barrel_jack_2_1_mm_plate_3_width_3_height_18_depth_panel_mount_bottom_solid_countersunk_style/3dpr.stl",
+      "source_sha256": "7f4404e72a8cef87aecf8f6ffda7fe6c3e8286ef32d095d5ad0ed2ec19b1491b",
+      "image": "parts/oobb_part_electronic_wire_power_barrel_jack_2_1_mm_plate_3_width_3_height_18_depth_panel_mount_bottom_solid_countersunk_style/3dpr_presentation.png",
+      "dimensions_mm": [
+        43.972,
+        18.0,
+        44.0
+      ],
+      "key": "0c1cee212ba66faa6bcd60b9",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "2.1 mm barrel-jack plate \u00b7 3 \u00d7 3 OOBB \u00b7 18 mm \u00b7 panel mount \u00b7 solid bottom \u00b7 M3 countersunk \u2014 Print layout",
+      "image_sha256": "d75cdaf196b938f8e8ad27bd3a072780ed3d0a9a6cae9b19ac137e5d14bad7aa"
+    },
+    {
+      "id": "oobb_part_electronic_wire_power_barrel_jack_2_1_mm_plate_3_width_3_height_18_depth_panel_mount_bottom_solid_nut_style",
+      "variant": "3dpr",
+      "source": "parts/oobb_part_electronic_wire_power_barrel_jack_2_1_mm_plate_3_width_3_height_18_depth_panel_mount_bottom_solid_nut_style/3dpr.stl",
+      "source_sha256": "ecfd0e5801748cd5bffec124fbba87ebfc8ee828691ac8e32cf60d8e14f6ce50",
+      "image": "parts/oobb_part_electronic_wire_power_barrel_jack_2_1_mm_plate_3_width_3_height_18_depth_panel_mount_bottom_solid_nut_style/3dpr_presentation.png",
+      "dimensions_mm": [
+        43.972,
+        18.0,
+        44.0
+      ],
+      "key": "7b097c76716b69bdb0033313",
+      "sheet_version": 1,
+      "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
+      "blender": "Blender 5.2.2 LTS",
+      "label": "2.1 mm barrel-jack plate \u00b7 3 \u00d7 3 OOBB \u00b7 18 mm \u00b7 panel mount \u00b7 solid bottom \u00b7 M3 captive nut \u2014 Print layout",
+      "image_sha256": "4097b03789d35488ab511f3e94f69a9cf10bc3bd788df093647af25fe366290c"
     },
     {
       "id": "oobb_part_electronic_wire_power_plate_3_width_3_height_4_depth",
       "variant": "3dpr",
       "source": "parts/oobb_part_electronic_wire_power_plate_3_width_3_height_4_depth/3dpr.stl",
-      "source_sha256": "ed0117f2e7af6342f1572bd65a196c25457a571ca5f28719adb70d45623e81ca",
+      "source_sha256": "6db9bf286b2154e0e05e01448a11f404bc67c086cb30ea121d88920be896376c",
       "image": "parts/oobb_part_electronic_wire_power_plate_3_width_3_height_4_depth/3dpr_presentation.png",
       "dimensions_mm": [
         44.0,
-        43.98,
+        43.972,
         4.0
       ],
-      "key": "c37319d612ed1b5ba0391a89",
+      "key": "faf57bc5d57189b10753315f",
       "sheet_version": 1,
       "renderer_sha256": "381b23f18ce1a9e05327b876214573ca7046fd871c07fbb493305a9cf8143001",
       "blender": "Blender 5.2.2 LTS",
       "label": "Power wire holder \u2014 Print layout",
-      "image_sha256": "331ea33a28002566bc1a52c641bd449368ce402b598b00ff0765f1e1e202273b"
+      "image_sha256": "eb4cfc8f8e375cc5c704b1f4b77c96ef2674417ae826969ae41c7e7fb47a09d9"
     }
   ]
 }

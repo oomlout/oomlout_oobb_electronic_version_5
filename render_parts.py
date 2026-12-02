@@ -5,6 +5,8 @@ import hashlib
 import json
 import os
 from pathlib import Path
+from tempfile import NamedTemporaryFile
+import time
 import shutil
 import subprocess
 
@@ -20,6 +22,26 @@ SHEET_VERSION = 1
 
 def sha(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def publish_image(image, destination, **options):
+    """Finish the new PNG before replacing an image open in a viewer or indexer."""
+    with NamedTemporaryFile(dir=destination.parent, suffix=".tmp", delete=False) as stream:
+        temporary = Path(stream.name)
+    try:
+        image.save(temporary, format="PNG", **options)
+        if destination.is_file() and sha(temporary) == sha(destination):
+            return
+        for attempt in range(10):
+            try:
+                temporary.replace(destination)
+                return
+            except PermissionError:
+                if attempt == 9:
+                    raise
+                time.sleep(.1 * (attempt + 1))
+    finally:
+        temporary.unlink(missing_ok=True)
 
 
 def write_json(path, data):
@@ -153,8 +175,7 @@ def main(part_filter="", force=False, blender=None, root=ROOT, workers=2):
             print(f"Published {index}/{len(pending)} sheets", flush=True)
     # Keep unrelated records during filtered builds; remove stale records on full builds.
     if part_filter:
-        replaced = {r["source"] for r in records}
-        records += [r for r in old.values() if r["source"] not in replaced]
+        records += [r for r in old.values() if part_filter not in r["id"]]
     write_json(manifest_path, dict(schema=1, renders=sorted(records, key=lambda r: r["source"])))
     print(f"Presentation complete: {len(selected)} parts", flush=True)
     return records

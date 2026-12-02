@@ -1,4 +1,5 @@
 import copy
+import math
 import oobb
 import yaml
 import os
@@ -345,6 +346,9 @@ def get_wire(thing, **kwargs):
 
 
 def get_wire_barrel_jack(thing, **kwargs):
+    if kwargs.get("wire_style") == "panel_mount":
+        get_panel_mount_barrel_jack(thing, **kwargs)
+        return
     prepare_print = kwargs.get("prepare_print", False)
     width = kwargs.get("width", 3)
     height = kwargs.get("height", 3)
@@ -360,7 +364,7 @@ def get_wire_barrel_jack(thing, **kwargs):
     # The slices print side by side; stack the second one on the first for the full depth.
     for slice_number, slice_offset_x in enumerate(slice_offsets_x):
         spacer_floor = 0
-        if wire_style == "bottom_solid" and slice_number == 0:
+        if (kwargs.get("bottom_solid") or wire_style == "bottom_solid") and slice_number == 0:
             spacer_floor = 1.5
 
         slice_kwargs = {
@@ -395,6 +399,75 @@ def get_wire_barrel_jack(thing, **kwargs):
 
     if prepare_print:
         scad_help.prepare_base_for_print(thing, pos, **kwargs)
+
+
+def get_panel_mount_barrel_jack(thing, **kwargs):
+    """DC-022B carrier in print coordinates. The plug enters at Z=0."""
+    ox, oy, oz = kwargs.get("pos", [0, 0, 0])
+    pitch = oobb.gv("osp")
+    width = kwargs.get("width", 3) * pitch - oobb.gv("osp_minus")
+    length = kwargs.get("height", 3) * pitch - oobb.gv("osp_minus")
+    thickness = kwargs.get("depth", 18)
+    wall = 2.4
+    pocket_half = 10.0
+    rear_wall = 3.0
+    bore_radius = 4.2
+    flat_half = 3.6
+
+    def feature(shape, x, y, z, kind="negative", **dimensions):
+        oobb.append_full(thing, shape=shape, type=kind, pos=[ox+x, oy+y, oz+z], **dimensions)
+
+    floor = 1.5 if kwargs.get("bottom_solid") else 0
+    # Local plate +Z points toward the open upper face (-Y on the printer).
+    # Local +X follows print Z, so the plug face lands exactly at Z=0.
+    feature("oobb_rounded_rectangle_rounded", 0, thickness/2, length/2, kind="positive",
+            size=[length, width, thickness], radius=7, radius_top=0, radius_bottom=floor,
+            rot=[0, -90, 90])
+
+    # Two circular arcs joined by vertical flats, with clearance also at the corners.
+    angle = math.acos(flat_half/bore_radius)
+    arc = [(bore_radius*math.cos(angle+(math.pi-2*angle)*i/40),
+            bore_radius*math.sin(angle+(math.pi-2*angle)*i/40)) for i in range(41)]
+    feature("polygon", 0, 0, -1, points=arc+[(-x, -y) for x, y in arc], h=wall+2)
+
+    # The spanner window narrows by one mm on each side per mm of rise,
+    # closing three mm before the end of the carrier.
+    peak = length-rear_wall
+    def access_window(start_y, end_y, tip):
+        shoulder_z = tip-pocket_half
+        points = [(-pocket_half, wall), (pocket_half, wall), (pocket_half, shoulder_z),
+                  (0, tip), (-pocket_half, shoulder_z)]
+        feature("polygon", 0, start_y, 0, points=points, h=start_y-end_y, rot=[90, 0, 0])
+
+    window_start = thickness/2-floor if floor else thickness/2+1
+    if kwargs.get("mounting_style"):
+        # Leave a web around the two rear seats where they approach the taper.
+        # Only the 2 mm band next to the floor needs the shorter window.
+        access_window(window_start, window_start-2.01, peak-3)
+        window_start -= 2
+    access_window(window_start, -thickness/2-1, peak)
+
+    def mounting_hole(x, z, size):
+        # In print coordinates the underside of the floor is the +Y face.
+        style = kwargs.get("mounting_style") if size == "m3" else None
+        if style == "countersunk_style":
+            feature("screw_countersunk", x, thickness/2, z, radius_name=size,
+                    depth=thickness+1, rot=[-90, 0, 0])
+            return
+        if style == "nut_style":
+            feature("oobb_nut", x, thickness/2, z, radius_name=size, hole=True,
+                    zz="top", rot=[-90, 0, 0])
+            return
+        feature("oobb_hole", x, thickness/2+1, z, radius_name=size, depth=thickness+2, rot=[90, 0, 0])
+
+    mid = length/2
+    for x in (-pitch, pitch):
+        for offset in (-pitch, 0, pitch):
+            mounting_hole(x, mid+offset, "m6")
+        for offset in (-pitch/2, pitch/2):
+            mounting_hole(x, mid+offset, "m3")
+    for x in (-pitch/2, pitch/2):
+        mounting_hole(x, mid+pitch, "m3")
 
 
 ###### spacer plates (migrated from old OOEB HL-SPAC / HL-SPBC parts)

@@ -20,3 +20,9 @@
 *.json whitespace=cr-at-eol
 *.yaml whitespace=cr-at-eol
 /examples/** whitespace=cr-at-eol
+parts_source/*/working.yaml text eol=lf
+
+# Preserve printable meshes, editable projects and checksummed viewers.
+*.stl binary
+*.3mf binary
+**/assembly_instructions.html binary

@@ -1,0 +1,53 @@
+project: Little spacer · 3 × 3 OOBB · 4 mm · nut style
+source_paths_relative_to: repository root
+max_plates_per_file: 9
+total_plates: 1
+files:
+- file: working.3mf
+  sha256: e11e9b4fd96908ba25c640b5112a242eb65a502d4b94d8d7810ff193888d895c
+  plates:
+  - plate: 1
+    catalogue_plate: 1
+    part_id: oobb_part_electronic_spacer_little_plate_3_width_3_height_4_depth_nut_style
+    name: Little spacer · 3 × 3 OOBB · 4 mm · nut style
+    source_stls:
+    - parts/oobb_part_electronic_spacer_little_plate_3_width_3_height_4_depth_nut_style/3dpr.stl
+    source_sha256:
+    - 817162b1451992d997716644570fd1adbb72451833802a2294a9734b6d6912ab
+    objects:
+    - name: Little spacer · 3 × 3 OOBB · 4 mm · nut style
+      filament: 1
+    printed_pieces: 1
+    notes: Print one plate in the supplied orientation.
+print_setup:
+  printer: Bambu Lab P1S
+  nozzle_diameter_mm: 0.4
+  filaments:
+  - slot: 1
+    material: PLA
+    preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
+    colour: '#00B1B7'
+  print_settings:
+    process: 0.20mm Standard @BBL X1C
+    build_plate: Textured PEI Plate
+    layer_height_mm: 0.2
+    wall_loops: 2
+    infill_density: 15%
+    infill_pattern: grid
+    supports_enabled: false
+format: oobb-print-projects-v1
+scope: part
+template: source_file/default.3mf
+template_sha256: 8358f0452f088f52808a3e2994219724ad5deb52de93321f40ffc3ba09ac6223
+slice_validation:
+- file: working.3mf
+  sha256: e11e9b4fd96908ba25c640b5112a242eb65a502d4b94d8d7810ff193888d895c
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 988475
+    warnings: ''

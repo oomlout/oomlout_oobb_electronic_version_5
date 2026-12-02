@@ -1,0 +1,55 @@
+project: 2.1 mm barrel-jack plate · 3 × 3 OOBB · 12 mm · inline · solid bottom
+source_paths_relative_to: repository root
+max_plates_per_file: 9
+total_plates: 1
+files:
+- file: working.3mf
+  sha256: b4d1f028dafe02a9e4dc7c1e0659b7a9102d632c55b5bf30e00e4d5e04d58fd5
+  plates:
+  - plate: 1
+    catalogue_plate: 1
+    part_id: oobb_part_electronic_wire_power_barrel_jack_2_1_mm_plate_3_width_3_height_12_depth_inline_bottom_solid
+    name: 2.1 mm barrel-jack plate · 3 × 3 OOBB · 12 mm · inline · solid bottom
+    source_stls:
+    - parts/oobb_part_electronic_wire_power_barrel_jack_2_1_mm_plate_3_width_3_height_12_depth_inline_bottom_solid/3dpr.stl
+    source_sha256:
+    - 8afdea7a6134f9dd1d2af34a3e977ef36e1329e6d85a02837ca548ba2b99a083
+    objects:
+    - name: Lower half
+      filament: 1
+    - name: Upper half
+      filament: 1
+    printed_pieces: 2
+    notes: Print both channel halves and stack them around the inline jack.
+print_setup:
+  printer: Bambu Lab P1S
+  nozzle_diameter_mm: 0.4
+  filaments:
+  - slot: 1
+    material: PLA
+    preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
+    colour: '#00B1B7'
+  print_settings:
+    process: 0.20mm Standard @BBL X1C
+    build_plate: Textured PEI Plate
+    layer_height_mm: 0.2
+    wall_loops: 2
+    infill_density: 15%
+    infill_pattern: grid
+    supports_enabled: false
+format: oobb-print-projects-v1
+scope: part
+template: source_file/default.3mf
+template_sha256: 8358f0452f088f52808a3e2994219724ad5deb52de93321f40ffc3ba09ac6223
+slice_validation:
+- file: working.3mf
+  sha256: b4d1f028dafe02a9e4dc7c1e0659b7a9102d632c55b5bf30e00e4d5e04d58fd5
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 2
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1913902
+    warnings: ''

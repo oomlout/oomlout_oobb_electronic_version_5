@@ -1,0 +1,54 @@
+project: 2.1 mm barrel-jack plate · 3 × 3 OOBB · 18 mm · panel mount
+source_paths_relative_to: repository root
+max_plates_per_file: 9
+total_plates: 1
+files:
+- file: working.3mf
+  sha256: a23c97b18f2601cc337a961f586155b88134246a5434cbbe5d599656956a325f
+  plates:
+  - plate: 1
+    catalogue_plate: 1
+    part_id: oobb_part_electronic_wire_power_barrel_jack_2_1_mm_plate_3_width_3_height_18_depth_panel_mount
+    name: 2.1 mm barrel-jack plate · 3 × 3 OOBB · 18 mm · panel mount
+    source_stls:
+    - parts/oobb_part_electronic_wire_power_barrel_jack_2_1_mm_plate_3_width_3_height_18_depth_panel_mount/3dpr.stl
+    source_sha256:
+    - ef59e50d1d1240889534c23bc27a0008f28fde906ef4fd86895a9a6c31dda6cc
+    objects:
+    - name: 2.1 mm barrel-jack plate · 3 × 3 OOBB · 18 mm · panel mount
+      filament: 1
+    printed_pieces: 1
+    notes: Print the carrier plug-face down. Install the socket and retaining nut
+      after printing.
+print_setup:
+  printer: Bambu Lab P1S
+  nozzle_diameter_mm: 0.4
+  filaments:
+  - slot: 1
+    material: PLA
+    preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
+    colour: '#00B1B7'
+  print_settings:
+    process: 0.20mm Standard @BBL X1C
+    build_plate: Textured PEI Plate
+    layer_height_mm: 0.2
+    wall_loops: 2
+    infill_density: 15%
+    infill_pattern: grid
+    supports_enabled: false
+format: oobb-print-projects-v1
+scope: part
+template: source_file/default.3mf
+template_sha256: 8358f0452f088f52808a3e2994219724ad5deb52de93321f40ffc3ba09ac6223
+slice_validation:
+- file: working.3mf
+  sha256: a23c97b18f2601cc337a961f586155b88134246a5434cbbe5d599656956a325f
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 1280444
+    warnings: ''

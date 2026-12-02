@@ -1,0 +1,41 @@
+{
+  "status": "passed",
+  "page_count": 8,
+  "card_count": 3,
+  "paper_mm": [
+    297,
+    210
+  ],
+  "panels_per_instruction_page": 4,
+  "page_roles": [
+    "cover",
+    "details",
+    "parts",
+    "instructions",
+    "summary",
+    "spacer",
+    "spacer",
+    "back"
+  ],
+  "parts_summary_page": 3,
+  "printed_parts_in_summary": 2,
+  "hardware_items_in_summary": 0,
+  "summary_step": 3,
+  "page_order": "Reader order; signature padded. Apply booklet imposition only at print time.",
+  "physical_items": 2,
+  "quantity_audit": "Every physical item introduced once; singleton multipliers hidden; printed and hardware summary reconciled to production inventory; identical hardware roles combined",
+  "layout_checks": "Text fits; only black typography; compact URL code/prefix hierarchy; no instruction prose or arrows; Parts precedes step 1 and signature padding is ruled or dotted",
+  "physical_validation": "Not physically assembled or load tested",
+  "pdf_sha256": "ccc405156e39f63e95bcde8eca851bda09b129926d5575bffd5d05f321bf7df4",
+  "html_sha256": "5afc41afe219a87a8cb1ad7703b9e0c3ffdf42288a7ec09ffc4f8cf056e39eb5",
+  "html_slides": 8,
+  "html_steps": 2,
+  "html_self_contained": true,
+  "html_layout": "a4-landscape-four-step",
+  "html_instruction_page_steps": [
+    [
+      1,
+      2
+    ]
+  ]
+}

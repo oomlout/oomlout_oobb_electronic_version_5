@@ -1,0 +1,206 @@
+{
+  "style": {
+    "page_mm": [
+      297,
+      210
+    ],
+    "columns": 2,
+    "rows": 2,
+    "margin_mm": 6,
+    "gutter_mm": 4,
+    "border_radius_mm": 3,
+    "border_width_pt": 3.0,
+    "component_border_width_pt": 1.1,
+    "thumbnail_height_mm": 8.5,
+    "quantity_shift_mm": 1.0,
+    "paper": "FFFFFF",
+    "ink": "000000",
+    "accent": "000000",
+    "border": "000000",
+    "image_size": [
+      1500,
+      1100
+    ],
+    "samples": 24,
+    "eye": [
+      1.2,
+      -1.6,
+      1.35
+    ],
+    "underside_eye": [
+      1.2,
+      -1.6,
+      -1.5
+    ],
+    "font_body_pt": 7,
+    "font_code_pt": 6.4,
+    "font_url_prefix_pt": 4.8,
+    "quantity_pt": 5.8,
+    "explosion_scale": 1.35,
+    "draw_arrows": false,
+    "revision": "4"
+  },
+  "parts": {
+    "base": {
+      "key": "base",
+      "id": "oobb_part_electronic_wire_power_barrel_jack_2_1_mm_plate_3_width_3_height_18_depth_panel_mount_bottom_solid_nut_style",
+      "name": "Printed carrier",
+      "quantity": 1
+    },
+    "jack": {
+      "key": "jack",
+      "id": "electronic_connector_dc_power_jack_2_1_mm_x_5_5_mm_panel_mount_solder_lug_switch_electronics_dc_022b",
+      "name": "DC-022B jack",
+      "quantity": 1,
+      "md5": "10d62153317ba2fcd81fac85a63a2c44",
+      "md5_6_alpha": "nndt",
+      "short_url": "https://oom.lt/a/nndt",
+      "identity_source": "https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_dc_power_jack_2_1_mm_x_5_5_mm_panel_mount_solder_lug_switch_electronics_dc_022b"
+    },
+    "nut": {
+      "key": "nut",
+      "id": "electronic_connector_dc_power_jack_2_1_mm_x_5_5_mm_panel_mount_solder_lug_switch_electronics_dc_022b_supplied_nut",
+      "name": "Supplied M8 nut",
+      "quantity": 1
+    }
+  },
+  "printed_keys": [
+    "base"
+  ],
+  "configuration_title": "DC-022B panel mount",
+  "steps": [
+    {
+      "key": "step_01",
+      "title": "Place the printed carrier with the keyed plug opening accessible.",
+      "action": "Place the printed carrier with the keyed plug opening accessible.",
+      "loose_parts": {
+        "base": 1
+      }
+    },
+    {
+      "key": "step_02",
+      "title": "Insert the DC-022B jack through the double-D opening from the plug face.",
+      "action": "Insert the DC-022B jack through the double-D opening from the plug face.",
+      "loose_parts": {
+        "jack": 1
+      }
+    },
+    {
+      "key": "step_03",
+      "title": "Fit its supplied retaining nut from the access window and tighten before wiring the lugs.",
+      "action": "Fit its supplied retaining nut from the access window and tighten before wiring the lugs.",
+      "loose_parts": {
+        "nut": 1
+      }
+    }
+  ],
+  "physical_item_count": 3,
+  "source_sha256": "ecfd0e5801748cd5bffec124fbba87ebfc8ee828691ac8e32cf60d8e14f6ce50",
+  "source_hashes": {
+    "parts/oobb_part_electronic_wire_power_barrel_jack_2_1_mm_plate_3_width_3_height_18_depth_panel_mount_bottom_solid_nut_style/3dpr.stl": "ecfd0e5801748cd5bffec124fbba87ebfc8ee828691ac8e32cf60d8e14f6ce50",
+    "parts/oobb_part_electronic_wire_power_barrel_jack_2_1_mm_plate_3_width_3_height_18_depth_panel_mount_bottom_solid_nut_style/working.yaml": "94b82213fcf9247adecb96a4cb6bb093ef20f61a2324c318be99106136b0c40f",
+    "barrel_booklet.py": "9768deed5e3fe8beebf1f360f22cd4b37bc8a79111d8ae5d7880d056efbeaf6c",
+    "catalogue.py": "e547ea19e5928c397998bf573f7df94f3a0211c9c9d5a94f4d86f870f0337be0",
+    "source_file/assembly/oomlout-logo.svg": "72918ba326599a1e6ae495ae4cabb51cc7a462035d35ee30de984229e30d9d67",
+    "components/electronic_book/render.py": "f5dea187a73b3d7b5ab3afd3c1eedfe40c7145ddf4c829b1dc314bed69c48523",
+    "components/electronic_book/style.json": "056dee42001ad11bb8fa96c0adec72d9a5b7f1d207ad524573d1b40717110605",
+    "components/electronic_book/assembly_booklet.py": "1bc47a9bd47e3aee68b4596dccfe7fd9c68595c23feceaadf8798e47e7bd7b01",
+    "components/electronic_book/assembly_book_sheets.py": "eefff1594e0edc2b7c56f1a0b2e445b11a595930677a6196ec365c5d145a7231",
+    "components/electronic_book/assembly_book_pages.py": "27b88518d3952c0c49505f22e83b645fd7ea8444160a0385e039877f92ab9369",
+    "components/electronic_book/assembly_viewer.py": "e999b0d392d4193eca6b8583f8c9d956454e2926eed5a5ba59c55a41c21b9a86",
+    "components/electronic_book/assembly_viewer.html": "8bcd2ef338b898f47c3c4debb86c5c4bf41bd9493f38cbfe0507db18ffeeab67",
+    "components/electronic_book/layout.py": "fba1f1904874007b2435447f7d434dc416585682cf74d45b771d0fb624ec6f09",
+    "render_panel_mount.py": "6dcd84160e5399c654ae708309a6bad28b25c4ce762bd62b5dc39b5e2808f3b3",
+    "source_file/oomlt_links_verified.json": "b22a50c61fe562da5c4459f38a0d1716e398bf7389c4a3e0ab28e615d265df14"
+  },
+  "hardware_source": {
+    "hardware_identity": "electronic_connector_dc_power_jack_2_1_mm_x_5_5_mm_panel_mount_solder_lug_switch_electronics_dc_022b",
+    "model_generator_sha256": "813b536fca3eef9e95a45b3327fa637db06c2787b9983cdc4128e43524b973a7",
+    "metadata_sha256": "bd20fbd6f2c2af72006396f1b2140c868250200d8c3eef2b71e1a6431f7d8d86"
+  },
+  "book": {
+    "cover_title": "DC-022B panel mount",
+    "cover_subtitle": "2.1 \u00d7 5.5 mm jack / 3 \u00d7 3 OOBB",
+    "logo_svg": "source_file/assembly/oomlout-logo.svg",
+    "logo_symbol_subpaths": 3,
+    "project_url": "https://github.com/oomlout/oomlout_oobb_electronic_version_5",
+    "project_name": "oobb_part_electronic_wire_power_barrel_jack_2_1_mm_plate_3_width_3_height_18_depth_panel_mount_bottom_solid_nut_style",
+    "details_title": "Print and assembly",
+    "details": [
+      "Place the printed carrier with the keyed plug opening accessible.",
+      "Insert the DC-022B jack through the double-D opening from the plug face.",
+      "Fit its supplied retaining nut from the access window and tighten before wiring the lugs.",
+      "The retaining nut is supplied with the jack. Select mounting screws or captive nuts for the installation.",
+      "Nominal hardware clearance was checked digitally; physical fit and wiring remain untested.",
+      "AI-generated CAD images and instructions. Errors possible."
+    ],
+    "summary_title": "Printed pieces",
+    "hardware_title": "Jack and hardware",
+    "summary_step": true,
+    "summary_view": "book_cover",
+    "signature_pages": 4,
+    "viewer_layout": "a4-landscape-four-step",
+    "viewer_start": "page-01"
+  },
+  "summary_inventory": {
+    "printed": [
+      {
+        "key": "base",
+        "id": "oobb_part_electronic_wire_power_barrel_jack_2_1_mm_plate_3_width_3_height_18_depth_panel_mount_bottom_solid_nut_style",
+        "name": "Printed carrier",
+        "quantity": 1
+      }
+    ],
+    "hardware": [
+      {
+        "key": "jack",
+        "id": "electronic_connector_dc_power_jack_2_1_mm_x_5_5_mm_panel_mount_solder_lug_switch_electronics_dc_022b",
+        "name": "DC-022B jack",
+        "quantity": 1,
+        "md5": "10d62153317ba2fcd81fac85a63a2c44",
+        "md5_6_alpha": "nndt",
+        "short_url": "https://oom.lt/a/nndt",
+        "identity_source": "https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/electronic_connector_dc_power_jack_2_1_mm_x_5_5_mm_panel_mount_solder_lug_switch_electronics_dc_022b"
+      },
+      {
+        "key": "nut",
+        "id": "electronic_connector_dc_power_jack_2_1_mm_x_5_5_mm_panel_mount_solder_lug_switch_electronics_dc_022b_supplied_nut",
+        "name": "Supplied M8 nut",
+        "quantity": 1
+      }
+    ]
+  },
+  "book_pages": [
+    {
+      "kind": "cover"
+    },
+    {
+      "kind": "details"
+    },
+    {
+      "kind": "parts"
+    },
+    {
+      "kind": "instructions",
+      "group": 0
+    },
+    {
+      "kind": "summary",
+      "number": 4
+    },
+    {
+      "kind": "spacer",
+      "title": "Build notes",
+      "ruling": "lines"
+    },
+    {
+      "kind": "spacer",
+      "title": "Sketches",
+      "ruling": "dots"
+    },
+    {
+      "kind": "back"
+    }
+  ],
+  "printed_piece_count": 1
+}

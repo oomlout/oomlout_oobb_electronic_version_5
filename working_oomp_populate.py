@@ -1,4 +1,5 @@
 import copy
+from pathlib import Path
 
 from oomp_populate_helper import build_oomp_id, write_extras
 
@@ -94,6 +95,12 @@ def apply_taxonomy(option):
     }
     if "multiple" in option:
         option["oobb_details"]["multiple"] = option["multiple"]
+    if option.get("bottom_solid"):
+        option[f"taxonomy_{width_taxonomy_slot + 4}"] = "bottom_solid"
+        option["oobb_details"]["bottom_solid"] = True
+    if "mounting_style" in option:
+        option[f"taxonomy_{width_taxonomy_slot + 5}"] = option["mounting_style"]
+        option["oobb_details"]["mounting_style"] = option["mounting_style"]
 
 
 def main(**kwargs):
@@ -129,7 +136,7 @@ def main(**kwargs):
         {
             "part_category": "wire",
             "part_type": "power",
-            "part_style": "",
+            "part_style": "inline",
             "taxonomy_6": "barrel_jack_2_1_mm",
             "taxonomy_7": "plate",
             "oobb_name": "wire_barrel_jack",
@@ -143,7 +150,8 @@ def main(**kwargs):
         {
             "part_category": "wire",
             "part_type": "power",
-            "part_style": "bottom_solid",
+            "part_style": "inline",
+            "bottom_solid": True,
             "taxonomy_6": "barrel_jack_2_1_mm",
             "taxonomy_7": "plate",
             "oobb_name": "wire_barrel_jack",
@@ -152,6 +160,23 @@ def main(**kwargs):
             "depth": 12,
         }
     )
+
+    panel_mount = {
+        "part_category": "wire",
+        "part_type": "power",
+        "part_style": "panel_mount",
+        "taxonomy_6": "barrel_jack_2_1_mm",
+        "taxonomy_7": "plate",
+        "oobb_name": "wire_barrel_jack",
+        "width": 3,
+        "height": 3,
+        "depth": 18,
+        "hardware_id": "electronic_connector_dc_power_jack_2_1_mm_x_5_5_mm_panel_mount_solder_lug_switch_electronics_dc_022b",
+    }
+    options.append(panel_mount)
+    options.append(dict(panel_mount, bottom_solid=True))
+    options.append(dict(panel_mount, bottom_solid=True, mounting_style="countersunk_style"))
+    options.append(dict(panel_mount, bottom_solid=True, mounting_style="nut_style"))
 
     for spacer_type in SPACER_TYPES:
         for spacer_style in SPACER_STYLES:
@@ -184,6 +209,8 @@ def main(**kwargs):
 
     working_oomp_populate_extra_detail.main(extras=extras)
     write_extras(extras)
+    identifiers = [build_oomp_id(extra) for extra in extras]
+    Path("parts_source/catalogue.txt").write_text("\n".join(identifiers) + "\n", encoding="utf-8")
 
 
 if __name__ == "__main__":

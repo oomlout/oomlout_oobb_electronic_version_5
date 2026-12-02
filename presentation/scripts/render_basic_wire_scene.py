@@ -124,6 +124,15 @@ def render(job, view):
     if job.get("single"):
         objects.append(load(job["single"], "Socket housing", black))
         direction = (-.7, -1.55, 1.7)
+    elif view in ("book_stock", "book_base", "book_cap", "book_housing", "book_contact"):
+        if view == "book_stock":
+            source = Path(job["stock"])
+            objects.append(load(source / "model_3d_body.stl", "Stock header", black))
+            objects.append(load(source / "model_3d_pins.stl", "Stock contacts", gold))
+        else:
+            source = {"book_base": "plate", "book_cap": "cap", "book_housing": "housing", "book_contact": "contact"}[view]
+            objects.append(load(job[source], view, teal if source in ("plate", "cap") else black if source == "housing" else tin))
+        direction = (-.7, -1.55, 1.7)
     elif view in ("stock", "keyed"):
         bundle = job["stock" if view == "stock" else "header"]
         prefix = "model_3d_3_strip" if view == "keyed" and job.get("rows") else job.get("mesh_prefix", "model_3d")
@@ -132,11 +141,11 @@ def render(job, view):
         direction = (-.7, -1.55, 1.7)
     elif job.get("rows"):
         rows, depth = job["rows"], job["depth"]
-        exploded = view == "exploded"
+        exploded = view in ("exploded", "book_parts")
         objects.append(load(job["plate"], "Production base", teal))
         cap_x = 50 if view == "plate" else 0
-        cap_z = 0 if view == "plate" else depth + (35 if exploded else 0)
-        if view != "seating":
+        cap_z = 0 if view == "plate" else depth + (35 if exploded else 20 if view == "book_capfit" else 0)
+        if view not in ("seating", "book_parts"):
             objects.append(load(job["cap"], "Included top retainer", teal, (cap_x, 0, cap_z)))
         anchors.update(pocket=(1.27, -14.4, 1.5), rear=(1.27, 9, depth),
                        cap=(cap_x-12, -12, cap_z+2.54))
@@ -186,7 +195,7 @@ def render(job, view):
         anchors["rear"] = (cx, 8, 4.01)
         direction = (-.65, -1.35, 2.45)
         if view != "plate":
-            exploded = view == "exploded"
+            exploded = view in ("exploded", "book_parts")
             lift = 7 if view == "seating" else 0
             header_z = 2.47 + (10 if exploded else lift)
             housing_y = -13.01 + (4 if exploded else 0)

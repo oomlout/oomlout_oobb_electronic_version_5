@@ -1,159 +1,96 @@
-"""Publish an A4 assembly book and the OOBB offline page viewer from the same CAD views."""
-import base64
-import html
-from io import BytesIO
+"""Publish checked connector books from the same CAD scenes as the catalogue."""
+from collections import Counter
+import csv
+import hashlib
 import json
 from pathlib import Path
-from textwrap import wrap
+import shutil
+import sys
 
-import fitz
-from PIL import Image, ImageChops, ImageDraw
-from reportlab.lib.pagesizes import A4, landscape
-from reportlab.lib.units import mm
-from reportlab.lib.utils import ImageReader
-from reportlab.pdfgen.canvas import Canvas
+from PIL import Image, ImageDraw
 import yaml
-
 from catalogue import NOTICE, connector_name
 
-REPO = 'https://github.com/oomlout/oomlout_oobb_electronic_version_5'
-PAGE_NAMES = ['Cover', 'Project details', 'Steps 1-4', 'Completed assembly', 'Blank page',
-              'Blank page', 'Parts list', 'Back cover']
+ROOT = Path(__file__).resolve().parent
+sys.path.insert(0, str(ROOT / "components"))
+from electronic_book import assembly_booklet, assembly_viewer
 
-
-def illustration(path):
-    with Image.open(path) as original:
-        image = original.convert('RGBA')
-    if image.size == (1600, 1080):
-        image = image.crop((80, 137, 1520, 949))
-        bounds = ImageChops.difference(image.convert('RGB'), Image.new('RGB', image.size, '#f6f4ef')).getbbox()
-    else:
-        bounds = image.getbbox()
-    image = image.crop(bounds) if bounds else image
-    paper = Image.new('RGB', image.size, 'white')
-    paper.paste(image, mask=image.getchannel('A'))
-    paper.thumbnail((1150, 900), Image.Resampling.LANCZOS)
-    return paper
-
-
-def draw_picture(pdf, image, x, y, width, height):
-    scale = min(width / image.width, height / image.height)
-    w, h = image.width * scale, image.height * scale
-    left, bottom = x+(width-w)/2, y+(height-h)/2
-    pdf.drawImage(ImageReader(image), left, bottom, w, h)
-    return left+w, bottom
+TOOLS = ROOT / "components/electronic_book"
+REPO = "https://github.com/oomlout/oomlout_oobb_electronic_version_5"
 
 
 def publish(part, scratch, assembly, detail, hardware_root):
-    name = connector_name(detail)
-    output = part/'assembly'
-    output.mkdir(exist_ok=True)
-    source_url = REPO+'/tree/main/parts/'+part.name
-    diagrams = {key: illustration(scratch/(key+'.png')) for key in assembly['images']}
-    entries = {}
-    for key, item in zip(('stock', 'prepared', 'housing', 'socket'), assembly['hardware'], strict=True):
-        folder = hardware_root/'parts'/item['id']
-        code = yaml.safe_load((folder/'working.yaml').read_text(encoding='utf-8'))['md5_6_alpha']
-        entries[key] = (item['name'].split(' (')[0].replace('header_long section', 'long header').split(',')[0],
-                        item['quantity'], illustration(folder/'data/model_3d_render.png'), code, item['url'])
-    entries['print'] = ('Base and top retainer' if detail.get('multiple') else 'Printed base', 1, diagrams['plate'], '', '')
-    wire = Image.new('RGB', (240, 90), 'white')
-    ImageDraw.Draw(wire).line([(18, 74), (219, 17)], fill='#a83739', width=8)
-    entries['wire'] = ('Wire, cut to suit', assembly['wire_count'], wire, '', '')
-    path = output/'assembly_instructions.pdf'
-    pdf = Canvas(str(path), pagesize=landscape(A4), pageCompression=1, invariant=1)
-    pdf.setTitle(name+' | OOBB assembly guide')
-    width, height = landscape(A4)
-
-    def words(x, y, value, size=11, face='Helvetica'):
-        pdf.setFont(face, size)
-        pdf.drawString(x, y, value)
-
-    def border(x, y, w, h, thick=3):
-        pdf.setLineWidth(thick)
-        pdf.roundRect(x, y, w, h, 3*mm)
-
-    def entry(key, x, top, w, h):
-        label, count, image, code, url = entries[key]
-        border(x, top-h, w, h, 1.1)
-        text_height = 25 if code else 16
-        right, bottom = draw_picture(pdf, image, x+4, top-h+text_height, w-24, h-text_height-5)
-        if count > 1:
-            words(right+mm, bottom, f'x{count}', 8)
-        words(x+4, top-h+(14 if code else 5), label, 8, 'Helvetica-Bold')
-        if code:
-            words(x+4, top-h+4, 'oom.lt/a/', 7, 'Courier')
-            words(x+42, top-h+4, str(code), 8, 'Courier-Bold')
-            pdf.linkURL('https://oom.lt/a/'+str(code), (x+3, top-h+2, x+w-3, top-h+12), thickness=0)
-            pdf.linkURL(url, (x+3, top-h+13, x+w-3, top-2), thickness=0)
-
-    # Covers, parts inventory and blank signature pages follow the base book order.
-    words(26, height-55, name, 30, 'Helvetica-Bold')
-    words(27, height-79, f"{assembly['wire_count']} contacts  /  2.54 mm pitch  /  {detail['depth']:g} mm base", 13)
-    draw_picture(pdf, diagrams['assembled'], 50, 75, width-100, height-180)
-    words(26, 43, 'OOBB electronic parts', 12, 'Helvetica-Bold')
-    words(26, 27, REPO, 10)
-    pdf.linkURL(REPO, (25, 24, 420, 41), thickness=0)
-    pdf.showPage()
-    words(30, height-50, 'Build notes', 25, 'Helvetica-Bold')
-    y = height-84
-    for para in [assembly['description'], *[f'{i}. {s}' for i, s in enumerate(assembly['steps'], 1)],
-                 'Fit has not been physically tested. Wire colours identify conductors. Check the pinout for your application.', NOTICE]:
-        for line in wrap(para.replace('×','x'), 105):
-            words(30, y, line, 12)
-            y -= 16
-        y -= 10
-    pdf.showPage()
-    margin, gap = 6*mm, 4*mm
-    w, h = (width-2*margin-gap)/2, (height-2*margin-gap)/2
-    for index, (view, added) in enumerate(zip(assembly['step_views'], [('stock',), ('print','housing','socket','wire'), (), ()], strict=True)):
-        x, y = margin+(index%2)*(w+gap), margin+(1-index//2)*(h+gap)
-        border(x, y, w, h)
-        words(x+9, y+h-31, str(index+1), 27, 'Courier')
-        inset = 34*mm if added else 0
-        draw_picture(pdf, diagrams[view], x+7, y+8, w-inset-19, h-45)
-        for j, key in enumerate(added):
-            cell = min(22*mm, (h-14)/len(added))
-            entry(key, x+w-inset-6, y+h-6-j*cell, inset, cell)
-    pdf.showPage()
-    border(margin, margin, width-2*margin, height-2*margin)
-    words(margin+12, height-margin-34, '5', 27, 'Courier')
-    draw_picture(pdf, diagrams['assembled'], 50, 35, width-100, height-100)
-    pdf.showPage()
-    pdf.showPage()
-    pdf.showPage()
-    words(24, height-42, 'Parts for one connector', 24, 'Helvetica-Bold')
-    for i, key in enumerate(('print','stock','housing','socket','wire')):
-        w, h = 80*mm, 68*mm
-        entry(key, 24+(i%3)*(w+14), height-62-(i//3)*(h+18), w, h)
-    pdf.showPage()
-    words(30, height-60, name, 26, 'Helvetica-Bold')
-    words(30, height-90, 'OOBB electronic parts', 14)
-    words(30, 45, 'Parts and written instructions on GitHub', 12)
-    pdf.linkURL(source_url, (29, 42, 300, 60), thickness=0)
-    words(30, 25, NOTICE, 10)
-    pdf.save()
-    viewer(output, name, source_url)
-
-
-def viewer(output, name, url):
-    slides, images = [], {}
-    with fitz.open(output/'assembly_instructions.pdf') as book:
-        for index, (label, page) in enumerate(zip(PAGE_NAMES, book, strict=True), 1):
-            key = f'page-{index:02d}'
-            pix = page.get_pixmap(matrix=fitz.Matrix(1.7, 1.7), alpha=False)
-            images[key] = 'data:image/webp;base64,'
-            stream = BytesIO()
-            Image.frombytes('RGB', (pix.width, pix.height), pix.samples).save(stream, 'WEBP', quality=92)
-            images[key] += base64.b64encode(stream.getvalue()).decode()
-            links = []
-            for link in page.get_links():
-                box, bounds = link['from'], page.rect
-                links.append(dict(url=link['uri'], rect=[box.x0/bounds.width, box.y0/bounds.height,
-                                                         box.width/bounds.width, box.height/bounds.height]))
-            slides.append(dict(id=key, image=key, label=label, number=index, steps=[1,2,3,4] if index==3 else [],
-                               kind='summary' if index==4 else label, links=links))
-    template = (Path(__file__).parent/'presentation/scripts/assembly_viewer.html').read_text(encoding='utf-8')
-    data = dict(slides=slides, images=images, start='page-03', step_count=4)
-    (output/'assembly_instructions.html').write_text(template.replace('__TITLE__', html.escape(name))
-        .replace('__PROJECT_URL__', html.escape(url)).replace('__DATA__', json.dumps(data, separators=(',',':'))), encoding='utf-8')
+    """Build inventory and cumulative steps without double-counting prepared stock."""
+    rows = detail.get("multiple", 0) if detail.get("wire_style") == "triple_pin_header" else 0
+    output = part / "assembly"; raw = output / "render/raw"; raw.mkdir(parents=True, exist_ok=True)
+    views = {"step_01": "keyed", "step_02": "book_parts", "step_03": "seating",
+             "step_04": "book_capfit" if rows else "assembled", "book_cover": "assembled",
+             "part_base": "book_base", "part_stock": "book_stock", "part_housing": "book_housing", "part_socket": "book_contact"}
+    if rows: views["part_cap"] = "book_cap"
+    for target, source in views.items():
+        path = scratch / (source + ".png")
+        if not path.is_file(): raise FileNotFoundError(f"Render {source} before publishing {part.name}")
+        shutil.copyfile(path, raw / (target + ".png"))
+    wire = Image.new("RGBA", (320, 120), (255, 255, 255, 0))
+    ImageDraw.Draw(wire).line([(28, 94), (292, 26)], fill=(160, 42, 36, 255), width=14)
+    wire.save(raw / "part_wire.png")
+    stock, prepared, housing, socket = assembly["hardware"]
+    if prepared.get("state") != "after modification" or prepared["quantity"] != stock["quantity"]:
+        raise ValueError("Prepared header must describe the same physical stock")
+    parts = {
+        "base": dict(key="base", id=part.name, name="Printed base", quantity=1),
+        "wire": dict(key="wire", id=part.name+"_wire", name="Wire, length to suit", quantity=assembly["wire_count"]),
+    }
+    if rows: parts["cap"] = dict(key="cap", id=part.name, name="Top retainer", quantity=1)
+    checks = json.loads((ROOT / "source_file/oomlt_links_verified.json").read_bytes())
+    for key, record, name in [("stock", stock, "Long header section"), ("housing", housing, "Socket housing"), ("socket", socket, "Crimp socket")]:
+        identity = record["id"]
+        metadata = yaml.safe_load((hardware_root / "parts" / identity / "working.yaml").read_bytes())
+        code = str(metadata["md5_6_alpha"])
+        verified = checks.get(code, {})
+        if verified.get("id") != identity or verified.get("status") != 200 or not verified.get("identity_present"):
+            raise ValueError(f"Verify the OOMP short link for {identity}")
+        parts[key] = dict(key=key, id=identity, name=name, quantity=record["quantity"],
+                          md5=hashlib.md5(identity.encode("utf-8")).hexdigest(), md5_6_alpha=code,
+                          short_url="https://oom.lt/a/"+code, identity_source=record["url"])
+    groups = [{"stock": stock["quantity"]},
+              {"base": 1, "housing": housing["quantity"], "socket": socket["quantity"], "wire": assembly["wire_count"]},
+              {}, {"cap": 1} if rows else {}]
+    introduced = Counter()
+    for group in groups: introduced.update(group)
+    if introduced != Counter({key: value["quantity"] for key, value in parts.items()}):
+        raise ValueError(f"Connector inventory mismatch: {part.name}")
+    steps = [dict(key=f"step_{n:02d}", title=action, action=action, loose_parts=group)
+             for n, (action, group) in enumerate(zip(assembly["steps"], groups), 1)]
+    title = connector_name(detail)
+    book = dict(cover_title=title, cover_subtitle=f"{assembly['wire_count']} contacts / 2.54 mm pitch / {detail['depth']:g} mm base",
+                logo_svg="source_file/assembly/oomlout-logo.svg", logo_symbol_subpaths=3, project_url=REPO,
+                project_name=part.name, details_title="Print and assembly",
+                details=[assembly["description"], *assembly["steps"], assembly["note"],
+                         "Physical connector fit has not been tested. " + NOTICE],
+                summary_title="Printed parts", hardware_title="Connector and wire", summary_step=True,
+                summary_view="book_cover", signature_pages=4, viewer_layout="a4-landscape-four-step", viewer_start="page-01")
+    paths = [part/"3dpr.stl", part/"assembly.json", ROOT/"wire_booklet.py", ROOT/"render_wire_catalogue.py", ROOT/"catalogue.py",
+             ROOT/"presentation/scripts/render_basic_wire_scene.py", ROOT/"source_file/assembly/oomlout-logo.svg",
+             ROOT/"source_file/oomlt_links_verified.json", *(TOOLS/name for name in ("style.json", "assembly_booklet.py", "assembly_book_sheets.py", "assembly_book_pages.py", "assembly_viewer.py", "assembly_viewer.html", "layout.py"))]
+    sources = {path.relative_to(ROOT).as_posix(): hashlib.sha256(path.read_bytes()).hexdigest() for path in paths}
+    data = dict(style=json.loads((TOOLS/"style.json").read_bytes()), parts=parts,
+                printed_keys=["base", "cap"] if rows else ["base"], configuration_title=title,
+                steps=steps, physical_item_count=sum(item["quantity"] for item in parts.values()),
+                source_sha256=hashlib.sha256((part/"3dpr.stl").read_bytes()).hexdigest(),
+                source_hashes=sources, hardware_source_sha256=assembly["source_sha256"], book=book)
+    assembly_booklet.publish(output=output, data=data)
+    assembly_booklet.review_outputs(output=output, data=data)
+    assembly_viewer.publish(output=output, data=data)
+    with (output/"parts.csv").open("w", newline="", encoding="utf-8") as stream:
+        writer = csv.writer(stream); writer.writerow(["part", "quantity", "identity", "md5", "md5_6_alpha", "short_url", "identity_source"])
+        for item in parts.values():
+            writer.writerow([item["name"], item["quantity"], item["id"], item.get("md5", ""), item.get("md5_6_alpha", ""), item.get("short_url", ""), item.get("identity_source", "")])
+    thumbs = output/"thumbnails"; thumbs.mkdir(exist_ok=True)
+    for number in range(1, len(steps)+1):
+        with Image.open(output/"cards"/f"step_{number:02d}.png") as image:
+            image = image.convert("RGB"); image.thumbnail((480,480), Image.Resampling.LANCZOS)
+            image.save(thumbs/f"step_{number:02d}.png")
+    with Image.open(raw/"book_cover.png") as image:
+        image = image.convert("RGBA"); image.thumbnail((360,360), Image.Resampling.LANCZOS)
+        paper = Image.new("RGB", image.size, "white"); paper.paste(image, mask=image.getchannel("A")); paper.save(output/"thumbnail.png")

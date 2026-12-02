@@ -3,5 +3,11 @@ Pillow
 numpy
 trimesh
 cadquery-ocp
+cadquery
+manifold3d
 reportlab
 PyMuPDF
+filelock
+scipy
+shapely>=2
+svglib

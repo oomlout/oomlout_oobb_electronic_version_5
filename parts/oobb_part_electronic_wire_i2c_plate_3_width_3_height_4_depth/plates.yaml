@@ -1,0 +1,53 @@
+project: I²C wire holder
+source_paths_relative_to: repository root
+max_plates_per_file: 9
+total_plates: 1
+files:
+- file: working.3mf
+  sha256: 4c1cab2c10e4014c956516d95fe6ca7704dab1b4b99ac042f2a4f815a211ef44
+  plates:
+  - plate: 1
+    catalogue_plate: 1
+    part_id: oobb_part_electronic_wire_i2c_plate_3_width_3_height_4_depth
+    name: I²C wire holder
+    source_stls:
+    - parts/oobb_part_electronic_wire_i2c_plate_3_width_3_height_4_depth/3dpr.stl
+    source_sha256:
+    - 6131715b9511e9e314b17c49306c8928db54b794ff8aa025f8d8ba22f5350992
+    objects:
+    - name: I²C wire holder
+      filament: 1
+    printed_pieces: 1
+    notes: Print one plate in the supplied orientation.
+print_setup:
+  printer: Bambu Lab P1S
+  nozzle_diameter_mm: 0.4
+  filaments:
+  - slot: 1
+    material: PLA
+    preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
+    colour: '#00B1B7'
+  print_settings:
+    process: 0.20mm Standard @BBL X1C
+    build_plate: Textured PEI Plate
+    layer_height_mm: 0.2
+    wall_loops: 2
+    infill_density: 15%
+    infill_pattern: grid
+    supports_enabled: false
+format: oobb-print-projects-v1
+scope: part
+template: source_file/default.3mf
+template_sha256: 8358f0452f088f52808a3e2994219724ad5deb52de93321f40ffc3ba09ac6223
+slice_validation:
+- file: working.3mf
+  sha256: 4c1cab2c10e4014c956516d95fe6ca7704dab1b4b99ac042f2a4f815a211ef44
+  slicer: Bambu Studio 02.09.02.62
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 661200
+    warnings: ''

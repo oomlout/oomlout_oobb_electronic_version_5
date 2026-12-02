@@ -4,7 +4,6 @@ Run the OOMP header_oobb_3d generator first. --reuse rebuilds captions and docs.
 """
 import argparse
 import json
-import os
 from pathlib import Path
 import shutil
 import subprocess
@@ -14,10 +13,11 @@ from PIL import Image, ImageDraw
 import yaml
 
 from render_basic_wire import sheet
-from render_parts import find_blender, sha, write_json, font
+from catalogue import electronic_root
+from render_parts import find_blender, publish_image, sha, write_json, font
 
 ROOT = Path(__file__).resolve().parent
-OOMP = Path(os.environ.get("OOMP_ELECTRONIC_ROOT", ROOT.parent / "oomp_electronic_version_5")).resolve()
+OOMP = electronic_root()
 sys.path.insert(0, str(OOMP))
 from kicad_agents.header_oobb_3d import (VARIANTS, CONTACT_ID, long_id as stock_id, variant_id,
                                       housing_id, read_step, write_stl, LONG_PRODUCT_URL, LONG_DATASHEET_URL, LONG_MPN)
@@ -73,6 +73,10 @@ def prepare(part, detail, scratch):
                         "Lower the mated housing and header together into the printed seat.",
                         [("header", "Prepared header"), ("housing", "Socket housing")])
     stock, header = stock_id(v["count"]), variant_id(kind)
+    job["stock"] = str(OOMP / "parts" / stock / "data")
+    job["views"].extend(["book_stock", "book_base", "book_housing", "book_contact", "book_parts"])
+    if rows:
+        job["views"].extend(["book_cap", "book_capfit"])
     quantity = 3 if rows else 1
     hardware = [dict(id=stock, name=f"{v['count']}-position header_long section (equal ends)", quantity=quantity),
                 dict(id=header, name="Prepared vertical strip" if rows else "Prepared OOBB header", quantity=quantity, state="after modification"),
@@ -153,17 +157,65 @@ def contact_sheet(assemblies):
             name = f"Triple header · {assembly['wire_count']//3} rows"
         draw.text((x+12, y), name, font=font(22), fill="#243a3b")
     draw.text((24, height-43), "AI-generated CAD illustrations. Errors possible.  /  Teal: printed PLA", font=font(22), fill="#4f6160")
-    canvas.save(ROOT / "presentation/wire_catalogue_preview.png")
+    publish_image(canvas, ROOT / "presentation/wire_catalogue_preview.png")
+
+
+def scene_inputs(job, studio):
+    paths = [Path(job[k]) for k in ("plate", "cap", "housing", "contact", "single") if k in job]
+    for key in ("header", "stock"):
+        if key in job:
+            paths.extend(sorted(Path(job[key]).glob("*.stl")))
+    # The hardware definitions use tuples. Match the job as serialised for Blender.
+    return dict(job=json.loads(json.dumps(job)), studio=studio, meshes={str(p): sha(p) for p in paths})
+
+
+def scene_outputs(job):
+    files = [Path(job["scratch"]) / f"{view}.{ext}" for view in job["views"] for ext in ("png", "json")]
+    return {p.name: sha(p) for p in files if p.is_file()}
+
+
+def render_jobs(scratch, jobs):
+    blender = find_blender()
+    worker = ROOT / "presentation/scripts/render_basic_wire_scene.py"
+    studio = [subprocess.check_output([blender, "--version"], text=True).splitlines()[0],
+              sha(worker), sha(worker.with_name("render_catalogue.py"))]
+    pending = []
+    for job in jobs:
+        marker = Path(job["scratch"]) / "scene-cache.json"
+        inputs = scene_inputs(job, studio)
+        previous = json.loads(marker.read_text(encoding="utf-8")) if marker.is_file() else {}
+        if previous.get("inputs") == inputs and previous["outputs"] == scene_outputs(job):
+            continue
+        pending.append((job, marker, inputs))
+    if pending:
+        from concurrent.futures import ThreadPoolExecutor
+        def render_batch(index):
+            batch = pending[index::2]
+            if not batch:
+                return
+            queue = scratch / f"pending-jobs-{index}.json"
+            write_json(queue, [job for job, _, _ in batch])
+            with (scratch / f"blender-{index}.log").open("w", encoding="utf-8") as log:
+                subprocess.run([blender, "--background", "--python-exit-code", "1", "--python", str(worker),
+                                "--", str(queue)], stdout=log, stderr=subprocess.STDOUT, check=True)
+        with ThreadPoolExecutor(max_workers=2) as pool:
+            list(pool.map(render_batch, range(2)))
+        for job, marker, inputs in pending:
+            outputs = scene_outputs(job)
+            if len(outputs) != 2 * len(job["views"]):
+                raise ValueError(f"Incomplete Blender views: {marker.parent}")
+            write_json(marker, dict(inputs=inputs, outputs=outputs))
 
 
 def main(reuse=False, part_filter="", include_headers=True):
     scratch = ROOT / "build/presentation/wire_catalogue"
     scratch.mkdir(parents=True, exist_ok=True)
     assemblies = []
-    for part in sorted((ROOT / "parts").glob("*wire*")):
+    for record in sorted((ROOT / "parts").glob("*wire*/working.yaml")):
+        part = record.parent
         if part_filter not in part.name:
             continue
-        detail = yaml.safe_load((part / "working.yaml").read_text(encoding="utf-8")).get("oobb_details", {})
+        detail = yaml.safe_load(record.read_text(encoding="utf-8")).get("oobb_details", {})
         if detail.get("oobb_name") != "wire" or detail.get("wire_type") not in VARIANTS or detail.get("wire_style") not in ("", "triple_pin_header", None):
             continue
         job, specs, manifest = prepare(part, detail, scratch / part.name)
@@ -172,17 +224,14 @@ def main(reuse=False, part_filter="", include_headers=True):
     jobs = [a[1] for a in assemblies] + [h[0] for h in headers]
     write_json(scratch / "jobs.json", jobs)
     if not reuse:
-        with (scratch / "blender.log").open("w", encoding="utf-8") as handle:
-            subprocess.run([find_blender(None), "--background", "--python-exit-code", "1", "--python",
-                            str(ROOT / "presentation/scripts/render_basic_wire_scene.py"), "--", str(scratch / "jobs.json")],
-                           stdout=handle, stderr=subprocess.STDOUT, check=True)
+        render_jobs(scratch, jobs)
     for part, job, specs, manifest in assemblies:
         for view, specification in specs.items():
             output = part / manifest["images"][view]
             sheet(view, Path(job["scratch"]), output, specification)
             with Image.open(output) as image:
                 image.thumbnail((480, 480))
-                image.save(part / f"basic_wire_{view}_thumb.png")
+                publish_image(image, part / f"basic_wire_{view}_thumb.png")
         write_json(part / "assembly.json", manifest)
         from wire_booklet import publish
         detail = yaml.safe_load((part / "working.yaml").read_text(encoding="utf-8"))["oobb_details"]

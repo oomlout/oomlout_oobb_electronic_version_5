@@ -18,6 +18,9 @@ from urllib.parse import quote, unquote
 
 import yaml
 
+sys.path.insert(0, str(Path(__file__).resolve().parent / 'components/print_profiles'))
+from print_project_readmes import render_part_print_summary
+
 ROOT = Path(__file__).resolve().parent
 START = '<!-- oobb-presentation:start -->'
 END = '<!-- oobb-presentation:end -->'
@@ -28,6 +31,16 @@ ORIGIN = ('This is an entirely AI-generated coding project. The source code is l
 
 def config(root=ROOT):
     return json.loads((root / 'catalogue.json').read_text(encoding='utf-8'))
+
+def electronic_root():
+    configured = os.environ.get('OOMP_ELECTRONIC_ROOT')
+    if configured:
+        return Path(configured).resolve()
+    sibling = ROOT.parent/'oomp_electronic_version_5'
+    for folder in (sibling, ROOT/'build/hardware-source'):
+        if (folder/'kicad_agents/header_oobb_3d.py').is_file():
+            return folder
+    return sibling
 
 def sha(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
@@ -105,6 +118,9 @@ def guide_links(source, cfg):
     directory = f"{cfg['pages_url']}/parts/{source.name}/assembly"
     return f'[Browser guide]({directory}/assembly_instructions.html)', f'[PDF]({directory}/assembly_instructions.pdf)'
 
+def mount_label(detail):
+    return {'countersunk_style': 'M3 countersunk', 'nut_style': 'M3 captive nut'}.get(detail.get('mounting_style'), '')
+
 def part_title(part):
     detail = part.get('oobb_details') or {}
     kind = detail.get('oobb_name')
@@ -116,12 +132,33 @@ def part_title(part):
     elif kind == 'wire_barrel_jack':
         name = '2.1 mm barrel-jack plate'
         style = detail.get('wire_style', '')
+        if detail.get('bottom_solid'):
+            style += ' · solid bottom'
+        if mount_label(detail):
+            style += ' · ' + mount_label(detail)
     else:
         return part.get('name_proper') or part['id'].replace('_', ' ').title()
     suffix = ' · ' + style.replace('_', ' ') if style else ''
     return f"{name} · {detail['width']} × {detail['height']} OOBB · {detail['depth']:g} mm{suffix}"
 
-def page(part, source, destination, cfg):
+def plate_contents(rows, parts):
+    details = [parts[row['part_id']]['oobb_details'] for row in rows]
+    groups = []
+    singles = sum(d['oobb_name'] == 'wire' and not d.get('multiple') for d in details)
+    if singles:
+        groups.append(f'{singles} single-row connector' + ('s' if singles > 1 else ''))
+    stacks = sorted(d['multiple'] for d in details if d.get('wire_style') == 'triple_pin_header')
+    if stacks:
+        groups.append('triple headers (' + ', '.join(map(str, stacks)) + ' rows)')
+    jacks = dict.fromkeys(d['wire_style'].replace('_', ' ') for d in details if d['oobb_name'] == 'wire_barrel_jack')
+    if jacks:
+        groups.append(' and '.join(jacks) + ' barrel-jack mounts')
+    spacers = dict.fromkeys(d['spacer_type'] for d in details if d['oobb_name'] == 'spacer')
+    if spacers:
+        groups.append(', '.join(spacers) + ' spacers')
+    return ' · '.join(groups)
+
+def page(part, source, destination, cfg, print_profile=None):
     root = source.parent.parent
     detail = part.get('oobb_details') or {}
     purchased = not detail
@@ -129,28 +166,57 @@ def page(part, source, destination, cfg):
     title = part_title(part)
     summary = assembly.get('description') or cfg['summary']
     parts_note, fitting = cfg['parts'], cfg['assembly']
-    if detail.get('oobb_name') == 'wire_barrel_jack':
+    if detail.get('wire_style') == 'panel_mount' and detail.get('oobb_name') == 'wire_barrel_jack':
+        hardware = 'https://github.com/oomlout/oomp_electronic_version_5/tree/main/parts/' + part['hardware_id']
+        drawing = hardware.replace('/tree/', '/blob/') + '/data/datasheet.pdf'
+        summary = 'A one-piece OOBB carrier for the Switch Electronics DC-022B socket, with 7 mm plan corners. The plug face prints flat on the bed. '
+        if detail.get('bottom_solid'):
+            summary += 'The 1.5 mm solid floor has a 1.5 mm radius around its outside lower rim. The square upper rim leaves access to the retaining nut and solder lugs.'
+        else:
+            summary += 'Both mating rims have square edges for stacking. The two open faces give access to the retaining nut and solder lugs.'
+        if detail.get('mounting_style') == 'countersunk_style':
+            summary += ' Six M3 countersinks on the underside let flat-head screws sit flush.'
+        elif detail.get('mounting_style') == 'nut_style':
+            summary += ' Six hexagonal pockets on the underside hold M3 nuts against rotation.'
+        parts_note = f'One printed carrier and one [DC-022B 2.1 × 5.5 mm jack with its supplied M8 × 1 nut]({hardware}). The 11 mm across-flats nut is 2 mm thick. [Supplier drawing]({drawing}).'
+        fitting = ('1. Print in the supplied STL orientation, with the double-D opening against the bed. The access window has straight sides followed by a 45° taper. The round M6 and M3 clearance holes print horizontally.\n'
+                   '2. Insert the jack from the plug face. The opening is Ø8.4 mm with 7.2 mm across flats, allowing 0.2 mm per side around the nominal shaft. The 2.4 mm panel is below the 4 mm maximum in the hardware specification.\n'
+                   '3. Start the nut from the open side, then tighten it with a slim 11 mm spanner. The tool pocket is 20 mm wide. In the OOMP model the threaded section extends 0.6 mm past the seated nut. Fit the nut before wiring the lugs.\n'
+                   '4. Route the leads through an open face and solder them to the lugs. The rear wall is closed. Check the pinout on your actual jack.\n\n'
+                   'The production STL sliced in Bambu Studio at 0.20 mm layer height with supports disabled. The nominal hardware model clears the carrier. Physical fit has not been tested.')
+        if detail.get('mounting_style') == 'countersunk_style':
+            parts_note += ' For mounting, fit M3 countersunk screws from the underside at the required positions.'
+        elif detail.get('mounting_style') == 'nut_style':
+            parts_note += ' Seat an M3 hex nut in each underside pocket you plan to use. Insert the mating M3 screws from the open side.'
+    elif detail.get('oobb_name') == 'wire_barrel_jack':
         half = detail['depth'] / 2
-        summary = f"A two-piece mount for a 2.1 mm barrel jack. The two {half:g} mm halves print side by side and stack to {detail['depth']:g} mm."
+        summary = f"A two-piece inline mount for a 2.1 mm barrel jack. The two {half:g} mm halves print side by side and stack to {detail['depth']:g} mm."
         parts_note = 'One print contains the lower and upper halves. Supply the barrel jack separately.'
         fitting = 'Align the two half-round channels around the jack and line up the mounting holes. Check the fit against your jack before fastening the stack.'
     elif detail.get('oobb_name') == 'spacer':
         summary = f"A {detail['depth']:g} mm spacer for stacking OOBB electronic plates on a {detail['width']} × {detail['height']} footprint."
         parts_note = 'One printable spacer plate.'
         fitting = 'Align the mounting holes with the adjoining plates. Check the opening and fastener clearance against the electronics before fastening.'
-    lines = [f'# {safe_text(title)}', '',
+    lines = [f'# {safe_text(title)}', '', '## Summary', '',
              ('Purchased hardware referenced by this project.' if purchased else summary), '',
              NOTICE, '', ORIGIN, '']
     example = cfg.get('example_images', {}) if part['id'] == cfg.get('example_id') else {}
     if assembly:
         example = assembly['images']
+    if detail.get('wire_style') == 'panel_mount':
+        example = {'assembled': 'panel_mount_assembled.png'}
     preview = source / example.get('assembled', '3dpr_presentation.png')
     if not preview.is_file():
         preview = source / '3dpr_presentation.png'
     if preview.exists():
-        lines += [f'[![CAD preview]({relative(preview, destination)})]({relative(source / "README.md", destination)})', '']
+        lines += [f'[![CAD preview of {safe_text(title)}]({relative(preview, destination)})]({relative(source, destination)}/)', '']
     if (source / '3dpr.stl').exists():
         lines += [f'[Printable STL]({relative(source / "3dpr.stl", destination)})', '']
+    if print_profile:
+        file, plate = print_profile
+        lines += [f'[P1S print profile · plate {plate}]({relative(file, destination)})', '']
+    if detail.get('wire_style') == 'panel_mount' and (source/'3dpr_presentation.png').exists():
+        lines += [f'[Print orientation and measured envelope]({relative(source/"3dpr_presentation.png", destination)})', '']
     lines += ['## Details', '', f"**Full OOMP ID:** `{part['id']}`", '',
               f'[Part folder]({relative(source, destination)}/) · [OOBB navigation]({relative(root / "navigation_oobb", destination)}/)', '',
               '| Field | Value |', '| --- | --- |']
@@ -171,6 +237,28 @@ def page(part, source, destination, cfg):
                                 *hardware_table(assembly), '## Assembly', '', ' · '.join((*guide_links(source, cfg),
                                 f'[Download offline HTML](https://github.com/oomlout/oomlout_oobb_electronic_version_5/raw/refs/heads/main/parts/{source.name}/assembly/assembly_instructions.html)')), '',
                                 *assembly_steps(assembly, source, destination)]
+    book = source/'assembly'
+    if (book/'assembly_manifest.json').is_file():
+        data = json.loads((book/'assembly_manifest.json').read_text(encoding='utf-8'))
+        index = lines.index('## Assembly')
+        viewer, pdf = guide_links(source, cfg)
+        lines = lines[:index] + ['## Assembly', '', ' · '.join((viewer, pdf,
+            f'[Download offline HTML]({relative(book/"assembly_instructions.html", destination)})')), '']
+        if not assembly:
+            lines += [fitting, '']
+        lines += ['### Illustrated steps', '']
+        for number, step in enumerate(data['steps'], 1):
+            image = book/'cards'/f'step_{number:02d}.png'
+            thumb = book/'thumbnails'/f'step_{number:02d}.png'
+            lines += [f"{number}. {step['action']}", '',
+                      f"   [![Assembly step {number}]({relative(thumb, destination)})]({relative(image, destination)})", '']
+        if assembly:
+            lines += [assembly['note'], '']
+    if not purchased:
+        print_summary = render_part_print_summary(source, destination.parent, root)
+        if print_summary:
+            index = lines.index('## Assembly')
+            lines[index:index] = ['', print_summary, '']
     if (root/'PROJECT_GUIDE.md').exists():
         lines += [f'[Project guide and existing assembly notes]({relative(root / "PROJECT_GUIDE.md", destination)})', '']
     return '\n'.join(lines)
@@ -186,6 +274,10 @@ def navigation(root=ROOT):
                 raise ValueError('Unknown navigation file: '+str(p))
     leaves={}; dirs={Path('.')}; pages={}; meshes={}
     active=records(root)
+    index = root/'output/main/plates.yaml'
+    inventory = yaml.safe_load(index.read_text(encoding='utf-8')) if index.is_file() else {}
+    profiles = {row['part_id']: (index.parent/volume['file'], row['plate'])
+                for volume in inventory.get('files', []) for row in volume['plates']}
     taxonomy_paths={part['id']:Path(*[segment(part[f'taxonomy_{i}']) for i in range(1,16) if part.get(f'taxonomy_{i}') not in (None,'','default')]) for _,part in active}
     prefix_ids={identity for identity,path in taxonomy_paths.items() if any(path != other and path in other.parents for other in taxonomy_paths.values())}
     for source, part in active:
@@ -197,15 +289,25 @@ def navigation(root=ROOT):
         if leaf in leaves:raise ValueError('Duplicate navigation identity')
         leaves[leaf]=(source,part); dirs.add(leaf); dirs.update(leaf.parents)
         target=nav/leaf/'README.md'
-        pages[target]=generated(target,page(part,source,target,cfg))
+        profile = (source/'working.3mf', 1) if (source/'working.3mf').is_file() else profiles.get(part['id'])
+        pages[target]=generated(target,page(part,source,target,cfg,profile))
         pages[nav/leaf/'oomp_id.txt']=part['id']+'\n'
         if part.get('oobb_details') and (source/'3dpr.stl').is_file():
             meshes[nav/leaf/'3dpr.stl'] = source/'3dpr.stl'
-        canonical=source/'README.md';pages[canonical]=generated(canonical,page(part,source,canonical,cfg))
+        canonical=source/'README.md';pages[canonical]=generated(canonical,page(part,source,canonical,cfg,profile))
     if any(a != b and a in b.parents for a in leaves for b in leaves):
         raise ValueError('A part taxonomy cannot also be a category')
+    relocated_meshes = set()
     for mesh in nav.rglob('3dpr.stl'):
-        if mesh not in meshes:
+        if mesh in meshes:
+            continue
+        # A new variant can turn an existing leaf into a category. Its former
+        # part and STL then live in the category's generated _part leaf.
+        owner = mesh.with_name('oomp_id.txt')
+        new_mesh = mesh.parent/'_part'/mesh.name
+        if new_mesh in meshes and owner.is_file() and owner.read_text().strip() == meshes[new_mesh].parent.name:
+            relocated_meshes.add(mesh)
+        else:
             raise ValueError(f'Unrecognised navigation STL: {mesh}')
     def collapse(child):
         while child not in leaves:
@@ -227,36 +329,78 @@ def navigation(root=ROOT):
         assembly = assembly_record(source)
         main_image = source / assembly.get('images', {}).get('assembled', '3dpr_presentation.png')
         if main_image.is_file():
-            hero = [f'[![Example CAD render]({relative(main_image, dest)})]({relative(source / "README.md", dest)})', '']
+            hero = [f'[![Assembled {part_title(part)} CAD render]({relative(main_image, dest)})]({relative(source, dest)}/)', '']
             break
-    guided = sorted(((source, part, assembly_record(source)) for source, part in active if (source/'assembly.json').exists()),
+    guided = sorted(((source, part, assembly_record(source)) for source, part in active if (source/'assembly/assembly_manifest.json').is_file()),
                     key=lambda a: (a[1]['id'] != cfg.get('example_id'), a[1]['oobb_details'].get('multiple', 0), a[1]['id']))
-    lines=['# '+cfg['title'],'',cfg.get('overview', cfg['summary']),'',*cfg.get('credits', []),'',ORIGIN,'',NOTICE,'',*hero,'## Details','',
-           f'This catalogue contains **{len(leaves)} records**. [Browse OOBB navigation]({relative(discovery,dest)}/).','',
-           '[Build and maintenance guide](CATALOGUE_BUILD.md)','', '## Parts','']
+    versions = []
     if guided:
-        lines += ['[Spacer plates](navigation_oobb/oobb/part/electronic/spacer/) · [Barrel-jack mounts](navigation_oobb/oobb/part/electronic/wire/power/barrel_jack_2_1_mm/)', '',
-                  '| Connector | Contacts | Part and hardware | Browser guide | Print guide |',
-                  '| --- | ---: | --- | --- | --- |']
-        for folder, part, assembly in guided:
-            name = connector_name(part['oobb_details'])
-            readme = relative(folder/'README.md', dest)
-            thumb = relative(folder/'basic_wire_assembled_thumb.png', dest)
-            viewer, pdf = guide_links(folder, cfg)
-            lines.append(f'| [<img src="{thumb}" width="144" alt="{name}">]({readme}) | {assembly["wire_count"]} | [{name}]({readme}) | {viewer} | {pdf} |')
+        versions = ['## Versions', '', '| CAD view | Design | Part folder | Hosted guide | PDF |', '| --- | --- | --- | --- | --- |']
+        for source, part, assembly in guided:
+            name = part_title(part); folder = relative(source, dest) + '/'
+            thumbnail = relative(source/'assembly/thumbnail.png', dest)
+            viewer, pdf = guide_links(source, cfg)
+            versions.append(f'| [![{name}]({thumbnail})]({folder}) | {safe_text(name)} | [Files]({folder}) | {viewer} | {pdf} |')
+        versions.append('')
+    lines=['# '+cfg['title'],'','## Summary','',cfg.get('overview', cfg['summary']),'',*cfg.get('credits', []),'',ORIGIN,'',NOTICE,'',*hero,*versions,'## Details','',
+           f'This catalogue contains **{len(leaves)} records**. [Browse OOBB navigation]({relative(discovery,dest)}/).','',
+           '[Build and maintenance guide](CATALOGUE_BUILD.md)','']
+    if inventory:
+        lines += ['## 3D Print', '', '[Combined print projects](output/main/) · [Plate details](output/main/plates.yaml). Each design also has its own printer files in `parts/<part-id>/`.', '',
+                  'Open a P1S print profile and select the named plate for your design. '
+                  'Each plate contains the printed pieces for one assembly.', '',
+                  '| Catalogue plates | Designs | Print profile |', '| --- | --- | --- |']
+        by_id = {part['id']: part for _, part in active}
+        for volume in inventory['files']:
+            rows = volume['plates']
+            span = f"{rows[0]['catalogue_plate']}–{rows[-1]['catalogue_plate']}"
+            lines.append(f"| {span} | {plate_contents(rows, by_id)} | [{volume['file']}]({relative(index.parent/volume['file'], dest)}) |")
+        lines += ['', f'[Plate index and print settings]({relative(index, dest)})', '']
+        mini = root/'output/plate_collection_1/working_mini.3mf'
+        if mini.is_file():
+            lines += [f'[A1 mini collection]({relative(mini, dest)}) · Six basic holders, one power holder and two spacers on one plate.', '']
+    lines += ['## Parts', '']
+    if guided:
+        lines += ['[Spacer plates](navigation_oobb/oobb/part/electronic/spacer/)', '', '### Barrel-jack mounts', '',
+                  '| Style | Mount and fitting notes |', '| --- | --- |']
+        for folder, part in active:
+            details = part.get('oobb_details') or {}
+            if details.get('oobb_name') == 'wire_barrel_jack':
+                style = details['wire_style'].replace('_', ' ') + (' · solid bottom' if details.get('bottom_solid') else '')
+                if mount_label(details):
+                    style += ' · ' + mount_label(details)
+                description = ('A solid lower half closes the underside of the inline mount.' if details.get('bottom_solid')
+                               else 'Two 6 mm halves stack around the inline jack.')
+                if details['wire_style'] == 'panel_mount':
+                    description = ('DC-022B carrier with a 1.5 mm floor and rounded lower rim.' if details.get('bottom_solid')
+                                   else 'Open DC-022B carrier with square mating edges for stacking.')
+                    if mount_label(details):
+                        description = ('Six underside seats for M3 countersunk screws.' if details['mounting_style'] == 'countersunk_style'
+                                       else 'Six underside pockets for captive M3 hex nuts.')
+                lines.append(f'| [{style[:1].upper() + style[1:]}]({relative(folder, dest)}/) | {description} |')
+        lines += ['', '### Keyed wire connectors', '',
+                  'Feed the leads through the rear opening, crimp the sockets and insert them into the housings. '
+                  'Seat each housing on the prepared long header. Its empty plastic cells locate it in the plate. '
+                  'The stacked versions use three vertical strips and a printed top retainer.', '',
+                  'Physical connector fit has not been tested.', '']
     else:
         lines += [cfg['parts']]
     lines += ['', '## Assembly', '']
+    if (root/'PROJECT_GUIDE.md').exists():
+        lines += ['[Project guide and existing assembly notes](PROJECT_GUIDE.md)', '']
     if guided:
-        lines += ['Use 2.54 mm pitch long header stock with 6.25 mm of pin exposed on each side. The empty plastic cells locate the header in the printed plate. Choose the guide that matches your print. The illustrated fits have not been physically tested.', '']
-        for index, (folder, part, assembly) in enumerate(guided):
-            name = connector_name(part['oobb_details'])
-            lines += [f'<details{" open" if index == 0 else ""}><summary>{name}</summary>', '',
-                      f'[Parts and hardware]({relative(folder/"README.md", dest)}#parts)', '',
-                      *assembly_steps(assembly, folder, dest), '</details>', '']
+        lines += ['Choose a design for its hardware quantities and fitting sequence.', '',
+                  '| CAD view | Design | Contacts | Illustrated steps | Hosted guide | PDF |',
+                  '| --- | --- | ---: | --- | --- | --- |']
+        for folder, part, assembly in guided:
+            name = part_title(part)
+            readme = relative(folder, dest) + '/'
+            thumb = relative(folder/'assembly/thumbnail.png', dest)
+            viewer, pdf = guide_links(folder, cfg)
+            count = assembly.get('wire_count', '—')
+            lines.append(f'| [<img src="{thumb}" width="144" alt="{name}">]({readme}) | [{name}]({readme}) | {count} | [Assembly]({readme}#assembly) | {viewer} | {pdf} |')
     else:
         lines += [cfg['assembly'], '']
-    if (root/'PROJECT_GUIDE.md').exists():lines+=['[Project guide and existing assembly notes](PROJECT_GUIDE.md)','']
     pages[dest]=generated(dest,'\n'.join(lines))
     # Compute and validate every page before replacing anything.
     for p,content in pages.items():
@@ -272,7 +416,7 @@ def navigation(root=ROOT):
     if nav.exists():
         for p in nav.rglob('*'):
             if p.is_file() and p not in pages and p not in meshes:
-                old=p.read_text(encoding='utf-8')
+                old='' if p in relocated_meshes else p.read_text(encoding='utf-8')
                 if p.name=='README.md' and (START not in old or old.split(START)[0].strip() or old.split(END)[-1].strip()):
                     raise ValueError(f'Preserve manual notes before retiring navigation: {p}')
                 p.unlink()
@@ -317,10 +461,38 @@ def openscad():
     if not exe:raise FileNotFoundError('Set OPENSCAD_EXE or add OpenSCAD to PATH')
     return exe
 
-def build(part_filter='', workers=2, native=False, legacy_actions=False, populate=False):
+def print_previews(executable, scad):
+    from PIL import Image
+    detail = yaml.safe_load((scad.parent/'working.yaml').read_text(encoding='utf-8'))['oobb_details']
+    stacked = detail.get('wire_style') == 'triple_pin_header'
+    normal = scad.with_suffix('.png')
+    bottom = scad.with_name(scad.stem+'_bottom.png')
+    views = [(normal, (1000, 800) if stacked else (512, 512))]
+    if stacked and detail['multiple'] == 3:
+        views.append((bottom, (800, 800)))
+    for target, size in views:
+        camera = ['--camera=0,0,0,180,0,0,100'] if target == bottom else []
+        temporary = target.with_suffix('.building.png')
+        subprocess.run([executable, '--hardwarnings', '--render', *camera, '--autocenter', '--viewall',
+                        '--projection=o', f'--imgsize={size[0]},{size[1]}', '-o', str(temporary), str(scad)],
+                       check=True, capture_output=True)
+        with Image.open(temporary) as image:
+            image.verify()
+        os.replace(temporary, target)
+
+def run_printer_projects(part_filter='', slice_profiles=False):
+    command = [sys.executable, '-B', str(ROOT/'working_3mf.py')]
+    if part_filter:
+        command += ['--filter', part_filter]
+    if slice_profiles:
+        command.append('--slice')
+    subprocess.run(command, cwd=ROOT, check=True)
+
+
+def build(part_filter='', workers=2, native=False, legacy_actions=False, populate=None):
     root=ROOT
     os.chdir(root)
-    if populate:
+    if populate or (populate is None and not part_filter):
         import working_oomp_populate
         working_oomp_populate.main(filter=part_filter)
     sync_sources(root,part_filter)
@@ -352,13 +524,22 @@ def build(part_filter='', workers=2, native=False, legacy_actions=False, populat
         from render_parts import dimensions
         dimensions(temporary)
         os.replace(temporary,output)
+        print_previews(exe, scad)
         print('Exported '+str(output.relative_to(root)),flush=True)
     with ThreadPoolExecutor(max_workers=max(1,min(workers,4))) as pool:list(pool.map(export,jobs))
     if legacy_actions:
         import working_action
         working_action.main(filter=part_filter)
     render_catalogue(part_filter, workers)
+    if not part_filter:
+        import working_project_summary
+        working_project_summary.main()
+    run_printer_projects(part_filter)
     navigation(root)
+    if not part_filter:
+        import validate_wire_catalogue
+        validate_wire_catalogue.main()
+        working_project_summary.verify_profiles()
     return verify(root)
 
 def render_catalogue(part_filter, workers):
@@ -368,6 +549,13 @@ def render_catalogue(part_filter, workers):
            for _, part in records()):
         import render_wire_catalogue
         render_wire_catalogue.main(part_filter=part_filter, include_headers=False)
+    from render_panel_mount import publish
+    hardware_root = electronic_root()
+    for folder, part in records():
+        if part_filter in part['id'] and part.get('oobb_details', {}).get('wire_style') == 'panel_mount':
+            publish(folder, hardware_root)
+    import barrel_booklet
+    barrel_booklet.main(filter=part_filter)
 
 def verify(root=ROOT):
     root=Path(root).resolve();parts=records(root);expected={p['id'] for _,p in parts}
@@ -389,6 +577,10 @@ def verify(root=ROOT):
     printable={p['id'] for _,p in parts if p.get('oobb_details')}
     if rendered!=printable:raise ValueError(f'Render coverage mismatch: {printable-rendered}, {rendered-printable}')
     from render_parts import valid_png
+    for source, part in parts:
+        if (part.get('oobb_details') or {}).get('wire_style') == 'panel_mount':
+            if not valid_png(source/'panel_mount_assembled.png', (1600, 900)):
+                raise ValueError(f'Missing or damaged installed-jack view: {source}')
     for r in manifest['renders']:
         for pathkey,hashkey in [('source','source_sha256'),('image','image_sha256')]:
             if sha(root/r[pathkey])!=r[hashkey]:raise ValueError('Stale artifact: '+r[pathkey])
@@ -414,16 +606,40 @@ def verify(root=ROOT):
 
 def cli():
     parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('command',choices=['build','docs','render','verify'],nargs='?',default='build')
+    parser.add_argument('command',choices=['build','docs','render','verify','prints','slice'],nargs='?',default='build')
     parser.add_argument('--filter',default='')
     parser.add_argument('--workers',type=int,default=2,choices=[1,2,3,4])
     parser.add_argument('--native',action='store_true')
     parser.add_argument('--legacy-actions',action='store_true')
-    parser.add_argument('--populate',action='store_true',help='Explicitly rerun the catalogue definition before building')
+    parser.add_argument('--slice',action='store_true',help='Slice all print profiles after a complete build')
+    parser.add_argument('--populate',action='store_true',default=None,help='Also populate source definitions during a filtered build')
     a=parser.parse_args()
-    if a.command=='build':build(a.filter,a.workers,a.native,a.legacy_actions,a.populate)
+    if a.slice and a.command != 'build':
+        parser.error('--slice applies to build; use the slice command otherwise')
+    if a.command=='build':
+        build(a.filter,a.workers,a.native,a.legacy_actions,a.populate)
+        if a.slice:
+            run_printer_projects(a.filter, slice_profiles=True)
+            if not a.filter:
+                import working_project_summary
+                working_project_summary.slice_profiles()
+    elif a.command=='prints':
+        if not a.filter:
+            import working_project_summary
+            working_project_summary.main()
+        run_printer_projects(a.filter)
+        navigation()
+        verify()
+    elif a.command=='slice':
+        run_printer_projects(a.filter, slice_profiles=True)
+        if not a.filter:
+            import working_project_summary
+            working_project_summary.slice_profiles()
     elif a.command=='docs':navigation()
-    elif a.command=='verify':verify()
+    elif a.command=='verify':
+        verify()
+        import working_project_summary
+        working_project_summary.verify_profiles()
     else:
         render_catalogue(a.filter, a.workers)
         navigation()

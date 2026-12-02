@@ -1,6 +1,5 @@
 """Check assembly coverage, header selection, asset provenance and local links."""
 import json
-import os
 import re
 from pathlib import Path
 from urllib.parse import unquote
@@ -10,9 +9,10 @@ from PIL import Image
 import yaml
 
 from render_parts import sha
+from catalogue import electronic_root
 
 ROOT = Path(__file__).resolve().parent
-ELECTRONIC = Path(os.environ.get("OOMP_ELECTRONIC_ROOT", ROOT.parent / "oomp_electronic_version_5")).resolve()
+ELECTRONIC = electronic_root()
 
 
 def main():
@@ -35,8 +35,9 @@ def main():
         payload = json.loads(viewer.split('<script id="viewer-data" type="application/json">', 1)[1].split('</script>', 1)[0])
         with fitz.open(part/"assembly/assembly_instructions.pdf") as book:
             assert len(book) == len(payload["slides"]) == 8
-            assert payload["slides"][2]["id"] == payload["start"]
-            assert payload["slides"][2]["steps"] == [1, 2, 3, 4]
+            assert payload["slides"][0]["id"] == payload["start"] == "page-01"
+            assert payload["slides"][2]["kind"] == "parts"
+            assert payload["slides"][3]["steps"] == [1, 2, 3, 4]
             for page, slide in zip(book, payload["slides"], strict=True):
                 assert abs(page.rect.width - 297*72/25.4) < .1 and abs(page.rect.height - 210*72/25.4) < .1
                 assert payload["images"][slide["image"]].startswith("data:image/")

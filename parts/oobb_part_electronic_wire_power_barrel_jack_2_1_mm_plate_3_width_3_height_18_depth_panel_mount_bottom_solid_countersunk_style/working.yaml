@@ -1,0 +1,60 @@
+bottom_solid: true
+depth: 18
+hardware_id: electronic_connector_dc_power_jack_2_1_mm_x_5_5_mm_panel_mount_solder_lug_switch_electronics_dc_022b
+height: 3
+id: oobb_part_electronic_wire_power_barrel_jack_2_1_mm_plate_3_width_3_height_18_depth_panel_mount_bottom_solid_countersunk_style
+id_oobb: oobb_part_electronic_wire_power_barrel_jack_2_1_mm_plate_3_width_3_height_18_depth_panel_mount_bottom_solid_countersunk_style
+kwargs:
+  bottom_solid: true
+  depth: 18
+  filter: panel_mount_bottom_solid_
+  generate_stl: false
+  height: 3
+  modes:
+  - 3dpr
+  mounting_style: countersunk_style
+  navigation: false
+  oobb_name: wire_barrel_jack
+  oomp_description_extra: 18_depth
+  oomp_description_main: wire_barrel_jack_3_width_3_height
+  oomp_mode: project
+  oomp_run: false
+  overwrite: true
+  typ: fast
+  type: C:\gh\oomlout_oobb_electronic_version_5_wire_barrel_jack
+  width: 3
+  wire_style: panel_mount
+  wire_type: power
+mounting_style: countersunk_style
+name_proper: Oobb Part Electronic Wire Power Barrel Jack 2 1 Mm Plate 3 Width 3 Height
+  18 Depth Panel Mount Bottom Solid Countersunk Style
+oobb_details:
+  bottom_solid: true
+  depth: 18
+  height: 3
+  mounting_style: countersunk_style
+  oobb_name: wire_barrel_jack
+  width: 3
+  wire_style: panel_mount
+  wire_type: power
+oobb_name: wire_barrel_jack
+part_category: wire
+part_style: panel_mount
+part_type: power
+project_name: C:\gh\oomlout_oobb_electronic_version_5
+taxonomy_1: oobb
+taxonomy_10: 18_depth
+taxonomy_11: panel_mount
+taxonomy_12: bottom_solid
+taxonomy_13: countersunk_style
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_2: part
+taxonomy_3: electronic
+taxonomy_4: wire
+taxonomy_5: power
+taxonomy_6: barrel_jack_2_1_mm
+taxonomy_7: plate
+taxonomy_8: 3_width
+taxonomy_9: 3_height
+width: 3

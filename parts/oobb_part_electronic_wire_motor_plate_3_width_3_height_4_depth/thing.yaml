@@ -51,7 +51,7 @@ kwargs:
   oomp_run: false
   overwrite: true
   typ: fast
-  type: default_wire
+  type: C:\gh\oomlout_oobb_electronic_version_5_wire
   width: 3
   wire_style: ''
   wire_type: motor
@@ -313,6 +313,7 @@ thing:
       - 0
       - 0
       - 0
+      r: 7
       shape: rounded_rectangle
       size:
       - 44
@@ -706,6 +707,8 @@ thing:
     - 3dpr
     navigation: false
     oobb_name: wire
+    oomp_description_extra: 4_depth
+    oomp_description_main: wire_3_width_3_height
     oomp_mode: project
     oomp_run: false
     overwrite: true
@@ -812,6 +815,8 @@ thing:
     - 3dpr
     navigation: false
     oobb_name: wire
+    oomp_description_extra: 4_depth
+    oomp_description_main: wire_3_width_3_height
     oomp_mode: project
     oomp_run: false
     overwrite: true
@@ -829,7 +834,7 @@ thing:
     wire_style: ''
     wire_type: motor
   components_string:
-  - oobb_plate_shape_positive_type_4_depth_fast_typ_none_save_type_false_navigation_true_overwrite_'3dpr'_modes_false_oomp_run_false_generate_stl_project_oomp_mode_3_height_wire_oobb_name_3_width_motor_wire_type
+  - oobb_plate_shape_positive_type_4_depth_fast_typ_none_save_type_false_navigation_true_overwrite_'3dpr'_modes_false_oomp_run_false_generate_stl_project_oomp_mode_3_height_wire_oobb_name_4_depth_oomp_description_extra_wire_3_width_3_height_oomp_description_main_3_width_motor_wire_type
   - oobb_hole_shape_negative_type_m6_radius_name_-15.0_-15.0_2.0_pos
   - oobb_hole_shape_negative_type_m6_radius_name_15.0_-15.0_2.0_pos
   - oobb_hole_shape_negative_type_m6_radius_name_-15.0_15.0_2.0_pos
@@ -842,9 +847,9 @@ thing:
   - oobb_hole_shape_negative_type_m3_radius_name_15.0_-7.5_2.0_pos
   - oobb_hole_shape_negative_type_m3_radius_name_-15.0_7.5_2.0_pos
   - oobb_hole_shape_negative_type_m3_radius_name_15.0_7.5_2.0_pos
-  - oobb_wire_shape_negative_type_4_depth_fast_typ_none_save_type_false_navigation_true_overwrite_'3dpr'_modes_false_oomp_run_false_generate_stl_project_oomp_mode_3_height_wire_oobb_name_3_width_motor_wire_type_false_plate_true_polarizing_pin
+  - oobb_wire_shape_negative_type_4_depth_fast_typ_none_save_type_false_navigation_true_overwrite_'3dpr'_modes_false_oomp_run_false_generate_stl_project_oomp_mode_3_height_wire_oobb_name_4_depth_oomp_description_extra_wire_3_width_3_height_oomp_description_main_3_width_motor_wire_type_false_plate_true_polarizing_pin
   depth: 4
-  description: default wire 3x3x0
+  description: C:\gh\oomlout oobb electronic version 5 wire 3x3x0
   description_extra: 4_depth
   description_main: 3_width_3_height
   directory: parts/oobb_part_electronic_wire_motor_plate_3_width_3_height_4_depth
@@ -854,6 +859,7 @@ thing:
   id_no_class: oobb_part_electronic_wire_motor_plate_3_width_3_height_4_depth
   id_no_size: oobb_part_electronic_wire_motor_plate_3_width_3_height_4_depth
   id_no_type: oobb_part_electronic_wire_motor_plate_3_width_3_height_4_depth
+  id_oobb: oobb_part_electronic_wire_motor_plate_3_width_3_height_4_depth
   kwargs:
     depth: 4
     filter: ''
@@ -870,7 +876,7 @@ thing:
     overwrite: true
     save_type: none
     typ: fast
-    type: default_wire
+    type: C:\gh\oomlout_oobb_electronic_version_5_wire
     width: 3
     wire_style: ''
     wire_type: motor
@@ -892,9 +898,10 @@ thing:
   name_no_size: Oobb Part Electronic Wire Motor Plate 3 Width 3 Height 4 Depth
   name_no_type: Oobb Part Electronic Wire Motor Plate 3 Width 3 Height 4 Depth
   name_proper: Oobb Part Electronic Wire Motor Plate 3 Width 3 Height 4 Depth
-  name_short: Default Wire 3x3x4 Depth
+  name_short: C:\Gh\Oomlout Oobb Electronic Version 5
   name_space: oobb part electronic wire motor plate 3 width 3 height 4 depth
-  name_text: Oobb Part Default Wire 3 Width 3 Height 4 Depth
+  name_text: Oobb Part C:\Gh\Oomlout Oobb Electronic Version 5 Wire 3 Width 3 Height
+    4 Depth
   name_upper: OOBB PART ELECTRONIC WIRE MOTOR PLATE 3 WIDTH 3 HEIGHT 4 DEPTH
   oobb_details:
     depth: 4
@@ -954,8 +961,9 @@ thing:
   part_category: wire
   part_number: ''
   part_type: motor
+  project_name: C:\gh\oomlout_oobb_electronic_version_5
   short_name: ''
-  size: default_wire
+  size: C:\gh\oomlout_oobb_electronic_version_5_wire
   taxonomy_1: oobb
   taxonomy_10: ''
   taxonomy_11: ''

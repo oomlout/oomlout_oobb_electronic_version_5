@@ -53,7 +53,7 @@ kwargs:
   spacer_style: nut_style
   spacer_type: hole
   typ: fast
-  type: default_spacer
+  type: C:\gh\oomlout_oobb_electronic_version_5_spacer
   width: 3
 link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_electronic_spacer_hole_plate_3_width_3_height_4_depth_nut_style
 link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_electronic_spacer_hole_plate_3_width_3_height_4_depth_nut_style

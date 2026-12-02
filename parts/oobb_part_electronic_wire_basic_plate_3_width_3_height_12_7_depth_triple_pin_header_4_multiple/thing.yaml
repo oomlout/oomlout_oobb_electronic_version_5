@@ -303,6 +303,7 @@ thing:
       - 0
       - 0
       - 0
+      r: 7
       shape: rounded_rectangle
       size:
       - 44
@@ -688,6 +689,7 @@ thing:
       - 50
       - 0
       - 0
+      r: 7
       shape: rounded_rectangle
       size:
       - 44

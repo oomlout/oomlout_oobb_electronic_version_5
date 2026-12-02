@@ -15,6 +15,6 @@
   ],
   "pages_url": "https://oomlout.github.io/oomlout_oobb_electronic_version_5",
   "credits": [
-    "Designed for the [OOBB version 5 building system](https://github.com/oomlout/oomlout_oobb_version_5) by [oomlout](https://github.com/oomlout)."
+    "Designed for the [OOBB version 5 building system](https://github.com/oomlout/oomlout_oobb_version_5) by [oomlout](https://github.com/oomlout). Connector renders use the [OOMP electronic hardware models](https://github.com/oomlout/oomp_electronic_version_5)."
   ]
 }
