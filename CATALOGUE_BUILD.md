@@ -1,9 +1,23 @@
 # Catalogue build and maintenance
 
-The canonical catalogue is `parts/`; each `parts_source/<OOMP ID>/working.yaml`
-supplies its metadata and geometry parameters. The existing project geometry
-functions remain in `working_scad.py`. The refresh preserves the active catalogue,
-including local geometry changes, and never scans archived or legacy folders.
+Edit one `config/part_details/<OOMP ID>/working.yaml` per design. The folder and
+ID must agree with the generated taxonomy. Keep the plate order unique. For a
+triple header, the number of rows determines the depth at 2.54 mm pitch.
+The prepared header and the original stock are the same physical item.
+
+`working_populate.py` writes the source records. `working_oomp.py` materialises
+one folder per design under `parts/`. The `working_pieces.py` stage uses the
+production print layout to export each half of an inline mount and the base
+and retainer of each triple header. Each numbered SCAD imports its adjacent
+STL. Change the parent definition to edit the design.
+
+## Refresh documentation
+
+Use `python action_generate_readmes.py --markdown-only` to refresh the catalogue
+from the published files. Omit the flag to refresh the numbered pieces and
+guides from matching local scene caches. This stops if a view needs rendering.
+Use `python -m playwright install chromium` before `python action_check_viewers.py`.
+Add `--live` to check the deployed guides and both downloads.
 
 ## Rebuild
 
@@ -22,7 +36,7 @@ READMEs and checks their links. Bambu Studio slices each plate with its embedded
 settings. Set `BAMBU_STUDIO_EXE` if needed. G-code, reports and console logs go in
 `build/slices/`. Omit `--slice` to rebuild on a machine without Bambu Studio.
 
-Use `--filter <part-ID-substring>` for a focused build. Filtered builds leave the
+Use `--filter <part-ID-substring> --populate` to include edited definitions in a focused build. Filtered builds leave the
 complete print profiles in place. Run make-all again after changing printable
 geometry before releasing the profiles. Legacy Roboclick actions require
 `--legacy-actions`.

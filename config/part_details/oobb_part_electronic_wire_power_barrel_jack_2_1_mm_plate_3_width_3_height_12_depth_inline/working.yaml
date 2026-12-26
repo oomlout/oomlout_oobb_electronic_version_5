@@ -1,0 +1,13 @@
+id: oobb_part_electronic_wire_power_barrel_jack_2_1_mm_plate_3_width_3_height_12_depth_inline
+order: 15
+design:
+  part_category: wire
+  part_type: power
+  part_style: inline
+  taxonomy_6: barrel_jack_2_1_mm
+  taxonomy_7: plate
+  oobb_name: wire_barrel_jack
+  width: 3
+  height: 3
+  depth: 12
+hardware: {}

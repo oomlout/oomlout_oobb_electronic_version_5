@@ -60,6 +60,8 @@ def cell_layout(items, width, height, style, fonts):
             gap = mm + pdfmetrics.stringWidth(qty, regular, style["quantity_pt"]) if qty else 0
             code_width = 0
             label_h = len(name) * (style["font_body_pt"] + 1)
+            if part.get("pieces"):
+                label_h += .65*mm + style["font_code_pt"]
             if part.get("short_url"):
                 code_width = (pdfmetrics.stringWidth("oom.lt/a/", mono, style["font_url_prefix_pt"])
                               + pdfmetrics.stringWidth(part["md5_6_alpha"], mono_bold, style["font_code_pt"]))
@@ -81,6 +83,14 @@ def cell_layout(items, width, height, style, fonts):
     if best is None:
         raise ValueError("Inventory exceeds the available page area at the booklet type sizes")
     return best
+
+
+def piece_links(pdf,items,x,baseline,font):
+    pdf.setFont(font,6.4)
+    for i,item in enumerate(items):
+        left=x+19*i
+        pdf.drawString(left,baseline,"P"+str(item["index"]))
+        pdf.linkURL(item["url"],(left-1,baseline-2,left+16,baseline+7),relative=0,thickness=0)
 
 
 def draw_parts_page(pdf, *, data, raw):
@@ -133,6 +143,12 @@ def draw_parts_page(pdf, *, data, raw):
             for line in name:
                 baseline -= style["font_body_pt"] + 1
                 pdf.drawCentredString(centre, baseline, line)
+                if part.get("identity_source"):
+                    width = pdfmetrics.stringWidth(line, bold, style["font_body_pt"])
+                    pdf.linkURL(part["identity_source"], (centre-width/2, baseline-1, centre+width/2,
+                                                          baseline+style["font_body_pt"]), thickness=0)
+            if part.get("pieces"):
+                piece_links(pdf,part["pieces"],centre-9.5*len(part["pieces"])+4,baseline-9,mono_bold)
             if code_width:
                 start = centre - code_width/2
                 baseline -= .65*mm + style["font_code_pt"]

@@ -1,0 +1,19 @@
+parent: oobb_part_electronic_wire_power_barrel_jack_2_1_mm_plate_3_width_3_height_12_depth_inline
+index: 1
+role: base
+name: Lower half
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/42o83f_1
+  bip: https://oom.lt/bip/half_flip_traffic_secret_1
+  md5: https://oom.lt/md5/686b23_1
+  oomp: https://oom.lt/oomp/oobb_part_electronic_wire_power_barrel_jack_2_1_mm_plate_3_width_3_height_12_depth_inline_1
+bom_key: base
+origin_mm:
+- -25.0
+- 0.0
+- 0.0
+source: parts/oobb_part_electronic_wire_power_barrel_jack_2_1_mm_plate_3_width_3_height_12_depth_inline/3dpr.stl
+source_sha256: f2bab60fda23f9d0ea02341ebb0720d07ff4051a751e520f1dc7b28475563de4
+stl_sha256: 49a81a48d57387f07630ff5904c53eef68e29691410ed94f8f0983c47ff5a305

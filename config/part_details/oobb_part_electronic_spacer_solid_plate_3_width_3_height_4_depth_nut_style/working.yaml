@@ -1,0 +1,9 @@
+id: oobb_part_electronic_spacer_solid_plate_3_width_3_height_4_depth_nut_style
+order: 32
+design:
+  part_category: spacer
+  part_type: solid
+  part_style: nut_style
+  width: 3
+  height: 3
+  depth: 4

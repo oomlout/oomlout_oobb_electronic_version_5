@@ -9,6 +9,9 @@ import oomlout_roboclick
 RUN_AI = os.environ.get("OOMP_RUN_AI", "") == "1"
 
 def main(**kwargs):
+    if kwargs.get("catalogue_only"):
+        import catalogue
+        return catalogue.sync_sources(kwargs.get("root",catalogue.ROOT),kwargs.get("filter",""))
     load_parts(**kwargs)
 
 def load_parts(**kwargs):
@@ -33,6 +36,8 @@ def create_generic(**kwargs):
         if kwargs.get("filter", "") not in directory:
             continue
         directory_full = f"{directory_source}/{directory}"
+        if not os.path.isdir(directory_full):
+            continue
         filenames = os.listdir(f"{directory_full}")
         for filename in filenames:
             import yaml

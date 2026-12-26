@@ -362,6 +362,13 @@ width: 3
 
 One print contains the lower and upper halves. Supply the barrel jack separately.
 
+### Individual printed pieces
+
+The P numbers match the parts sheet and the steps below.
+
+- P1 [Lower half](../../../../../../../../../../../../../parts/oobb_part_electronic_wire_power_barrel_jack_2_1_mm_plate_3_width_3_height_12_depth_inline/part_1/) · [STL](../../../../../../../../../../../../../parts/oobb_part_electronic_wire_power_barrel_jack_2_1_mm_plate_3_width_3_height_12_depth_inline/part_1/3dpr.stl)
+- P2 [Upper half](../../../../../../../../../../../../../parts/oobb_part_electronic_wire_power_barrel_jack_2_1_mm_plate_3_width_3_height_12_depth_inline/part_2/) · [STL](../../../../../../../../../../../../../parts/oobb_part_electronic_wire_power_barrel_jack_2_1_mm_plate_3_width_3_height_12_depth_inline/part_2/3dpr.stl)
+
 
 ### Print plates
 
@@ -377,7 +384,7 @@ Bambu Lab P1S · 0.4 mm nozzle · PLA
 
 ## Assembly
 
-[Browser guide](https://oomlout.github.io/oomlout_oobb_electronic_version_5/parts/oobb_part_electronic_wire_power_barrel_jack_2_1_mm_plate_3_width_3_height_12_depth_inline/assembly/assembly_instructions.html) · [PDF](https://oomlout.github.io/oomlout_oobb_electronic_version_5/parts/oobb_part_electronic_wire_power_barrel_jack_2_1_mm_plate_3_width_3_height_12_depth_inline/assembly/assembly_instructions.pdf) · [Download offline HTML](../../../../../../../../../../../../../parts/oobb_part_electronic_wire_power_barrel_jack_2_1_mm_plate_3_width_3_height_12_depth_inline/assembly/assembly_instructions.html)
+[Browser guide](https://oomlout.github.io/oomlout_oobb_electronic_version_5/parts/oobb_part_electronic_wire_power_barrel_jack_2_1_mm_plate_3_width_3_height_12_depth_inline/assembly/assembly_instructions.html) · [PDF](https://oomlout.github.io/oomlout_oobb_electronic_version_5/parts/oobb_part_electronic_wire_power_barrel_jack_2_1_mm_plate_3_width_3_height_12_depth_inline/assembly/assembly_instructions.pdf) · [Parts CSV](../../../../../../../../../../../../../parts/oobb_part_electronic_wire_power_barrel_jack_2_1_mm_plate_3_width_3_height_12_depth_inline/assembly/parts.csv) · [Download offline HTML](../../../../../../../../../../../../../parts/oobb_part_electronic_wire_power_barrel_jack_2_1_mm_plate_3_width_3_height_12_depth_inline/assembly/assembly_instructions.html)
 
 Align the two half-round channels around the jack and line up the mounting holes. Check the fit against your jack before fastening the stack.
 

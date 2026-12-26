@@ -1,6 +1,8 @@
 <!-- oobb-presentation:start -->
 # OOBB electronic parts
 
+[Illustrated guides](#versions) · [Print projects](output/main/) · [All designs](navigation_oobb/)
+
 ## Summary
 
 3D-print keyed wire holders, spacers and barrel-jack mounts for the OOBB grid. The catalogue includes printable STLs, dimensioned CAD views and illustrated wiring guides for five single-row connectors and triple headers with two to ten rows.

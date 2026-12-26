@@ -78,10 +78,11 @@ def prepare(part, detail, scratch):
     if rows:
         job["views"].extend(["book_cap", "book_capfit"])
     quantity = 3 if rows else 1
-    hardware = [dict(id=stock, name=f"{v['count']}-position header_long section (equal ends)", quantity=quantity),
-                dict(id=header, name="Prepared vertical strip" if rows else "Prepared OOBB header", quantity=quantity, state="after modification"),
-                dict(id=assets["housing"], name=f"{contacts}-way socket housing", quantity=rows or 1),
-                dict(id=CONTACT_ID, name="Female crimp socket, 22–30 AWG", quantity=contacts*(rows or 1))]
+    hardware = []
+    hardware.append(dict(id=stock, name=f"{v['count']}-position header_long section (equal ends)", quantity=quantity))
+    hardware.append(dict(id=header, name="Prepared vertical strip" if rows else "Prepared OOBB header", quantity=quantity, state="after modification"))
+    hardware.append(dict(id=assets["housing"], name=f"{contacts}-way socket housing", quantity=rows or 1))
+    hardware.append(dict(id=CONTACT_ID, name="Female crimp socket, 22–30 AWG", quantity=contacts*(rows or 1)))
     for item in hardware:
         item["url"] = hardware_link(item["id"])
     if rows:
@@ -174,7 +175,7 @@ def scene_outputs(job):
     return {p.name: sha(p) for p in files if p.is_file()}
 
 
-def render_jobs(scratch, jobs):
+def render_jobs(scratch, jobs, *, reuse_views=False):
     blender = find_blender()
     worker = ROOT / "presentation/scripts/render_basic_wire_scene.py"
     studio = [subprocess.check_output([blender, "--version"], text=True).splitlines()[0],
@@ -187,6 +188,8 @@ def render_jobs(scratch, jobs):
         if previous.get("inputs") == inputs and previous["outputs"] == scene_outputs(job):
             continue
         pending.append((job, marker, inputs))
+    if pending and reuse_views:
+        raise ValueError(f"{len(pending)} wire assemblies need new views")
     if pending:
         from concurrent.futures import ThreadPoolExecutor
         def render_batch(index):

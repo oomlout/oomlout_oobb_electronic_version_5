@@ -324,6 +324,13 @@ Hardware for one connector. Stock and prepared headers are the same items before
 
 Header stock: [HOAUC 1625-1140CNG0S150001 / LCSC C343639](https://www.lcsc.com/product-detail/C343639.html) — a 40-position strip to cut to length. [Manufacturer drawing](https://atta.szlcsc.com/upload/public/pdf/source/20260917/9F655738B2D4F4FC500A9931BECCBD77.pdf).
 
+### Individual printed pieces
+
+The P numbers match the parts sheet and the steps below.
+
+- P1 [Base](part_1/) · [STL](part_1/3dpr.stl)
+- P2 [Top retainer](part_2/) · [STL](part_2/3dpr.stl)
+
 
 ### Print plates
 
@@ -339,7 +346,7 @@ Bambu Lab P1S · 0.4 mm nozzle · PLA
 
 ## Assembly
 
-[Browser guide](https://oomlout.github.io/oomlout_oobb_electronic_version_5/parts/oobb_part_electronic_wire_basic_plate_3_width_3_height_10_16_depth_triple_pin_header_3_multiple/assembly/assembly_instructions.html) · [PDF](https://oomlout.github.io/oomlout_oobb_electronic_version_5/parts/oobb_part_electronic_wire_basic_plate_3_width_3_height_10_16_depth_triple_pin_header_3_multiple/assembly/assembly_instructions.pdf) · [Download offline HTML](assembly/assembly_instructions.html)
+[Browser guide](https://oomlout.github.io/oomlout_oobb_electronic_version_5/parts/oobb_part_electronic_wire_basic_plate_3_width_3_height_10_16_depth_triple_pin_header_3_multiple/assembly/assembly_instructions.html) · [PDF](https://oomlout.github.io/oomlout_oobb_electronic_version_5/parts/oobb_part_electronic_wire_basic_plate_3_width_3_height_10_16_depth_triple_pin_header_3_multiple/assembly/assembly_instructions.pdf) · [Parts CSV](assembly/parts.csv) · [Download offline HTML](assembly/assembly_instructions.html)
 
 ### Illustrated steps
 

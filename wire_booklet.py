@@ -72,20 +72,15 @@ def publish(part, scratch, assembly, detail, hardware_root):
                 summary_view="book_cover", signature_pages=4, viewer_layout="a4-landscape-four-step", viewer_start="page-01")
     paths = [part/"3dpr.stl", part/"assembly.json", ROOT/"wire_booklet.py", ROOT/"render_wire_catalogue.py", ROOT/"catalogue.py",
              ROOT/"presentation/scripts/render_basic_wire_scene.py", ROOT/"source_file/assembly/oomlout-logo.svg",
-             ROOT/"source_file/oomlt_links_verified.json", *(TOOLS/name for name in ("style.json", "assembly_booklet.py", "assembly_book_sheets.py", "assembly_book_pages.py", "assembly_viewer.py", "assembly_viewer.html", "layout.py"))]
+             ROOT/"source_file/oomlt_links_verified.json", *(TOOLS/name for name in ("style.json", "assembly_booklet.py", "assembly_book_sheets.py", "assembly_book_pages.py", "assembly_viewer.py", "layout.py"))]
     sources = {path.relative_to(ROOT).as_posix(): hashlib.sha256(path.read_bytes()).hexdigest() for path in paths}
     data = dict(style=json.loads((TOOLS/"style.json").read_bytes()), parts=parts,
                 printed_keys=["base", "cap"] if rows else ["base"], configuration_title=title,
                 steps=steps, physical_item_count=sum(item["quantity"] for item in parts.values()),
                 source_sha256=hashlib.sha256((part/"3dpr.stl").read_bytes()).hexdigest(),
                 source_hashes=sources, hardware_source_sha256=assembly["source_sha256"], book=book)
-    assembly_booklet.publish(output=output, data=data)
-    assembly_booklet.review_outputs(output=output, data=data)
-    assembly_viewer.publish(output=output, data=data)
-    with (output/"parts.csv").open("w", newline="", encoding="utf-8") as stream:
-        writer = csv.writer(stream); writer.writerow(["part", "quantity", "identity", "md5", "md5_6_alpha", "short_url", "identity_source"])
-        for item in parts.values():
-            writer.writerow([item["name"], item["quantity"], item["id"], item.get("md5", ""), item.get("md5_6_alpha", ""), item.get("short_url", ""), item.get("identity_source", "")])
+    import working_pieces
+    working_pieces.publish(output, data)
     thumbs = output/"thumbnails"; thumbs.mkdir(exist_ok=True)
     for number in range(1, len(steps)+1):
         with Image.open(output/"cards"/f"step_{number:02d}.png") as image:

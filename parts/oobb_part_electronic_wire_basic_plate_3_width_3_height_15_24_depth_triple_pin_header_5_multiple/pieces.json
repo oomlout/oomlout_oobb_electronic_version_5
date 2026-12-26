@@ -1,0 +1,48 @@
+[
+  {
+    "parent": "oobb_part_electronic_wire_basic_plate_3_width_3_height_15_24_depth_triple_pin_header_5_multiple",
+    "index": 1,
+    "role": "base",
+    "name": "Base",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/9qg8hl_1",
+      "bip": "https://oom.lt/bip/west_unique_envelope_castle_1",
+      "md5": "https://oom.lt/md5/f97db1_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_electronic_wire_basic_plate_3_width_3_height_15_24_depth_triple_pin_header_5_multiple_1"
+    },
+    "bom_key": "base",
+    "origin_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "source": "parts/oobb_part_electronic_wire_basic_plate_3_width_3_height_15_24_depth_triple_pin_header_5_multiple/3dpr.stl",
+    "source_sha256": "c654caaede619f787c8ee30a74a8270e5763f1d1316abc557ae8bfe6bc310842",
+    "stl_sha256": "423529116de83b1367392e2da13752f339c41526503a104853a915b1eee6f3ae"
+  },
+  {
+    "parent": "oobb_part_electronic_wire_basic_plate_3_width_3_height_15_24_depth_triple_pin_header_5_multiple",
+    "index": 2,
+    "role": "cap",
+    "name": "Top retainer",
+    "folder": "part_2",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/9qg8hl_2",
+      "bip": "https://oom.lt/bip/west_unique_envelope_castle_2",
+      "md5": "https://oom.lt/md5/f97db1_2",
+      "oomp": "https://oom.lt/oomp/oobb_part_electronic_wire_basic_plate_3_width_3_height_15_24_depth_triple_pin_header_5_multiple_2"
+    },
+    "bom_key": "cap",
+    "origin_mm": [
+      50.0,
+      0.0,
+      0.0
+    ],
+    "source": "parts/oobb_part_electronic_wire_basic_plate_3_width_3_height_15_24_depth_triple_pin_header_5_multiple/3dpr.stl",
+    "source_sha256": "c654caaede619f787c8ee30a74a8270e5763f1d1316abc557ae8bfe6bc310842",
+    "stl_sha256": "15f57a899ea15564aaa6cf4d03a723631452b9b7130df1308d73144ddbd8ee41"
+  }
+]

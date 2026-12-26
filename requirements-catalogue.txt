@@ -11,3 +11,5 @@ filelock
 scipy
 shapely>=2
 svglib
+vtk>=9
+playwright

@@ -1,0 +1,19 @@
+parent: oobb_part_electronic_wire_basic_plate_3_width_3_height_7_62_depth_triple_pin_header_2_multiple
+index: 1
+role: base
+name: Base
+folder: part_1
+plate: 1
+links:
+  a: https://oom.lt/a/4iqp0z_1
+  bip: https://oom.lt/bip/inherit_tag_devote_dance_1
+  md5: https://oom.lt/md5/73dba4_1
+  oomp: https://oom.lt/oomp/oobb_part_electronic_wire_basic_plate_3_width_3_height_7_62_depth_triple_pin_header_2_multiple_1
+bom_key: base
+origin_mm:
+- 0.0
+- 0.0
+- 0.0
+source: parts/oobb_part_electronic_wire_basic_plate_3_width_3_height_7_62_depth_triple_pin_header_2_multiple/3dpr.stl
+source_sha256: 8d7e82d206f16a3c5c7dcaeae719c020da83f355920f6754bfae46d050f2b489
+stl_sha256: 67a6cc015f306fafbe165d9b2067fcd74c2d0361faaa361c0d88dc8566432659

@@ -1,0 +1,25 @@
+id: oobb_part_electronic_wire_basic_plate_3_width_3_height_4_depth
+order: 1
+design:
+  part_category: wire
+  part_type: basic
+  width: 3
+  height: 3
+  depth: 4
+hardware:
+  wire:
+    id: oobb_part_electronic_wire_basic_plate_3_width_3_height_4_depth_wire
+    quantity: 3
+    name: Wire, length to suit
+  stock:
+    id: electronic_connector_header_long_2_54_mm_pitch_through_hole_6_pin
+    quantity: 1
+    name: Long header section
+  housing:
+    id: electronic_connector_header_2_54_mm_pitch_housing_3_pin_black_harwin_m20_1060300
+    quantity: 1
+    name: Socket housing
+  socket:
+    id: electronic_connector_header_2_54_mm_pitch_crimp_1_pin_socket_22_to_30_awg_tin_harwin_m20_1180046
+    quantity: 3
+    name: Crimp socket

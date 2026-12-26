@@ -1,0 +1,5 @@
+# Big spacer · 3 × 3 OOBB · 4 mm
+
+[Definition](../../config/part_details/oobb_part_electronic_spacer_big_plate_3_width_3_height_4_depth/working.yaml) · [Record](working.yaml) · [Plate](plates.yaml) · [Instructions](README.md)
+
+Use the opening type and fastening style to choose a spacer. Check physical fit separately. See the [rebuild workflow](../../README_AI.md).

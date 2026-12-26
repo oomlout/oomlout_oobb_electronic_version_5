@@ -26,3 +26,5 @@ parts_source/*/working.yaml text eol=lf
 *.stl binary
 *.3mf binary
 **/assembly_instructions.html binary
+/presentation/templates/assembly_page_viewer.html -text whitespace=cr-at-eol
+/source_file/assembly/oomlout-logo.svg -text whitespace=cr-at-eol

@@ -357,5 +357,7 @@ Bambu Lab P1S · 0.4 mm nozzle · PLA
 
 ## Assembly
 
-Align the mounting holes with the adjoining plates. Check the opening and fastener clearance against the electronics before fastening.
+1. Centre the cable or component over the single M10 opening.
+2. Seat the nuts in their hexagonal pockets before stacking.
+3. Check clearance around the electronics and leads before tightening the stack.
 <!-- oobb-presentation:end -->

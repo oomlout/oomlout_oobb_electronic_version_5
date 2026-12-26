@@ -337,5 +337,7 @@ Bambu Lab P1S · 0.4 mm nozzle · PLA
 
 ## Assembly
 
-Align the mounting holes with the adjoining plates. Check the opening and fastener clearance against the electronics before fastening.
+1. Use the solid plate where the stack needs a closed face.
+2. Align the through holes with the adjoining plates.
+3. Check clearance around the electronics and leads before tightening the stack.
 <!-- oobb-presentation:end -->

@@ -196,7 +196,18 @@ def page(part, source, destination, cfg, print_profile=None):
     elif detail.get('oobb_name') == 'spacer':
         summary = f"A {detail['depth']:g} mm spacer for stacking OOBB electronic plates on a {detail['width']} × {detail['height']} footprint."
         parts_note = 'One printable spacer plate.'
-        fitting = 'Align the mounting holes with the adjoining plates. Check the opening and fastener clearance against the electronics before fastening.'
+        opening = {
+            'big': 'Use the larger rectangular window to clear the connector body.',
+            'little': 'Check the smaller square opening clears the header and leads.',
+            'hole': 'Centre the cable or component over the single M10 opening.',
+            'solid': 'Use the solid plate where the stack needs a closed face.'
+        }[detail['spacer_type']]
+        mounting = {
+            'nut_style': 'Seat the nuts in their hexagonal pockets before stacking.',
+            'countersunk_style': 'Face the countersinks toward the screw heads.',
+            '': 'Align the through holes with the adjoining plates.'
+        }[detail.get('spacer_style','')]
+        fitting = f'1. {opening}\n2. {mounting}\n3. Check clearance around the electronics and leads before tightening the stack.'
     lines = [f'# {safe_text(title)}', '', '## Summary', '',
              ('Purchased hardware referenced by this project.' if purchased else summary), '',
              NOTICE, '', ORIGIN, '']
@@ -242,7 +253,15 @@ def page(part, source, destination, cfg, print_profile=None):
         data = json.loads((book/'assembly_manifest.json').read_text(encoding='utf-8'))
         index = lines.index('## Assembly')
         viewer, pdf = guide_links(source, cfg)
+        if (source/'pieces.json').is_file():
+            links = ['### Individual printed pieces', '', 'The P numbers match the parts sheet and the steps below.', '']
+            for row in json.loads((source/'pieces.json').read_bytes()):
+                leaf = source / row['folder']
+                links.append(f'- P{row["index"]} [{row["name"]}]({relative(leaf, destination)}/) · [STL]({relative(leaf/"3dpr.stl", destination)})')
+            lines[index:index] = links + ['']
+            index = lines.index('## Assembly')
         lines = lines[:index] + ['## Assembly', '', ' · '.join((viewer, pdf,
+            f'[Parts CSV]({relative(book/"parts.csv", destination)})',
             f'[Download offline HTML]({relative(book/"assembly_instructions.html", destination)})')), '']
         if not assembly:
             lines += [fitting, '']
@@ -401,6 +420,27 @@ def navigation(root=ROOT):
             lines.append(f'| [<img src="{thumb}" width="144" alt="{name}">]({readme}) | [{name}]({readme}) | {count} | [Assembly]({readme}#assembly) | {viewer} | {pdf} |')
     else:
         lines += [cfg['assembly'], '']
+    if guided:
+        lines[lines.index("## Summary"):lines.index("## Summary")] = [
+            "[Illustrated guides](#versions) · [Print projects](output/main/) · [All designs](navigation_oobb/)", ""]
+        pages[root/"README_AI.md"] = (
+            "# Electronic plates and connectors\n\nEdit one [design definition](config/part_details/) per taxonomy ID. "
+            "Keep the catalogue order unique and check header pitch, row count and prepared stock against the guide. "
+            "Run `python action_make_all.py --slice` for the full build. See the [build instructions](CATALOGUE_BUILD.md).\n")
+        for folder, part in active:
+            ident = part["id"]
+            detail = part["oobb_details"]
+            note = "Use the opening type and fastening style to choose a spacer."
+            if detail.get("oobb_name") == "wire":
+                note = "Prepared header sections use the original stock. Count each strip once."
+                if detail.get("multiple"):
+                    note += f' The {detail["multiple"]} rows use three vertical strips and {detail["multiple"]*3} contacts. The top retainer prints on the same plate.'
+            elif detail.get("oobb_name") == "wire_barrel_jack":
+                note = ("The DC-022B retaining nut comes with the jack. Preserve access to the lugs."
+                        if detail.get("wire_style") == "panel_mount" else "Supply a compatible jack separately and check both channel halves.")
+            pages[folder/"README_AI.md"] = (
+                f"# {part_title(part)}\n\n[Definition](../../config/part_details/{ident}/working.yaml) · [Record](working.yaml) · [Plate](plates.yaml) · [Instructions](README.md)\n\n"
+                + note + " Check physical fit separately. See the [rebuild workflow](../../README_AI.md).\n")
     pages[dest]=generated(dest,'\n'.join(lines))
     # Compute and validate every page before replacing anything.
     for p,content in pages.items():
@@ -493,9 +533,10 @@ def build(part_filter='', workers=2, native=False, legacy_actions=False, populat
     root=ROOT
     os.chdir(root)
     if populate or (populate is None and not part_filter):
-        import working_oomp_populate
-        working_oomp_populate.main(filter=part_filter)
-    sync_sources(root,part_filter)
+        import working_populate
+        working_populate.main(filter=part_filter)
+    import working_oomp
+    working_oomp.main(catalogue_only=True, root=root, filter=part_filter)
     import working_scad
     modes=config(root).get('modes',['3dpr'])
     working_scad.main(filter=part_filter,typ='fast',save_type='none',navigation=False,overwrite=True,modes=modes,oomp_run=False,generate_stl=False)
@@ -543,6 +584,8 @@ def build(part_filter='', workers=2, native=False, legacy_actions=False, populat
     return verify(root)
 
 def render_catalogue(part_filter, workers):
+    import working_pieces
+    working_pieces.main(filter=part_filter)
     import render_parts
     render_parts.main(part_filter=part_filter, workers=min(workers, 2))
     if any(part_filter in part['id'] and (part.get('oobb_details') or {}).get('oobb_name') == 'wire'
@@ -586,6 +629,10 @@ def verify(root=ROOT):
             if sha(root/r[pathkey])!=r[hashkey]:raise ValueError('Stale artifact: '+r[pathkey])
         if not valid_png(root/r['image'],(1600,1000)):raise ValueError('Invalid PNG')
     pages=[root/'README.md',*(s/'README.md' for s,_ in parts),*(root/'navigation_oobb').rglob('README.md')]
+    pages.extend((root/"parts").glob("*/part_*/README.md"))
+    pages.extend((root/"parts").glob("*/README_AI.md"))
+    if (root/"README_AI.md").exists():
+        pages.append(root/"README_AI.md")
     links=0
     for p in pages:
         content=p.read_text(encoding='utf-8')

@@ -183,3 +183,6 @@ __pycache__/
 .pytest_cache/
 
 /.codex-remote-attachments/
+!presentation/scripts/lib/
+!presentation/scripts/lib/assembly_offline.py
+!presentation/scripts/lib/verify_offline.py

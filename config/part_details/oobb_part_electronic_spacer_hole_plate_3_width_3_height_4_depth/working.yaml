@@ -1,0 +1,9 @@
+id: oobb_part_electronic_spacer_hole_plate_3_width_3_height_4_depth
+order: 27
+design:
+  part_category: spacer
+  part_type: hole
+  part_style: ''
+  width: 3
+  height: 3
+  depth: 4

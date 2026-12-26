@@ -37,7 +37,7 @@ def prepare(folder, part, hardware_root):
     def job(name, objects):
         jobs.append(dict(target=str((raw/(name+".png")).resolve()), objects=objects, eye=[1.15,-1.55,1.35], size=820))
     sources=[folder/"3dpr.stl",folder/"working.yaml",ROOT/"barrel_booklet.py",ROOT/"catalogue.py",ROOT/"source_file/assembly/oomlout-logo.svg",
-             *(TOOLS/name for name in ("render.py","style.json","assembly_booklet.py","assembly_book_sheets.py","assembly_book_pages.py","assembly_viewer.py","assembly_viewer.html","layout.py"))]
+             *(TOOLS/name for name in ("render.py","style.json","assembly_booklet.py","assembly_book_sheets.py","assembly_book_pages.py","assembly_viewer.py","layout.py"))]
     if panel:
         scratch=ROOT/"build/panel-mount"/folder.name
         coating=sorted(scratch.glob("coating-[0-9]*.stl"));terms=sorted(scratch.glob("termination-[0-9]*.stl"))
@@ -119,7 +119,6 @@ def main(**kwargs):
         output,data,items=prepare(folder,part,hardware_root);books.append((output,data));jobs.extend(items)
     if not books: return
     exe=shutil.which("blender")
-    if not exe:raise FileNotFoundError("Blender is required")
     cache_file=CACHE/"render_hashes.json";previous=json.loads(cache_file.read_bytes()) if cache_file.exists() else {}
     worker=digest(TOOLS/"render.py")
     def signature(job):
@@ -127,6 +126,10 @@ def main(**kwargs):
         return hashlib.sha256(content.encode()).hexdigest()
     hashes={job["target"]:signature(job) for job in jobs}
     pending=[job for job in jobs if previous.get(job["target"])!=hashes[job["target"]] or not Path(job["target"]).is_file()]
+    if pending and kwargs.get("reuse_views"):
+        raise ValueError(f"{len(pending)} barrel scenes need a new render")
+    if pending and not exe:
+        raise FileNotFoundError("Blender is required")
     def run(index):
         batch=pending[index::2]
         if not batch:return
@@ -136,10 +139,8 @@ def main(**kwargs):
     with ThreadPoolExecutor(max_workers=2) as pool:list(pool.map(run,range(2)))
     previous.update(hashes);cache_file.write_text(json.dumps(previous,indent=2),encoding="utf-8")
     for output,data in books:
-        assembly_booklet.publish(output=output,data=data);assembly_booklet.review_outputs(output=output,data=data);assembly_viewer.publish(output=output,data=data)
-        with (output/"parts.csv").open("w",encoding="utf-8",newline="") as stream:
-            writer=csv.writer(stream);writer.writerow(["part","quantity","identity","md5","md5_6_alpha","short_url","identity_source"])
-            for item in data["parts"].values():writer.writerow([item["name"],item["quantity"],item["id"],item.get("md5",""),item.get("md5_6_alpha",""),item.get("short_url",""),item.get("identity_source","")])
+        import working_pieces
+        working_pieces.publish(output, data)
         thumbnails=output/"thumbnails";thumbnails.mkdir(exist_ok=True)
         for n in range(1,len(data["steps"])+1):
             with Image.open(output/"cards"/f"step_{n:02d}.png") as image:

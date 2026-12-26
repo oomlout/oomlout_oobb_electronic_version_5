@@ -1,0 +1,9 @@
+id: oobb_part_electronic_spacer_big_plate_3_width_3_height_4_depth_countersunk_style
+order: 22
+design:
+  part_category: spacer
+  part_type: big
+  part_style: countersunk_style
+  width: 3
+  height: 3
+  depth: 4

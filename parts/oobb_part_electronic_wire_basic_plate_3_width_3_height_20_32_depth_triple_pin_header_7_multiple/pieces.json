@@ -1,0 +1,48 @@
+[
+  {
+    "parent": "oobb_part_electronic_wire_basic_plate_3_width_3_height_20_32_depth_triple_pin_header_7_multiple",
+    "index": 1,
+    "role": "base",
+    "name": "Base",
+    "folder": "part_1",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/9bdd0g_1",
+      "bip": "https://oom.lt/bip/uphold_arctic_addict_inject_1",
+      "md5": "https://oom.lt/md5/eec164_1",
+      "oomp": "https://oom.lt/oomp/oobb_part_electronic_wire_basic_plate_3_width_3_height_20_32_depth_triple_pin_header_7_multiple_1"
+    },
+    "bom_key": "base",
+    "origin_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "source": "parts/oobb_part_electronic_wire_basic_plate_3_width_3_height_20_32_depth_triple_pin_header_7_multiple/3dpr.stl",
+    "source_sha256": "2f1713e6eb2d414aee9dc932697be3220d5b6c315a2d2f380431b41948e71810",
+    "stl_sha256": "5aff394876af0f4c24e922a4858a321d1fcd4c33ec376d2c57f8d38b7795c8bd"
+  },
+  {
+    "parent": "oobb_part_electronic_wire_basic_plate_3_width_3_height_20_32_depth_triple_pin_header_7_multiple",
+    "index": 2,
+    "role": "cap",
+    "name": "Top retainer",
+    "folder": "part_2",
+    "plate": 1,
+    "links": {
+      "a": "https://oom.lt/a/9bdd0g_2",
+      "bip": "https://oom.lt/bip/uphold_arctic_addict_inject_2",
+      "md5": "https://oom.lt/md5/eec164_2",
+      "oomp": "https://oom.lt/oomp/oobb_part_electronic_wire_basic_plate_3_width_3_height_20_32_depth_triple_pin_header_7_multiple_2"
+    },
+    "bom_key": "cap",
+    "origin_mm": [
+      50.0,
+      0.0,
+      0.0
+    ],
+    "source": "parts/oobb_part_electronic_wire_basic_plate_3_width_3_height_20_32_depth_triple_pin_header_7_multiple/3dpr.stl",
+    "source_sha256": "2f1713e6eb2d414aee9dc932697be3220d5b6c315a2d2f380431b41948e71810",
+    "stl_sha256": "15f57a899ea15564aaa6cf4d03a723631452b9b7130df1308d73144ddbd8ee41"
+  }
+]

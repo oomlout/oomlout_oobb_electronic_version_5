@@ -1,0 +1,27 @@
+id: oobb_part_electronic_wire_basic_plate_3_width_3_height_20_32_depth_triple_pin_header_7_multiple
+order: 11
+design:
+  part_category: wire
+  part_type: basic
+  part_style: triple_pin_header
+  multiple: 7
+  width: 3
+  height: 3
+  pitch_mm: 2.54
+hardware:
+  wire:
+    id: oobb_part_electronic_wire_basic_plate_3_width_3_height_20_32_depth_triple_pin_header_7_multiple_wire
+    quantity: 21
+    name: Wire, length to suit
+  stock:
+    id: electronic_connector_header_long_2_54_mm_pitch_through_hole_9_pin
+    quantity: 3
+    name: Long header section
+  housing:
+    id: electronic_connector_header_2_54_mm_pitch_housing_3_pin_black_harwin_m20_1060300
+    quantity: 7
+    name: Socket housing
+  socket:
+    id: electronic_connector_header_2_54_mm_pitch_crimp_1_pin_socket_22_to_30_awg_tin_harwin_m20_1180046
+    quantity: 21
+    name: Crimp socket
