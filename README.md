@@ -4,7 +4,7 @@
 <!-- workshop:start -->
 Fit a prepared header or socket into a printed holder. Choose the contact arrangement before cutting the strip.
 
-[Example design](parts/oobb_part_electronic_wire_basic_plate_3_width_3_height_4_depth/) · [Print project](parts/oobb_part_electronic_wire_basic_plate_3_width_3_height_4_depth/working.3mf) · [Print layout](parts/oobb_part_electronic_wire_basic_plate_3_width_3_height_4_depth/3dpr.stl) · [Offline guide](parts/oobb_part_electronic_wire_basic_plate_3_width_3_height_4_depth/assembly/assembly_instructions.html) · [Assembly PDF](parts/oobb_part_electronic_wire_basic_plate_3_width_3_height_4_depth/assembly/assembly_instructions.pdf) · [Browse sizes](navigation_oobb/)
+[Example design](parts/oobb_part_electronic_wire_basic_plate_3_width_3_height_4_depth/) · [Print project](parts/oobb_part_electronic_wire_basic_plate_3_width_3_height_4_depth/working.3mf) · [Print layout](parts/oobb_part_electronic_wire_basic_plate_3_width_3_height_4_depth/3dpr.stl) · [Open assembly guide](https://oomlout.github.io/oomlout_oobb_electronic_version_5/parts/oobb_part_electronic_wire_basic_plate_3_width_3_height_4_depth/assembly/assembly_instructions.html) · [Assembly PDF](parts/oobb_part_electronic_wire_basic_plate_3_width_3_height_4_depth/assembly/assembly_instructions.pdf) · [Browse sizes](navigation_oobb/)
 
 [![a keyed wire connection](showcase/in-use.jpg)](showcase/workshop.blend)
 

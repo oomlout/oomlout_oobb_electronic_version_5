@@ -1,6 +1,7 @@
 # Edit descriptions and links here. Dimensions belong in the design records.
 # Project paths start at the root. Part and AI links start at parts/<full-id>/.
 project:
+  guide_site: https://oomlout.github.io/oomlout_oobb_electronic_version_5/
   title: OOBB electronic parts
   featured: oobb_part_electronic_wire_basic_plate_3_width_3_height_4_depth
   purpose: Fit a prepared header or socket into a printed holder. Choose the contact arrangement before cutting

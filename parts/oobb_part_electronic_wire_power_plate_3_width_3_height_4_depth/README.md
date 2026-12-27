@@ -2,7 +2,7 @@
 # Power wire holder
 
 <!-- workshop:start -->
-[Offline assembly guide (HTML)](assembly/assembly_instructions.html) · [Full assembly guide (PDF)](assembly/assembly_instructions.pdf) · [Print project](working.3mf) · [Print layout](3dpr.stl)
+[Open assembly guide](https://oomlout.github.io/oomlout_oobb_electronic_version_5/parts/oobb_part_electronic_wire_power_plate_3_width_3_height_4_depth/assembly/assembly_instructions.html) · [Full assembly guide (PDF)](assembly/assembly_instructions.pdf) · [Print project](working.3mf) · [Print layout](3dpr.stl)
 
 [Recreate this exact design](README_AI.md) · [Project overview](../../README.md)
 <!-- workshop:end -->
@@ -355,7 +355,7 @@ Bambu Lab P1S · 0.4 mm nozzle · PLA
 
 ## Assembly
 
-[Browser guide](https://oomlout.github.io/oomlout_oobb_electronic_version_5/parts/oobb_part_electronic_wire_power_plate_3_width_3_height_4_depth/assembly/assembly_instructions.html) · [PDF](https://oomlout.github.io/oomlout_oobb_electronic_version_5/parts/oobb_part_electronic_wire_power_plate_3_width_3_height_4_depth/assembly/assembly_instructions.pdf) · [Parts CSV](assembly/parts.csv) · [Download offline HTML](assembly/assembly_instructions.html)
+[Browser guide](https://oomlout.github.io/oomlout_oobb_electronic_version_5/parts/oobb_part_electronic_wire_power_plate_3_width_3_height_4_depth/assembly/assembly_instructions.html) · [PDF](https://oomlout.github.io/oomlout_oobb_electronic_version_5/parts/oobb_part_electronic_wire_power_plate_3_width_3_height_4_depth/assembly/assembly_instructions.pdf) · [Parts CSV](assembly/parts.csv) · [Download offline HTML](https://oomlout.github.io/oomlout_oobb_electronic_version_5/parts/oobb_part_electronic_wire_power_plate_3_width_3_height_4_depth/assembly/assembly_instructions.html)
 
 ### Illustrated steps
 

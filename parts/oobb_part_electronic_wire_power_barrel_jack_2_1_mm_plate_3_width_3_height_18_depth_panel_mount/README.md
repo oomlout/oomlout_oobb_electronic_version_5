@@ -2,7 +2,7 @@
 # 2.1 mm barrel-jack plate · 3 × 3 OOBB · 18 mm · panel mount
 
 <!-- workshop:start -->
-[Offline assembly guide (HTML)](assembly/assembly_instructions.html) · [Full assembly guide (PDF)](assembly/assembly_instructions.pdf) · [Print project](working.3mf) · [Print layout](3dpr.stl)
+[Open assembly guide](https://oomlout.github.io/oomlout_oobb_electronic_version_5/parts/oobb_part_electronic_wire_power_barrel_jack_2_1_mm_plate_3_width_3_height_18_depth_panel_mount/assembly/assembly_instructions.html) · [Full assembly guide (PDF)](assembly/assembly_instructions.pdf) · [Print project](working.3mf) · [Print layout](3dpr.stl)
 
 [Recreate this exact design](README_AI.md) · [Project overview](../../README.md)
 <!-- workshop:end -->
@@ -387,7 +387,7 @@ Bambu Lab P1S · 0.4 mm nozzle · PLA
 
 ## Assembly
 
-[Browser guide](https://oomlout.github.io/oomlout_oobb_electronic_version_5/parts/oobb_part_electronic_wire_power_barrel_jack_2_1_mm_plate_3_width_3_height_18_depth_panel_mount/assembly/assembly_instructions.html) · [PDF](https://oomlout.github.io/oomlout_oobb_electronic_version_5/parts/oobb_part_electronic_wire_power_barrel_jack_2_1_mm_plate_3_width_3_height_18_depth_panel_mount/assembly/assembly_instructions.pdf) · [Parts CSV](assembly/parts.csv) · [Download offline HTML](assembly/assembly_instructions.html)
+[Browser guide](https://oomlout.github.io/oomlout_oobb_electronic_version_5/parts/oobb_part_electronic_wire_power_barrel_jack_2_1_mm_plate_3_width_3_height_18_depth_panel_mount/assembly/assembly_instructions.html) · [PDF](https://oomlout.github.io/oomlout_oobb_electronic_version_5/parts/oobb_part_electronic_wire_power_barrel_jack_2_1_mm_plate_3_width_3_height_18_depth_panel_mount/assembly/assembly_instructions.pdf) · [Parts CSV](assembly/parts.csv) · [Download offline HTML](https://oomlout.github.io/oomlout_oobb_electronic_version_5/parts/oobb_part_electronic_wire_power_barrel_jack_2_1_mm_plate_3_width_3_height_18_depth_panel_mount/assembly/assembly_instructions.html)
 
 1. Print in the supplied STL orientation, with the double-D opening against the bed. The access window has straight sides followed by a 45° taper. The round M6 and M3 clearance holes print horizontally.
 2. Insert the jack from the plug face. The opening is Ø8.4 mm with 7.2 mm across flats, allowing 0.2 mm per side around the nominal shaft. The 2.4 mm panel is below the 4 mm maximum in the hardware specification.
