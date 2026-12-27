@@ -2,6 +2,10 @@
 # Basic wire holder
 
 <!-- workshop:start -->
+[Offline assembly guide (HTML)](assembly/assembly_instructions.html) · [Full assembly guide (PDF)](assembly/assembly_instructions.pdf) · [Print project](working.3mf) · [Print layout](3dpr.stl)
+
+**Before you print** — For this 6-position strip, remove pins 1, 2 and 6 from the key side. Keep the empty plastic cells in place.
+
 [Recreate this exact design](README_AI.md) · [Project overview](../../README.md)
 <!-- workshop:end -->
 

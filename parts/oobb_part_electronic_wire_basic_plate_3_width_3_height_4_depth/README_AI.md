@@ -38,7 +38,7 @@ for name in files:
 
 To rebuild from the editable definition, run `python action_make_all.py --filter oobb_part_electronic_wire_basic_plate_3_width_3_height_4_depth` from the repository root. This updates published files and can also refresh shared indexes.
 
-**Check the result** — Compare retained contacts and the connector key against the assembly record. Check which side the wires leave and preserve the housing clearance.
+**Check the result** — Compare retained contacts and the connector key against the assembly record. Check which side the wires leave and preserve the housing clearance. For this 6-position strip, remove pins 1, 2 and 6 from the key side. Keep the empty plastic cells in place.
 
 [Layout SCAD](3dpr.scad) · [Layout STL](3dpr.stl) · [Printer project](working.3mf) · [Plate assignments](plates.yaml) · [Assembly PDF](assembly/assembly_instructions.pdf)
 <!-- workshop:end -->

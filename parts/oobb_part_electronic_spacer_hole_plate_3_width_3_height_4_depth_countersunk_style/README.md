@@ -2,6 +2,8 @@
 # Hole spacer · 3 × 3 OOBB · 4 mm · countersunk style
 
 <!-- workshop:start -->
+[Print project](working.3mf) · [Print layout](3dpr.stl)
+
 [Recreate this exact design](README_AI.md) · [Project overview](../../README.md)
 <!-- workshop:end -->
 

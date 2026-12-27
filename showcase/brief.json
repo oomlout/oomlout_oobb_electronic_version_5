@@ -1,44 +1,6 @@
 {
   "home": "README.md",
-  "id": "oobb_part_electronic_wire_basic_plate_3_width_3_height_4_depth",
-  "example": "a keyed wire connection",
-  "purpose": "Fit a prepared header or socket into a printed holder. Choose the contact arrangement before cutting the strip.",
-  "caption": "The three-wire example shows the prepared header at the front, the housing behind it and the leads turning through the plate. Wire colours only identify the route.",
-  "check": "For this 6-position strip, remove pins 1, 2 and 6 from the key side. Keep the empty plastic cells in place.",
-  "verify": "Compare retained contacts and the connector key against the assembly record. Check which side the wires leave and preserve the housing clearance.",
-  "edit": "Edit the full-ID YAML in `config/part_details/` and preserve its taxonomy.",
-  "source": "To rebuild from the editable definition, run `python action_make_all.py --filter {id}` from the repository root. This updates published files and can also refresh shared indexes.",
-  "photo": "",
-  "photo_path": null,
-  "links": [
-    [
-      "parts/oobb_part_electronic_wire_basic_plate_3_width_3_height_4_depth/",
-      "Example design"
-    ],
-    [
-      "parts/oobb_part_electronic_wire_basic_plate_3_width_3_height_4_depth/working.3mf",
-      "Print project"
-    ],
-    [
-      "parts/oobb_part_electronic_wire_basic_plate_3_width_3_height_4_depth/3dpr.stl",
-      "Print layout"
-    ],
-    [
-      "parts/oobb_part_electronic_wire_basic_plate_3_width_3_height_4_depth/assembly/assembly_instructions.html",
-      "Offline guide"
-    ],
-    [
-      "parts/oobb_part_electronic_wire_basic_plate_3_width_3_height_4_depth/assembly/assembly_instructions.pdf",
-      "Assembly PDF"
-    ],
-    [
-      "navigation_oobb/",
-      "Browse sizes"
-    ]
-  ],
   "mode": "design",
-  "image": "showcase/in-use.jpg",
-  "scene": "showcase/workshop.blend",
   "render": [
     "blender",
     "-b",
@@ -51,7 +13,6 @@
     "-P",
     "showcase/studio.py"
   ],
-  "credit": "[OOBB system](https://github.com/oomlout/oomlout_oobb_version_5) · AI-generated CAD illustration. Check physical fit before use.",
   "extra": [],
   "exclude": []
 }
