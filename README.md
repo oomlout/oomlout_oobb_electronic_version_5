@@ -1,6 +1,20 @@
 <!-- oobb-presentation:start -->
 # OOBB electronic parts
 
+<!-- workshop:start -->
+Fit a prepared header or socket into a printed holder. Choose the contact arrangement before cutting the strip.
+
+[Example design](parts/oobb_part_electronic_wire_basic_plate_3_width_3_height_4_depth/) · [Print project](parts/oobb_part_electronic_wire_basic_plate_3_width_3_height_4_depth/working.3mf) · [Print layout](parts/oobb_part_electronic_wire_basic_plate_3_width_3_height_4_depth/3dpr.stl) · [Offline guide](parts/oobb_part_electronic_wire_basic_plate_3_width_3_height_4_depth/assembly/assembly_instructions.html) · [Assembly PDF](parts/oobb_part_electronic_wire_basic_plate_3_width_3_height_4_depth/assembly/assembly_instructions.pdf) · [Browse sizes](navigation_oobb/)
+
+[![a keyed wire connection](showcase/in-use.jpg)](showcase/workshop.blend)
+
+*The three-wire example shows the prepared header at the front, the housing behind it and the leads turning through the plate. Wire colours only identify the route.* [Open the Blender scene](showcase/workshop.blend) · [Rebuild this example](README_AI.md)
+
+**Before you print** — For this 6-position strip, remove pins 1, 2 and 6 from the key side. Keep the empty plastic cells in place.
+
+[OOBB system](https://github.com/oomlout/oomlout_oobb_version_5) · AI-generated CAD illustration. Check physical fit before use.
+<!-- workshop:end -->
+
 [Illustrated guides](#versions) · [Print projects](output/main/) · [All designs](navigation_oobb/)
 
 ## Summary

@@ -1,6 +1,10 @@
 <!-- oobb-presentation:start -->
 # 2.1 mm barrel-jack plate · 3 × 3 OOBB · 18 mm · panel mount · solid bottom · M3 captive nut
 
+<!-- workshop:start -->
+[Recreate this exact design](README_AI.md) · [Project overview](../../README.md)
+<!-- workshop:end -->
+
 ## Summary
 
 A one-piece OOBB carrier for the Switch Electronics DC-022B socket, with 7 mm plan corners. The plug face prints flat on the bed. The 1.5 mm solid floor has a 1.5 mm radius around its outside lower rim. The square upper rim leaves access to the retaining nut and solder lugs. Six hexagonal pockets on the underside hold M3 nuts against rotation.

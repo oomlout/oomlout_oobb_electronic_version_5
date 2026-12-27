@@ -14,3 +14,5 @@ def main(**kwargs):
     return result
 if __name__ == "__main__":
     cli()
+    import working_showcase
+    working_showcase.main(render=True)

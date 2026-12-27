@@ -44,3 +44,5 @@ if __name__ == "__main__":
     parser.add_argument("--filter", default="")
     parser.add_argument("--markdown-only", action="store_true")
     main(**vars(parser.parse_args()))
+    import working_showcase
+    working_showcase.main()

@@ -1,6 +1,10 @@
 <!-- oobb-presentation:start -->
 # Triple header · 2 rows
 
+<!-- workshop:start -->
+[Recreate this exact design](README_AI.md) · [Project overview](../../README.md)
+<!-- workshop:end -->
+
 ## Summary
 
 A 2-row, three-contact-wide connector using three vertical header_long strips with equal pin ends and an included top retainer. The base is 2.54 mm plus 2 × 2.54 mm; the top adds 2.54 mm when fitted.

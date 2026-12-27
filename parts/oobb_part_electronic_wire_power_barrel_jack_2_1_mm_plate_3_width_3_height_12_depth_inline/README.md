@@ -1,6 +1,10 @@
 <!-- oobb-presentation:start -->
 # 2.1 mm barrel-jack plate · 3 × 3 OOBB · 12 mm · inline
 
+<!-- workshop:start -->
+[Recreate this exact design](README_AI.md) · [Project overview](../../README.md)
+<!-- workshop:end -->
+
 ## Summary
 
 A two-piece inline mount for a 2.1 mm barrel jack. The two 6 mm halves print side by side and stack to 12 mm.

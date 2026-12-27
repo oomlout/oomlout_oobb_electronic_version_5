@@ -1,6 +1,10 @@
 <!-- oobb-presentation:start -->
 # Basic wire holder
 
+<!-- workshop:start -->
+[Recreate this exact design](README_AI.md) · [Project overview](../../README.md)
+<!-- workshop:end -->
+
 ## Summary
 
 A printed basic wire holder converts a 6-position header_long with equal pin ends into a 3-contact connector. Empty plastic cells locate the header in the plate.

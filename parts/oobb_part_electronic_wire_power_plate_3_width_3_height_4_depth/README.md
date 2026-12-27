@@ -1,6 +1,10 @@
 <!-- oobb-presentation:start -->
 # Power wire holder
 
+<!-- workshop:start -->
+[Recreate this exact design](README_AI.md) · [Project overview](../../README.md)
+<!-- workshop:end -->
+
 ## Summary
 
 A printed power wire holder converts a 5-position header_long with equal pin ends into a 2-contact connector. Empty plastic cells locate the header in the plate.

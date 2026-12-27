@@ -1,6 +1,10 @@
 <!-- oobb-presentation:start -->
 # I²C wire holder
 
+<!-- workshop:start -->
+[Recreate this exact design](README_AI.md) · [Project overview](../../README.md)
+<!-- workshop:end -->
+
 ## Summary
 
 A printed i2c wire holder converts a 7-position header_long with equal pin ends into a 4-contact connector. Empty plastic cells locate the header in the plate.

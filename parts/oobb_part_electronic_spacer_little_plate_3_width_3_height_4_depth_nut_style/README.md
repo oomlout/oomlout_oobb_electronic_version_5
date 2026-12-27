@@ -1,6 +1,10 @@
 <!-- oobb-presentation:start -->
 # Little spacer · 3 × 3 OOBB · 4 mm · nut style
 
+<!-- workshop:start -->
+[Recreate this exact design](README_AI.md) · [Project overview](../../README.md)
+<!-- workshop:end -->
+
 ## Summary
 
 A 4 mm spacer for stacking OOBB electronic plates on a 3 × 3 footprint.
